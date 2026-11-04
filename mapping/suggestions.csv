@@ -435,3 +435,107 @@ Searing Gorge,Blackrock Mountain,file:^draenor/mus_60_blackrock_(a|b|c|e|h)\.mp3
 Blackrock Mountain,,file:^draenor/mus_60_(grinspiration_a|grinspiration_h1|irondawn_v3a|irondawn_v4)\.mp3$,1,"Grimrail Depot, the Blackrock clan's rail hub, without its ogre track"
 Burning Steppes,Blackrock Mountain,file:^draenor/mus_60_(grinspiration_a|grinspiration_h1|irondawn_v3a|irondawn_v4)\.mp3$,1,"Grimrail Depot, the Blackrock clan's rail hub, without its ogre track"
 Searing Gorge,Blackrock Mountain,file:^draenor/mus_60_(grinspiration_a|grinspiration_h1|irondawn_v3a|irondawn_v4)\.mp3$,1,"Grimrail Depot, the Blackrock clan's rail hub, without its ogre track"
+Molten Core,,file:^(cataclysm/mus_42_druidsoftheflamea_uu01\.mp3|cataclysm/mus_42_druidsoftheflamea_uu02\.mp3|cataclysm/mus_42_druidsoftheflamea_uu03\.mp3|cataclysm/mus_42_druidsoftheflamea_hero_uu01\.mp3)$,1,"Firelands' Sulfuron Keep, Ragnaros's seat (its druids-of-the-flame tracks only)"
+Blackwing Lair,,file:^(dragonflight/mus_101_volcanic_2_a\.mp3|dragonflight/mus_101_volcanic_2_b\.mp3|dragonflight/mus_101_volcanic_2_h\.mp3|dragonflight/mus_101_aberrus_a\.mp3|dragonflight/mus_101_aberrus_c\.mp3)$,1,Aberrus's Lab and Neltharion music: Nefarian's experiments follow his father's
+Temple of Ahn'Qiraj,,file:^(battleforazeroth/mus_82_fromthedepths_1_b\.mp3|battleforazeroth/mus_82_fromthedepths_1_d\.mp3|battleforazeroth/mus_83_oldmadeye_a\.mp3|battleforazeroth/mus_83_whispererintheshadows_c\.mp3|battleforazeroth/mus_82_fromthedepths_1_e\.mp3|battleforazeroth/mus_83_whispererintheshadows_i\.mp3|battleforazeroth/mus_83_forgingnyalotha_j\.mp3|battleforazeroth/mus_83_forgingnyalotha_k\.mp3|battleforazeroth/mus_83_oldmadeye_l\.mp3)$,1,Ny'alotha's interior and N'Zoth's mind music for an Old God's raid
+Temple of Ahn'Qiraj,,file:^(zonemusic/ahnqiraj/ahnqirajkingroom\.mp3|zonemusic/ahnqiraj/ahnqirajtriangleroom1\.mp3|zonemusic/ahnqiraj/ahnqirajtriangleroom2\.mp3|zonemusic/ahnqiraj/ahnqirajtriangleroom3\.mp3|zonemusic/ahnqiraj/ahnqirajtriangleroom4\.mp3|zonemusic/ahnqiraj/ahnqirajtriangleroom5\.mp3|zonemusic/ahnqiraj/ahnqirajtriangleroom6\.mp3|zonemusic/ahnqiraj/ahnqirajtriangleroom7\.mp3)$,1,"Retail's own sets for this raid (TriangleRoom, KingRoom)"
+Ahn'Qiraj,,file:^(battleforazeroth/mus_83_oldmadeye_d\.mp3|battleforazeroth/mus_83_oldmadeye_e\.mp3|battleforazeroth/mus_83_scaredofthedark_t\.mp3|battleforazeroth/mus_83_scaredofthedark_u\.mp3)$,1,Ny'alotha's exterior music for an Old God's exterior
+Ruins of Ahn'Qiraj,,file:^(midnight/mus_1215_kithix_raid_a\.mp3|midnight/mus_1215_kithix_raid_b\.mp3|midnight/mus_1215_kithix_raid_c\.mp3|midnight/mus_1215_kithix_raid_h\.mp3)$,1,"Retail's Aqir Invasion, for the silithid swarm"
+Naxxramas,The Military Quarter,file:^(zonemusic/icecrownraid/ir_walkb_01\.mp3|zonemusic/icecrownraid/ir_walkd_01\.mp3|zonemusic/icecrownraid/ir_walkf_01\.mp3|zonemusic/icecrownraid/ir_walkf_06\.mp3|zonemusic/icecrownraid/ir_walkg_06\.mp3|zonemusic/icecrownraid/ir_walkz_01\.mp3)$,1,Icecrown Citadel's Deathwhisper floor: death knights and cultists
+Naxxramas,The Plague Quarter,file:^(shadowlands/mus_90_mx_deathisabattlefield_plaguesb\.mp3|shadowlands/mus_90_mx_sansprimus_paranoid_a\.mp3)$,1,Plaguefall's interior; its other plague track goes to Kel'Thuzad
+Naxxramas,The Construct Quarter,file:^(shadowlands/mus_90_mx_deathisabattlefield_i\.mp3|shadowlands/mus_90_mx_deathisabattlefield_j\.mp3|shadowlands/mus_90_mx_deathisabattlefield_k\.mp3)$,1,Necrotic Wake's necropolis interior: abominations in a necropolis
+Naxxramas,Kel'Thuzad's Chamber,file:^(shadowlands/mus_90_mx_deathisabattlefield_plaguesc\.mp3|shadowlands/mus_91_sanctum_of_domination_d\.mp3|shadowlands/mus_91_sanctum_of_domination_e\.mp3)$,1,Kel'Thuzad's Sanctum of Domination walk and final-phase music
+Razorfen Kraul,,^DGN 100 Brackenhide - Music - Base Walk$,1,Brackenhide Hollow's beast-tribe warren for a thorny quilboar den
+Razorfen Downs,,^DGN 100 Brackenhide - Music - Rot Walk$,1,Brackenhide's rot for undead-infested quilboar
+Blackfathom Deeps,,^DGN_80_ShrineOfStorms_(Walk|Shadows)$,1,Shrine of the Storm's flooded temple with Old God ties
+Wailing Caverns,,^DGN_90_AW_MistsofTirnaScithe_Oaken$,1,Mists of Tirna Scithe for a corrupted dreaming wild
+Maraudon,,^DGN 100 Nokhud Offensive - Music - Base Walk$,1,Nokhud Offensive's centaur music for Maraudon's centaur
+Shadowfang Keep,,^DGN_80_Waycrest_Hallway_Walk_NoOrgan$,1,Waycrest Manor's halls for a haunted Gothic keep
+Zul'Farrak,,^DGN_80_TempleofSethraliss$,1,Temple of Sethraliss for a desert temple
+The Temple of Atal'Hakkar,,^Dungeon 12.1 - Altar of Fangs - General - Walk$,1,Altar of Fangs' serpent and venom music for a troll temple
+Blackrock Spire,,"^RAID 101 Aberrus, The Shadowed Crucible - Neltharion Walk$",1,Neltharion's music for his son Nefarian's lair
+Old Hillsbrad Foothills,,^DGN 1015 - Infinite Dungeon - Chronology 1 - Walk B$,1,Dawn of the Infinite for a Caverns of Time dungeon against the Infinite Dragonflight
+The Black Morass,,^DGN 1015 - Infinite Dungeon - Epoch Watch 1 - Walk$,1,Dawn of the Infinite's time-rift invasion music for a time-rift dungeon
+The Deadmines,,^Dungeon 11.0 - Darkflame Cleft - Tracks - Walk$,1,Darkflame Cleft's mine-cart tunnels for a mine dungeon
+Scarlet Monastery,,^Dungeon 11.0 - Priory - Cathedral - Walk$,1,Priory of the Sacred Flame's cathedral for zealots of the Light
+Blackrock Depths,,^DGN_80_TolDagor_(Outside|Inside_Lower|Inside_Upper|Armory|Summit)$,1,User's pick after sampling: Tol Dagor's prison for the Dark Iron prison and works
+Zul'Farrak,,^Dungeon 12.0 - Den of Nalorakk - .* - Walk$,1,User's pick after sampling: Den of Nalorakk's troll music
+The Temple of Atal'Hakkar,,^DGN_90_AW_DeOtherSide_(Start|ZG_Walk|AW_Walk|MG_Walk)$,1,User's pick after sampling: De Other Side's loa and Zul'Gurub music
+Razorfen Kraul,,^Dungeon 12.0 - Maisara Caverns - (Depths|General) - Walk$,1,User's pick after sampling: Maisara Caverns
+Uldaman,,^DGN 100 Halls of Infusion - (Base|Water) Walk$,1,User's pick after sampling: Halls of Infusion's titan music
+Scarlet Monastery,,^DGN_90_RD_HallsOfAtonement_(Cathedral|Walk)$,1,User's pick after sampling: Halls of Atonement's Gothic penitence
+Scholomance,,^DGN_90_MX_TheaterofPain_(GeneralWalk|AbomWalk|LichWalk)$,1,User's pick after sampling: Theater of Pain's necromancy and lich music
+Maraudon,,^Dungeon 11.0 - Arakara - (Overlook|Shredded Strands|Underache) - Walk$,1,User's pick after sampling: Ara-Kara's caverns
+Winterspring,Mazthoril,^Zone 100 AzureSpan - Blue Dragon$,1,The Azure Archives' music for a blue dragon stronghold
+Desolace,Kolkar Village,file:^dragonflight/mus_100_ohnahran_centaur_4_a\.mp3$,1,Ohn'ahran centaur camp music for a centaur village
+Desolace,Gelkis Village,file:^dragonflight/mus_100_ohnahran_centaur_4_b\.mp3$,1,Ohn'ahran centaur camp music for a centaur village
+Desolace,Magram Village,file:^dragonflight/mus_100_ohnahran_centaur_4_h\.mp3$,1,Ohn'ahran centaur camp music for a centaur village
+Moonglade,Stormrage Barrow Dens,^Zone 102 - Emerald Dream - Tunnels - Peaceful - Walk$,1,Barrows of Reverie's music for a druid barrow den
+Feralas,Dream Bough,file:^dragonflight/mus_100_ohnahran_groves_3_(a|c)\.mp3$,1,Merithra's Watch groves for a green dragon Emerald Dream portal
+Feralas,Dream Bough,file:^dragonflight/mus_100_ohnahran_groves_4_(a|h)\.mp3$,1,Emerald Gardens music for a green dragon Emerald Dream portal
+Duskwood,Twilight Grove,file:^dragonflight/mus_100_ohnahran_groves_3_(b|h)\.mp3$,1,Merithra's Watch groves for a green dragon Emerald Dream portal
+Duskwood,Twilight Grove,file:^dragonflight/mus_100_ohnahran_groves_4_b\.mp3$,1,Emerald Gardens music for a green dragon Emerald Dream portal
+Un'Goro Crater,,^Zone 100 Waking Shore - Wilds$,1,The Waking Shores' primal wilds for a primal crater
+Felwood,,^Zone 102 - Emerald Dream - Forest - Flame - Walk$,1,Firebreach and The Char's burnt forest for a damaged forest
+Moonglade,Shrine of Remulos,^ZONE_90_AW_Amphitheater$,1,Fae performance stage by a lake; a druid gathering place by the water
+Feralas,,^ZONE_90_AW_Devious$,1,"Tricksy, overgrown fae woods; Feralas is the wildest forest"
+Moonglade,,^ZONE_90_AW_GroveofAwakening$,1,Wildseeds regrown into spirits; a tended druid haven
+Duskwood,,^ZONE_90_AW_Hollow_Drust$,1,Drust are dark forest witches; Duskwood already has Drustvar music
+Felwood,Jadefire Run,^ZONE_90_AW_Hunger$,1,"Gorm-eaten, drained land; a sick forest"
+Darkshore,,^ZONE_90_AW_MelancholyDream_GeneralWalk$,1,Ardenweald's base mood is dusky and mournful; matches Darkshore's dim coast forest
+Teldrassil,Starbreeze Village,^ZONE_90_AW_Mischief$,1,Playful fae glades; light night elf village
+Felwood,Emerald Sanctuary,^ZONE_90_AW_Tree_InDanger$,1,Tree under threat; druid refuge in a dying forest
+Felwood,Irontree Woods,^ZONE_90_AW_Tree_Withered$,1,"No retail place, but withered tree fits well"
+Moonglade,,^ZONE_90_AW_QueensConservatory_Walk$,1,Tended garden of wildseeds; a tended druid haven
+Elwynn Forest,,^ZONE_90_BA_General_Walk$,1,"Bright, noble, serene; the brightest open zone"
+Elwynn Forest,Northshire Valley,^ZONE_90_BA_Garden_Walk$,1,Calm gardens and pools; peaceful abbey valley
+Elwynn Forest,Northshire Valley,^ZONE_90_BA_Kyrian_Training_Walk$,1,Aspirants beginning their path; new paladins and priests start here
+Scarlet Monastery,,^ZONE_90_BA_Forsworn_LIGHT_Walk$,1,Zealots turned on their order; the Scarlet Crusade is the same story
+Western Plaguelands,Sorrow Hill,^ZONE_90_BA_Maldraxxus_Walk$,1,Undead invading holy ground
+Eastern Plaguelands,Plaguewood,^ZONE_90_MX_HouseofRituals_Domination$,1,Dark ritual vault; the Scourge heart of the plaguelands
+Eastern Plaguelands,Terrordale,^ZONE_90_MX_HouseofEyes_Walk$,1,Spies and spiders in a blighted land
+Stratholme,,^ZONE_90_MX_HouseoftheChosen_Walk$,1,Undead war host and forges
+Naxxramas,,^ZONE_90_MX_Necropolis_Walk$,1,Floating necropolises; Naxxramas is one
+Stranglethorn Vale,Gurubashi Arena,^ZONE_90_MX_TheaterofPain_Walk$,1,A bloodsport arena
+Duskwood,Darkshire,^ZONE_90_RD_Courtyard$,1,Gothic town under watch; Darkshire is the same image
+Duskwood,Raven Hill,^ZONE_90_RD_Ruins$,1,Abandoned hamlets and crypts
+Burning Steppes,,^ZONE_90_RD_Scorched$,1,"Burned, ashen land"
+Swamp of Sorrows,,^ZONE_90_RD_Swamp$,1,"Dark mire, direct match"
+Scarlet Monastery,,^ZONE_90_RD_Interior_Chapel$,1,Gothic manor chapel; already has Halls of Atonement
+Duskwood,Raven Hill Cemetery,^ZONE_90_RD_Interior_Dark_Verb$,1,Catacombs and crypts
+Scholomance,,^ZONE_90_RD_Interior_Verb$,1,Forbidden Library; a dark school
+Eastern Plaguelands,Plaguewood,^ZONE_90_MAW_Prologue_General_Walk$,1,Death realm dread; nearest Scourge heart
+Blasted Lands,,^ZONE_90_MAW_Wilds_GeneralWalk$,1,"Barren, broken wastes"
+Naxxramas,,^ZONE_90_MAW_Fortress_Walk$,1,Jailer's fortress; a death fortress
+Azshara,,^ZONE_91_MAW_Korthia_GeneralWalk$,1,Shattered ancient city of knowledge; Azshara is ruined ancient grandeur
+Azshara,Ruins of Eldarath,^ZONE_91_MAW_Korthia_KeepersRespite$,1,Ancient ruins with lore keepers
+Uldaman,,^ZONE_91_MAW_Korthia_Vault$,1,Titan-like vault of secrets
+Uldaman,,^ZONE_91_MAW_Korthia_Vault_Interior_Walk$,1,Inner vault chambers
+Tanaris,Gadgetzan,^ZONE_90_OR_Broker_Walk$,1,Exotic traders' market
+Un'Goro Crater,Marshal's Refuge,^ZONE_92_ZM_Lush_Garden$,1,Lush creation garden
+Un'Goro Crater,Fire Plume Ridge,^ZONE_92_ZM_Lush_Forge_Provis$,1,Forge of creation
+Uldaman,,^ZONE_92_ZM_Caves_Automa$,1,Automa caves; Uldaman's stone keepers
+Uldaman,,^ZONE_92_ZM_Caves_Base$,1,Precursor caves
+Uldaman,,^ZONE_92_ZM_Interiors_Base$,1,First-Ones interior
+Uldaman,,^ZONE_92_ZM_Interiors_Large$,1,Large First-Ones interior
+Uldaman,,^ZONE_92_ZM_Interiors_Tension$,1,Tense First-Ones interior
+Ahn'Qiraj,,^ZONE_92_ZM_Interiors_Desert$,1,Desert crypts
+Ruins of Ahn'Qiraj,,^ZONE_92_ZM_SepulcherExterior$,1,Imposing sealed tomb in the desert
+Ahn'Qiraj,,^RAID_92_Sepulcher_Terrestrial_Walk_Foyer$,1,Grand sealed entrance
+Uldaman,,^RAID_92_Sepulcher_Terrestrial_Walk_Creation$,1,"Genesis cradle, titan making"
+Naxxramas,,^RAID_91_Torghast_Sanctum_Floor1_GeneralWalk$,1,Jailer's raid; a death fortress
+Naxxramas,,^RAID_91_Torghast_Sanctum_Floor3_KelThuzad_Phylactery$,1,Kel'Thuzad's phylactery
+Scarlet Monastery,,^RAID_90_RD_Chamber_General_Walk$,1,Gothic castle halls
+Deadwind Pass,Karazhan,^RAID_90_RD_Ballroom_PreFight$,1,Ballroom; Karazhan is famous for its opera and ballroom
+Deadwind Pass,Karazhan,^RAID_90_RD_Ballroom_Intermission$,1,Ballroom; same idea
+Undercity,,^RAID_90_RD_Sewer_Walk$,1,Sewers
+Ashenvale,,^DGN_90_AW_MistsofTirnaScithe_Oaken$,1,Forest court
+Stratholme,,^DGN_90_BA_NecroticWake_GeneralWalk$,1,Undead forces in a holy city
+Western Plaguelands,The Writhing Haunt,^DGN_90_MX_Plaguefall_GeneralWalk$,1,Slime and plague
+Western Plaguelands,The Writhing Haunt,^DGN_90_MX_Plaguefall_InteriorWalk$,1,Plague interior
+Shadowfang Keep,,^DGN_90_RD_SanguineDepths_Walk1$,1,Vampire dungeons under a castle
+Shadowfang Keep,,^DGN_90_RD_SanguineDepths_Walk2$,1,Vampire dungeons under a castle
+Tirisfal Glades,,^Zone_925_Tirisfal_LordaeronExterior_Walk$,1,Lordaeron itself; direct match
+Western Plaguelands,Ruins of Andorhal,^ZONE_91_Ch7_BA_UtherDoubt_Memory3$,1,"Retail plays this at Andorhal; same place, Forever's name for it"
+Winterspring,,^EVENT_90_Prologue_Icecrown_GeneralWalk$,1,Frozen Scourge war theme; no Northrend in Forever
+Eastern Plaguelands,Light's Hope Chapel,^EVENT_90_Prologue_Icecrown_ArgentTourneymentWalk$,1,Argent theme at the Argent Dawn's home

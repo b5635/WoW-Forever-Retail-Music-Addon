@@ -115,6 +115,24 @@ def main():
               [[name, rel, seconds_of[rel], status_of[rel], places_of[rel], "; ".join(sorted(retail_places[name])[:8])]
                for name, files in sorted(all_sets.items()) for rel in sorted(files)])
 
+    def top_zone(area):
+        seen = set()
+        while area["ParentAreaID"] in m.R.areas and area["ID"] not in seen:
+            seen.add(area["ID"])
+            area = m.R.areas[area["ParentAreaID"]]
+        return area["AreaName_lang"]
+
+    place_rows = set()
+    for a in m.R.areas.values():
+        name = m.R.setname(a["ZoneMusic"])
+        if name:
+            place_rows.add((name, top_zone(a), a["AreaName_lang"], "area"))
+    for r in m.R.wmo:
+        name, area = m.R.setname(r["ZoneMusic"]), m.R.areas.get(r["AreaTableID"])
+        if name and area and r["AreaName_lang"]:
+            place_rows.add((name, top_zone(area), r["AreaName_lang"], "interior"))
+    write_csv("retail_set_places.csv", ["retail_set", "zone", "place", "kind"], sorted(place_rows))
+
     status = collections.Counter(m.status(p) for p in places)
     total = collections.Counter()
     for counter in by_folder.values():

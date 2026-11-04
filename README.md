@@ -5,7 +5,7 @@ Forever's own, plus music shared by subzones that play the same Forever tracks; 
 there's nothing to add, the game plays its music as usual.
 Type `/rm` in game for what's playing, `/rm help` for the commands. The settings are under
 Options > AddOns > Retail Music, or `/rm options`. Its Places page lists every place with music,
-under Dungeons, Raids, Capitals and Zones, with track counts. It's read-only.
+under Dungeons, Raids, Capitals, Battlegrounds and Zones, with track counts. It's read-only.
 
 A subzone with no music of its own plays its zone's. One with music of its own depends on two
 settings, both also in the tester:
@@ -63,8 +63,10 @@ Run `tools\mapping.bat`, then open `reports\`:
 
 Run `tools\music_tester.bat` to play each zone and subzone's music from `Data\Data.lua`,
 shuffled as in game. Forever's tracks that aren't in `sound\music` can only play in game: they're
-greyed out, and logged when the shuffle rolls them. The Zones tab has Dungeons, Raids, Capitals and
-Zones tabs, set in `mapping\place_types.csv`; each shows how many places match the search. Pick a category to list only its subzones;
+greyed out, and logged when the shuffle rolls them. The Zones tab has Dungeons, Raids, Capitals, Battlegrounds and
+Zones tabs, set in `mapping\place_types.csv`; each shows how many places match the search. The place list shows each place's unique
+ticked tracks (Tracks) and the same including its subzones and their categories (With subzones), whatever the preview
+toggles are set to; click a column heading to sort by it, and again to reverse. Pick a category to list only its subzones;
 the subzone list shows each one's category in brackets. The Categories tab lists a category's
 tracks and the subzones using it, and plays from it alone.
 
@@ -106,10 +108,11 @@ Edit these, run `tools\mapping.bat`, then `/reload`:
 - `mapping\same_as_zone.csv`: subzones ticked "Same as zone" in the tester.
 
 To go through a whole expansion, ask Claude to walk it (the `walk-expansion` skill), or run
-`python tools\walkthrough.py next legion`. Each stop is a zone or instance, and it writes
+`python tools\walkthrough.py next legion`. Each stop is a retail zone or instance, and it writes
 `.walkthrough\legion.html`, a page you open in your browser to play that stop's tracks. Decisions are kept in
-`mapping\walkthrough.csv`, so you can stop and resume. Stops are grouped from retail's set names, so some
-groupings are rough.
+`mapping\walkthrough.csv`, so you can stop and resume. Zone stops are grouped by the retail places that play
+each set, and every set lists those zones and subzones. Dungeons and raids, and which expansion a set belongs to,
+still come from set names, so those can be rough.
 
 ## Where the mapping comes from
 

@@ -559,7 +559,7 @@ BuildPanel()
 -- The Places list: Options > AddOns > Retail Music > Places. Read-only.
 -------------------------------------------------------------------------------
 local PLACE_TABS = {
-    { "dungeon", "Dungeons" }, { "raid", "Raids" }, { "capital", "Capitals" }, { "zone", "Zones" },
+    { "dungeon", "Dungeons" }, { "raid", "Raids" }, { "capital", "Capitals" }, { "battleground", "Battlegrounds" }, { "zone", "Zones" },
 }
 
 local function BuildPlaces()

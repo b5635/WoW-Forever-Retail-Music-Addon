@@ -45,7 +45,7 @@ ATTEMPTS = 8
 
 WHOLE_ZONE = "(whole zone)"
 ALL_CATEGORIES = "All categories"
-PLACE_TYPES = (("dungeon", "Dungeons"), ("raid", "Raids"), ("capital", "Capitals"), ("zone", "Zones"))
+PLACE_TYPES = (("dungeon", "Dungeons"), ("raid", "Raids"), ("capital", "Capitals"), ("battleground", "Battlegrounds"), ("zone", "Zones"))
 LENGTH_WARNING = 2  # seconds a file may differ from Data.lua before it's logged
 TICK_MS = 250
 BUILD_DELAY_MS = 500  # lets a few clicks share one rebuild
@@ -57,6 +57,7 @@ UNTICKED = "\u2610"
 INHERITS = "="  # no box: it has no music of its own, so it already plays its zone's
 INCLUDE_COLUMN = "#1"
 SAME_COLUMN = "#3"
+ZONE_COLUMNS = {"zone": ("Place", 190), "own": ("Tracks", 65), "total": ("With subzones", 95)}
 MAPPED = {"official": "Retail", "suggested": "AI", "category": "AI", "Forever": "Forever"}
 NOT_RECORDED = "N/A"
 
@@ -333,6 +334,37 @@ def build_pool(data, native_paths, o, s, n, c, owners=None):
     }
 
 
+def unique_track_counts(data, native_paths):
+    """zone -> (unique tracks in the zone's own lists, the same including its subzones and their
+    categories). Unticked tracks aren't in Data.lua, so they don't count. A Forever track and a
+    retail pick with the same file under music/ are one track."""
+
+    def retail(list_id):
+        return {seq(data["Tracks"][i])[0].replace("\\", "/").lower() for i in seq(data["Lists"].get(list_id, {}))}
+
+    def forever(list_id):
+        found = set()
+        for fid in seq(data["NativeLists"].get(list_id, {})):
+            rel = native_paths.get(fid)
+            found.add(rel.replace("\\", "/").lower() if rel else fid)
+        return found
+
+    def tracks(place):
+        return retail(place.get("o", 0)) | retail(place.get("s", 0)) | forever(place.get("n", 0))
+
+    counts = {}
+    for name, zone in data["Zones"].items():
+        own = tracks(zone)
+        total = set(own)
+        for sub in zone.get("subs", {}).values():
+            total |= tracks(sub)
+            category = data["Categories"].get(sub.get("c"))
+            if category:
+                total |= retail(category["list"])
+        counts[name] = (len(own), len(total))
+    return counts
+
+
 def unticked_entries(data, native_paths, c, owners=None):
     """The tracks unticked for what's showing: listed, but not in the pool."""
     owners = owners or {}
@@ -508,6 +540,9 @@ class App:
         self.zone = None
         self.sub = None
         self.shown_subs = []
+        self.shown_zones = []
+        self.track_counts = {}   # zone -> (its own unique tracks, including subzones)
+        self.zone_sort = ("zone", False)  # the list's sort column, and whether it's descending
         self.category = None     # the category picked in the Categories tab
         self.shown_categories = []
         self.addon_active = False
@@ -570,8 +605,8 @@ class App:
             self.type_tabs.add(ttk.Frame(self.type_tabs))
         self.type_tabs.select(len(PLACE_TYPES) - 1)  # Zones
         self.type_tabs.bind("<<NotebookTabChanged>>", lambda _: self.fill_zones())
-        self.zones = self.listbox(places, 2)
-        self.zones.bind("<<ListboxSelect>>", lambda _: self.zone_selected())
+        self.zones = self.zone_tree(places, 2)
+        self.zones.bind("<<TreeviewSelect>>", lambda _: self.zone_picked())
         ttk.Label(places, text="Subzone").grid(row=3, column=0, sticky="w", pady=(4, 0))
         self.subs = self.subzone_tree(places, 4)
         self.subs.bind("<<TreeviewSelect>>", lambda _: self.sub_selected())
@@ -701,6 +736,21 @@ class App:
         box.configure(yscrollcommand=scroll.set)
         return box
 
+    def zone_tree(self, parent, row):
+        frame = ttk.Frame(parent)
+        frame.grid(row=row, column=0, sticky="nsew")
+        frame.columnconfigure(0, weight=1)
+        frame.rowconfigure(0, weight=1)
+        tree = ttk.Treeview(frame, columns=tuple(ZONE_COLUMNS), show="headings", selectmode="browse")
+        for column, (title, width) in ZONE_COLUMNS.items():
+            tree.heading(column, text=title, anchor="w", command=lambda c=column: self.sort_zones(c))
+            tree.column(column, width=width, minwidth=width, stretch=column == "zone", anchor="w")
+        tree.grid(row=0, column=0, sticky="nsew")
+        scroll = ttk.Scrollbar(frame, command=tree.yview)
+        scroll.grid(row=0, column=1, sticky="ns")
+        tree.configure(yscrollcommand=scroll.set)
+        return tree
+
     @staticmethod
     def subzone_tree(parent, row):
         frame = ttk.Frame(parent)
@@ -749,6 +799,7 @@ class App:
                 self.root.destroy()
             return
         self.missing.clear()
+        self.track_counts = unique_track_counts(self.data, self.native_paths)
         self.log(
             f"Read Data.lua: {len(self.data['Zones'])} zones, {len(self.data['Tracks'])} tracks, "
             f"{len(self.data['Native'])} Forever tracks, {len(self.data['Categories'])} categories."
@@ -787,22 +838,46 @@ class App:
             self.type_tabs.tab(at, text=f"{title} ({sum(place_type(z) == kind for z in found)})")
         wanted_type = PLACE_TYPES[self.type_tabs.index("current")][0]
         names = [z for z in found if place_type(z) == wanted_type]
-        self.zones.delete(0, "end")
-        self.zones.insert("end", *names)
+        column, descending = self.zone_sort
+        if column != "zone":
+            at = 0 if column == "own" else 1
+            names.sort(key=lambda z: self.track_counts[z][at], reverse=descending)
+        elif descending:
+            names.reverse()
+        self.shown_zones = names
+        self.zones.delete(*self.zones.get_children())
+        for at, zone in enumerate(names):
+            self.zones.insert("", "end", iid=str(at), values=(zone, *self.track_counts[zone]))
         if names:
-            at = names.index(self.zone) if self.zone in names else 0
+            at = str(names.index(self.zone) if self.zone in names else 0)
             self.zones.selection_set(at)
+            self.zones.focus(at)
             self.zones.see(at)
             self.zone_selected()
         else:
             self.subs.delete(*self.subs.get_children())
             self.shown_subs = []
 
+    def sort_zones(self, column):
+        """A click reverses the column already sorted. Counts start highest first."""
+        current, descending = self.zone_sort
+        self.zone_sort = (column, not descending if column == current else column != "zone")
+        for name, (title, _) in ZONE_COLUMNS.items():
+            arrow = (" ▼" if self.zone_sort[1] else " ▲") if name == column else ""
+            self.zones.heading(name, text=title + arrow)
+        self.fill_zones()
+
+    def zone_picked(self):
+        """Filling the list selects a row too, and has already dealt with it."""
+        selected = self.zones.selection()
+        if selected and self.shown_zones[int(selected[0])] != self.zone:
+            self.zone_selected()
+
     def zone_selected(self):
-        selected = self.zones.curselection()
+        selected = self.zones.selection()
         if not selected:
             return
-        zone = self.zones.get(selected[0])
+        zone = self.shown_zones[int(selected[0])]
         changed = zone != self.zone
         self.zone = zone
         self.shown_subs = [WHOLE_ZONE] + sorted(self.matches(zone)[1], key=str.lower)
