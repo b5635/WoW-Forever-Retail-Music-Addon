@@ -1,0 +1,151 @@
+# My theme-based picks for music retail doesn't place in vanilla zones. Not Blizzard's.
+# Lines starting with # are ignored. Set enabled to 0 to drop a row, or add your own.
+# retail_set is a pattern matched against retail's music set names; reports\retail_sets.csv
+# lists them all, with which ones are still unused. Battle, boss and PvP sets are skipped.
+# Or file:pattern, matched against the paths of files in music\, for music retail doesn't have.
+# After changing this file, run tools\mapping.bat and /reload in game.
+zone,subzone,retail_set,enabled,note
+Ashenvale,,Val.?sharah.*(Walk|General),1,Val'sharah's forests
+Ashenvale,,Zone-70-Suramar-Forest-General-Walk,1,Suramar's night elf woods
+Moonglade,,Zone-70-Suramar-Forest-General-Walk,1,Suramar's night elf woods
+Moonglade,,ZONE_90_AW_Serene,1,Ardenweald at peace
+Teldrassil,,ZONE_90_AW_Serene,1,Ardenweald at peace
+Felwood,,Zone-70-Suramar-Corrupted-Walk,1,corrupted night elf land
+Thunder Bluff,,Zone-70-Highmountain-ThunderTotem-Walk,1,Thunder Totem
+Mulgore,,Zone-70-Highmountain-River-Walk,1,Highmountain tauren
+The Barrens,,Zone 100 Ohnahran Plains - Plains - Plains,1,open grassland
+Duskwood,,ZONE_80_Drustvar_Walk,1,Drustvar's dark woods
+Duskwood,Raven Hill Cemetery,ZONE_80_Drustvar_BarrowknollCemetery,1,a Drustvar cemetery
+Silverpine Forest,,ZONE_80_Drustvar_Walk,1,Drustvar's dark woods
+Wetlands,Menethil Harbor,ZONE_80_TiragardeSound_Harbormaster,1,Kul Tiran harbor
+Swamp of Sorrows,,ZONE_80_Nazmir_GeneralWalk,1,Nazmir's swamp
+Stranglethorn Vale,,ZONE_80_Zuldazar_GeneralWalk,1,troll jungle
+Stranglethorn Vale,Zul'Gurub,ZONE_80_Zuldazar_Atal'Dazar,1,troll temple
+The Hinterlands,Jintha'Alor,ZONE_80_Zuldazar_BloodMagic,1,troll blood magic
+Eastern Plaguelands,,ZONE_90_MX_Maldraxxus_GeneralWalk,1,Maldraxxus's undeath
+Western Plaguelands,,ZONE_90_MX_Maldraxxus_GeneralWalk,1,Maldraxxus's undeath
+Tirisfal Glades,,^ZONE_90_RD_.*(Walk|General)|^RAID_90_RD_Dark_Walk$,1,Revendreth's gothic gloom
+Tirisfal Glades,Scarlet Monastery,^ZONE_90_RD_.*(Walk|General)|^RAID_90_RD_Dark_Walk$,1,Revendreth's gothic gloom
+Winterspring,,Zone 100 AzureSpan - (Frost|Tundra),1,Azure Span's snow
+Searing Gorge,,Zone 100 Waking Shore - Volcanic,1,volcanic shore
+Burning Steppes,,Zone 100 Waking Shore - Volcanic,1,volcanic shore
+Ironforge,The Great Forge,Zone 11.0 - Ringing Deeps - Industrial - Foundry - Walk,1,earthen forge
+Dun Morogh,Gnomeregan,Zone 11.0 - Ringing Deeps - Industrial - General - Walk,1,underground works
+Feralas,,Zone-50-KW-Jungle-GeneralWalk,1,Krasarang's jungle
+Un'Goro Crater,,Zone-60-Gorgrond-Jungle,1,Gorgrond's jungle
+Tanaris,,ZONE_80_Vol'dun_GeneralWalk,1,Vol'dun's desert
+Silithus,,ZONE_80_Vol'dun_GeneralWalk,1,Vol'dun's desert
+Scholomance,,Zone-50-Scholomance-(GeneralWalk|HeadmastersStudy|TheReliquary|TheUpperStudy|ChamberofSummoning),1,retail's Scholomance remake
+Stratholme,,^Zone-Stratholme,1,Stratholme and Culling of Stratholme
+Uldaman,,^DGN 100 Uldaman,1,Dragonflight's Uldaman dungeon
+Blackrock Depths,,^RAID - 11.0.5 - Blackrock Depths,1,the 11.0.5 Blackrock Depths raid
+Scarlet Monastery,,^Zone-50-SM-Dungeon-Scarlet|^Dungeon 12.0 - Scarlet Monastery,1,retail's Scarlet Monastery
+Karazhan Crypts,,Zone-70-Artif-KarazhanCatacomb-Walk,1,Legion's Karazhan catacombs
+Deadwind Pass,,^Zone-71-KarazhanOutsideWalk$,1,Legion's Karazhan exterior
+The Hinterlands,,^Zone-TheHinterlands$|^Zone-GrizzlyHills,1,its unused retail set and Grizzly Hills
+Blackwing Lair,,^Zone-BlackwingDescent$,1,Blackwing Descent
+Molten Core,,Zone-FL-FirelandsGeneralWalk|Zone-60-Dungeon-BlackRock-Foundry-(BlackForge|SlagWorks),1,Firelands and Blackrock Foundry
+Naxxramas,,Zone-IcecrownRaidFloor2Plague,1,Icecrown's Plagueworks
+Gnomeregan,,Zone 11.0 - Ringing Deeps - Industrial - General - Walk,1,underground works
+Ruins of Ahn'Qiraj,,Zone_83_Uldum_Aquir_Madness_1,1,Uldum's Aqir
+Elwynn Forest,,Zone 11.0 - Hallowfall - (Base|Northern Farms) - Light - Walk,1,Hallowfall's human farmland
+Westfall,,Zone 11.0 - Hallowfall - (Northern Farms|Southern Farm) - Dark - Walk,1,Hallowfall's darkened farms
+Hillsbrad Foothills,,ZONE_80_StormsongValley_Walk,1,Stormsong's farmland and coast
+Blasted Lands,,Zone-62-Tanaan-(General|Fel)-Walk|^Zone-HellfirePeninsula$,1,Tanaan and Hellfire
+Azshara,,Zone-70-Azsuna-(GeneralWalk|Sombre-walk|Walk-B|Walk-C),1,Azsuna's Highborne ruins
+Dun Morogh,,^Zone-StormpeaksGeneralWalk$,1,Storm Peaks snow
+Un'Goro Crater,,^Zone-SholazarBasin$,1,Sholazar's titan jungle
+Darnassus,,Zone 102 - Emerald Dream - Hub - Amirdrassil - Walk,1,Amirdrassil's night elf hub
+Undercity,,Event_80_Lordaeron_H_UC_Walk|Zone_925_Tirisfal_LordaeronInterior_Walk,1,Lordaeron interior and Undercity
+Ironforge,,Zone 11.0 - Isle Of Dorn - Hub - Dornogal - Walk,1,Dornogal's earthen city
+Orgrimmar,Cleft of Shadow,^Zone-Orgrimmar_CleftofShadow$,1,retail's music for the Cleft; Forever's interior has the same name
+Orgrimmar,Grommash Hold,^Zone-Orgrimmar_GrommashHold$,1,retail's music for Grommash Hold; Forever's interior has the same name
+Orgrimmar,Valley of Spirits,^Zone-Orgrimmar_ValleyOfSpirits$,1,retail's music for the valley; Forever's interior has the same name
+Orgrimmar,Valley of Honor,^Zone_83_AR_Vulpera_Orgrimmar_ValleyofHonor$,1,retail's music for the valley; Forever's interior has the same name
+Orgrimmar,Valley of Strength,^Zone-Orgrimmar$,1,retail plays the city's set here
+Orgrimmar,The Drag,^Zone-Orgrimmar_GoblinSlums$,1,retail has no set for The Drag; the Goblin Slums are part of it
+Orgrimmar,Valley of Wisdom,^Zone-Orgrimmar_GrommashHold$,1,retail has no set for the valley; Grommash Hold stands in it
+Stormwind City,,file:^warcraft3/wc3_(lordaeron_fall|last_days_of_the_alliance|blackrock_and_roll|frostmourne)\.,1,Warcraft 3 human music
+Elwynn Forest,,file:^warcraft3/wc3_(lordaeron_fall|last_days_of_the_alliance|blackrock_and_roll|frostmourne)\.,1,Warcraft 3 human music
+Westfall,,file:^warcraft3/wc3_(lordaeron_fall|last_days_of_the_alliance|blackrock_and_roll|frostmourne)\.,1,Warcraft 3 human music
+Redridge Mountains,,file:^warcraft3/wc3_(lordaeron_fall|last_days_of_the_alliance|blackrock_and_roll|frostmourne)\.,1,Warcraft 3 human music
+Alterac Mountains,,file:^warcraft3/wc3_(lordaeron_fall|last_days_of_the_alliance|blackrock_and_roll|frostmourne)\.,1,Warcraft 3 human music
+Alterac Mountains,Strahnbrad,file:^warcraft3/wc3_(lordaeron_fall|last_days_of_the_alliance|blackrock_and_roll|frostmourne)\.,1,Warcraft 3 human music
+Hillsbrad Foothills,,file:^warcraft3/wc3_(lordaeron_fall|last_days_of_the_alliance|blackrock_and_roll|frostmourne)\.,1,Warcraft 3 human music
+Silverpine Forest,,file:^warcraft3/wc3_(blight|carrion_waves|arcane_echoes)\.,1,Warcraft 3 undead music
+Tirisfal Glades,,file:^warcraft3/wc3_(blight|carrion_waves|arcane_echoes)\.,1,Warcraft 3 undead music
+Tirisfal Glades,Ruins of Lordaeron,file:^warcraft3/wc3_(blight|carrion_waves|arcane_echoes)\.,1,Warcraft 3 undead music
+Undercity,Ruins of Lordaeron,file:^warcraft3/wc3_(blight|carrion_waves|arcane_echoes)\.,1,Warcraft 3 undead music
+Stratholme,,file:^warcraft3/wc3_(blight|carrion_waves|arcane_echoes)\.,1,Warcraft 3 undead music
+Scholomance,,file:^warcraft3/wc3_(blight|carrion_waves|arcane_echoes)\.,1,Warcraft 3 undead music
+Western Plaguelands,,file:^warcraft3/wc3_(blight|carrion_waves|arcane_echoes)\.,1,Warcraft 3 undead music
+Eastern Plaguelands,,file:^warcraft3/wc3_(blight|carrion_waves|arcane_echoes)\.,1,Warcraft 3 undead music
+Ashenvale,,file:^warcraft3/wc3_(awakening|rise_of_the_ancients|the_night_elves_song)\.,1,Warcraft 3 night elf music
+Teldrassil,,file:^warcraft3/wc3_(awakening|rise_of_the_ancients|the_night_elves_song)\.,1,Warcraft 3 night elf music
+Darnassus,,file:^warcraft3/wc3_(awakening|rise_of_the_ancients|the_night_elves_song)\.,1,Warcraft 3 night elf music
+Moonglade,,file:^warcraft3/wc3_the_night_elves_song\.,1,calm night elf song
+Mount Hyjal,,file:^warcraft3/wc3_(rise_of_the_ancients|arrival_at_kalimdor)\.,1,Warcraft 3 Hyjal and Kalimdor music
+Winterspring,,file:^warcraft3/wc3_(rise_of_the_ancients|arrival_at_kalimdor)\.,1,Warcraft 3 Hyjal and Kalimdor music
+Durotar,,file:^warcraft3/wc3_(temporary_alliances|doomhammers_legacy)\.,1,Warcraft 3 orc music
+The Barrens,,file:^warcraft3/wc3_(temporary_alliances|doomhammers_legacy)\.,1,Warcraft 3 orc music
+Orgrimmar,,file:^warcraft3/wc3_(bloodlust|doomhammers_legacy|temporary_alliances|remnants_of_the_horde|the_orcish_hordes)\.,1,all of Warcraft 3's orc music
+Ashenvale,Warsong Lumber Camp,file:^warcraft3/wc3_bloodlust\.,1,where the orcs fought the night elves
+Blasted Lands,,file:^warcraft3/wc3_doomhammers_legacy\.,1,orc history at the Dark Portal
+Blasted Lands,The Dark Portal,file:^warcraft3/wc3_doomhammers_legacy\.,1,orc history at the Dark Portal
+Orgrimmar,Grommash Hold,file:^warcraft3/wc3_(bloodlust|doomhammers_legacy|temporary_alliances|remnants_of_the_horde|the_orcish_hordes)\.,1,all of Warcraft 3's orc music
+Orgrimmar,Cleft of Shadow,file:^warcraft3/wc3_the_orcish_hordes\.,1,a random Warcraft 3 orc track
+Orgrimmar,The Drag,file:^warcraft3/wc3_bloodlust\.,1,a random Warcraft 3 orc track
+Orgrimmar,Valley of Honor,file:^warcraft3/wc3_temporary_alliances\.,1,a random Warcraft 3 orc track
+Orgrimmar,Valley of Wisdom,file:^warcraft3/wc3_remnants_of_the_horde\.,1,a random Warcraft 3 orc track
+Orgrimmar,Valley of Strength,file:^warcraft3/wc3_doomhammers_legacy\.,1,a random Warcraft 3 orc track
+Orgrimmar,Valley of Spirits,file:^warcraft3/wc3_remnants_of_the_horde\.,1,a random Warcraft 3 orc track
+Orgrimmar,Miwana's Longhouse,file:^warcraft3/wc3_temporary_alliances\.,1,a random Warcraft 3 orc track
+Durotar,Razor Hill,file:^warcraft3/wc3_bloodlust\.,1,a random Warcraft 3 orc track
+Dustwallow Marsh,Brackenwall Village,file:^warcraft3/wc3_the_orcish_hordes\.,1,a random Warcraft 3 orc track
+The Barrens,The Crossroads,file:^warcraft3/wc3_remnants_of_the_horde\.,1,a random Warcraft 3 orc track
+The Barrens,Mor'shan Base Camp,file:^warcraft3/wc3_temporary_alliances\.,1,a random Warcraft 3 orc track
+Swamp of Sorrows,Stonard,file:^warcraft3/wc3_doomhammers_legacy\.,1,a random Warcraft 3 orc track
+Durotar,Valley of Trials,file:^warcraft3/wc3_temporary_alliances\.,1,a random Warcraft 3 orc track
+Ashenvale,Splintertree Post,file:^warcraft3/wc3_bloodlust\.,1,a random Warcraft 3 orc track
+Ashenvale,Zoram'gar Outpost,file:^warcraft3/wc3_doomhammers_legacy\.,1,a random Warcraft 3 orc track
+Azshara,Valormok,file:^warcraft3/wc3_the_orcish_hordes\.,1,a random Warcraft 3 orc track
+Arathi Highlands,Hammerfall,file:^warcraft3/wc3_remnants_of_the_horde\.,1,a random Warcraft 3 orc track
+Badlands,Kargath,file:^warcraft3/wc3_the_orcish_hordes\.,1,a random Warcraft 3 orc track
+Ashenvale,Warsong Labor Camp,file:^warcraft3/wc3_remnants_of_the_horde\.,1,a random Warcraft 3 orc track
+Stranglethorn Vale,Grom'gol Base Camp,file:^warcraft3/wc3_temporary_alliances\.,1,a random Warcraft 3 orc track
+The Barrens,Far Watch Post,file:^warcraft3/wc3_doomhammers_legacy\.,1,a random Warcraft 3 orc track
+Wetlands,Menethil Harbor,file:^warcraft3/wc3_blackrock_and_roll\.,1,a random Warcraft 3 human track
+Durotar,Tiragarde Keep,file:^warcraft3/wc3_frostmourne\.,1,a random Warcraft 3 human track
+Blasted Lands,Nethergarde Keep,file:^warcraft3/wc3_last_days_of_the_alliance\.,1,a random Warcraft 3 human track
+Hillsbrad Foothills,Southshore,file:^warcraft3/wc3_lordaeron_fall\.,1,a random Warcraft 3 human track
+Dustwallow Marsh,Theramore Isle,file:^warcraft3/wc3_last_days_of_the_alliance\.,1,a random Warcraft 3 human track
+Arathi Highlands,Stromgarde Keep,file:^warcraft3/wc3_frostmourne\.,1,a random Warcraft 3 human track
+Western Plaguelands,Chillwind Camp,file:^warcraft3/wc3_lordaeron_fall\.,1,a random Warcraft 3 human track
+Eastern Plaguelands,Tyr's Hand,file:^warcraft3/wc3_blackrock_and_roll\.,1,a random Warcraft 3 human track
+Westfall,Sentinel Hill,file:^warcraft3/wc3_blackrock_and_roll\.,1,a random Warcraft 3 human track
+Arathi Highlands,Refuge Pointe,file:^warcraft3/wc3_frostmourne\.,1,a random Warcraft 3 human track
+Elwynn Forest,Northshire Valley,file:^warcraft3/wc3_lordaeron_fall\.,1,a random Warcraft 3 human track
+Elwynn Forest,Goldshire,file:^warcraft3/wc3_last_days_of_the_alliance\.,1,a random Warcraft 3 human track
+Elwynn Forest,Northshire Abbey,file:^warcraft3/wc3_blackrock_and_roll\.,1,a random Warcraft 3 human track
+Duskwood,Darkshire,file:^warcraft3/wc3_frostmourne\.,1,a random Warcraft 3 human track
+The Barrens,Northwatch Hold,file:^warcraft3/wc3_lordaeron_fall\.,1,a random Warcraft 3 human track
+Redridge Mountains,Lakeshire,file:^warcraft3/wc3_last_days_of_the_alliance\.,1,a random Warcraft 3 human track
+Western Plaguelands,Hearthglen,file:^warcraft3/wc3_last_days_of_the_alliance\.,1,a random Warcraft 3 human track
+Burning Steppes,Morgan's Vigil,file:^warcraft3/wc3_blackrock_and_roll\.,1,a random Warcraft 3 human track
+Teldrassil,Rut'theran Village,file:^warcraft3/wc3_arrival_at_kalimdor\.,1,a random Warcraft 3 night elf track
+Winterspring,Starfall Village,file:^warcraft3/wc3_rise_of_the_ancients\.,1,a random Warcraft 3 night elf track
+Feralas,Thalanaar,file:^warcraft3/wc3_the_night_elves_song\.,1,a random Warcraft 3 night elf track
+Felwood,Emerald Sanctuary,file:^warcraft3/wc3_awakening\.,1,a random Warcraft 3 night elf track
+Teldrassil,Shadowglen,file:^warcraft3/wc3_the_night_elves_song\.,1,a random Warcraft 3 night elf track
+Teldrassil,Dolanaar,file:^warcraft3/wc3_rise_of_the_ancients\.,1,a random Warcraft 3 night elf track
+Darkshore,Auberdine,file:^warcraft3/wc3_awakening\.,1,a random Warcraft 3 night elf track
+Ashenvale,Silverwind Refuge,file:^warcraft3/wc3_arrival_at_kalimdor\.,1,a random Warcraft 3 night elf track
+Desolace,Nijel's Point,file:^warcraft3/wc3_rise_of_the_ancients\.,1,a random Warcraft 3 night elf track
+Ashenvale,Astranaar,file:^warcraft3/wc3_the_night_elves_song\.,1,a random Warcraft 3 night elf track
+Azshara,Talrendis Point,file:^warcraft3/wc3_arrival_at_kalimdor\.,1,a random Warcraft 3 night elf track
+Stonetalon Mountains,Stonetalon Peak,file:^warcraft3/wc3_awakening\.,1,a random Warcraft 3 night elf track
+Feralas,Feathermoon Stronghold,file:^warcraft3/wc3_arrival_at_kalimdor\.,1,a random Warcraft 3 night elf track
+Ashenvale,Maestra's Post,file:^warcraft3/wc3_awakening\.,1,a random Warcraft 3 night elf track
+Teldrassil,Aldrassil,file:^warcraft3/wc3_the_night_elves_song\.,1,a random Warcraft 3 night elf track
+Teldrassil,Starbreeze Village,file:^warcraft3/wc3_rise_of_the_ancients\.,1,a random Warcraft 3 night elf track
+Moonglade,Nighthaven,file:^warcraft3/wc3_arrival_at_kalimdor\.,1,a random Warcraft 3 night elf track

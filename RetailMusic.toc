@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Retail Music
+## Notes: Adds retail's zone music to WoW Forever. Each place shuffles retail's tracks with Forever's own. /rm
+## Version: 0.1.0
+## Category: Audio & Video
+## SavedVariables: RetailMusicDB
+
+Data\Data.lua
+Core.lua

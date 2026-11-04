@@ -1,0 +1,31 @@
+# Your edits to the official mapping. Lines starting with # are ignored.
+# After changing this file, run tools\mapping.bat and /reload in game.
+#
+# action         value
+# exclude_set    a retail music set never to use (see reports\areas.csv, retail_set)
+# exclude_track  a file name in music\ never to use
+# exclude_place  "Zone | Subzone": leave that place's official music out
+# no_category    "Zone" (all its subzones) or "Zone | Subzone": keep out of the groups in categories.csv
+action,value,note
+no_category,Alterac Valley,battleground
+no_category,Arathi Basin,battleground
+no_category,Warsong Gulch,battleground
+no_category,Blackfathom Deeps,uses Zone-Desert but is a sunken temple
+no_category,Ashenvale | Blackfathom Deeps,uses Zone-Desert but is a sunken temple
+no_category,Alterac Mountains | Crushridge Hold,uses Zone-Volcanic but retail scores it as cold mountains
+no_category,Alterac Mountains | Gallows' Corner,uses Zone-Volcanic but retail scores it as cold mountains
+no_category,Alterac Mountains | Growless Cave,uses Zone-Volcanic but retail scores it as cold mountains
+no_category,Alterac Mountains | Ruins of Alterac,uses Zone-Volcanic but retail scores it as cold mountains
+no_category,Alterac Mountains | Slaughter Hollow,uses Zone-Volcanic but retail scores it as cold mountains
+no_category,Alterac Mountains | Strahnbrad,uses Zone-Volcanic but retail scores it as cold mountains
+exclude_set,00_Test_Music,test music
+exclude_set,Zone-HillsbradCursed,Forsaken-plague Southshore after Cataclysm
+exclude_set,Zone-DesolaceGreen,Desolace regrown after Cataclysm
+exclude_set,Zone-Azshara,goblin Azshara after Cataclysm
+exclude_set,Zone-Uldum,not in Forever's vanilla world
+exclude_set,Zone-GrimBatol,not in Forever's vanilla world
+exclude_set,Zone-TwilightHighlands,not in Forever's vanilla world
+exclude_set,Zone-DalaranCrater,Dalaran crater after Wrath
+exclude_track,mus_soundtest_music01.mp3,placeholder
+exclude_track,mus_soundtest_music02.mp3,placeholder
+exclude_track,mus_soundtest_music03.mp3,placeholder
