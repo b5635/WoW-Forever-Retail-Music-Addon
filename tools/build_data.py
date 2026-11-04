@@ -113,10 +113,14 @@ def write_tester_info(m, out):
     for (zone, sub), p in m.places.items():
         unchecked = p.get("unchecked", {})
         info = {}
+        if p.get("can_match_zone"):
+            info["same_as_zone"] = bool(p.get("same_as_zone"))
         if p["rset"]:
             info["retail_set"] = p["rset"]
         if p["fset"]:
             info["forever_set"] = p["fset"]
+        if p.get("alias_why"):
+            info["alias_why"] = p["alias_why"]
         if p.get("suggest_why"):
             info["suggested_why"] = p["suggest_why"]
         lists = {}

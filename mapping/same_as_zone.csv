@@ -1,0 +1,181 @@
+# Subzones ticked "Same as zone" in the music tester: they play their zone's lists, plus their category.
+# Only a subzone with exactly its zone's Forever tracks can be one. Its own additions stay in the
+# other CSVs and come back when it's unticked.
+# The tester writes this file; editing it by hand works too. After that, run tools\mapping.bat and /reload in game.
+where
+Alterac Mountains | Lordamere Internment Camp
+Alterac Mountains | The Foothill Caverns
+Alterac Mountains | The Uplands
+Alterac Valley | Dun Baldar Tunnel
+Arathi Highlands | Blackwater Shipwrecks
+Ashenvale | Raynewood Retreat
+Ashenvale | The Shady Nook
+Azshara | Scalebeard's Cave
+Azshara | Xylem's Tower
+Badlands | Agmond's End
+Badlands | Angor Fortress
+Badlands | Apocryphan's Rest
+Burning Steppes | The Molten Span
+City of Dalaran | Dalaran
+City of Dalaran | Runeweaver Lounge
+City of Dalaran | The Linguist's Lounge
+City of Dalaran | The Silver Enclave
+City of Dalaran | The Threads of Fate
+Darnassus | Craftsmen's Terrace
+Darnassus | The Temple Gardens
+Darnassus | Tradesmen's Terrace
+Darnassus | Tradesmen's terrace
+Demon Fall Canyon | Demon Fall Barrow
+Dun Morogh | Anvilmar
+Dun Morogh | Coldridge Pass
+Dun Morogh | Gol'Bolar Quarry
+Dun Morogh | Helm's Bed Lake
+Dun Morogh | Iceflow Lake
+Dun Morogh | Misty Pine Refuge
+Dun Morogh | North Gate Pass
+Dun Morogh | South Gate Pass
+Dun Morogh | Steelgrill's Depot
+Durotar | Bladefist Bay
+Durotar | Drygulch Ravine
+Durotar | Kolkar Crag
+Durotar | Razorwind Canyon
+Durotar | The Den
+Duskwood | Beggar's Haunt
+Duskwood | Raven Hill
+Duskwood | The Cemetary
+Duskwood | The Whipple Estate
+Dustwallow Marsh | Emberstrife's Den
+Elwynn Forest | Brackwell Pumpkin Patch
+Elwynn Forest | Crystal Lake
+Elwynn Forest | Eastvale Logging Camp
+Elwynn Forest | Echo Ridge Mine
+Elwynn Forest | Forest's Edge
+Elwynn Forest | Heroes' Vigil
+Elwynn Forest | Jasperlode Mine
+Elwynn Forest | Mirror Lake
+Elwynn Forest | Mirror Lake Orchard
+Elwynn Forest | Northshire Valley - Camelot
+Elwynn Forest | Stone Cairn Lake
+Elwynn Forest | The Maclure Vineyards
+Elwynn Forest | The Stonefield Farm
+Elwynn Forest | Thieves Camp
+Elwynn Forest | Thunder Falls
+Elwynn Forest | Tower of Azora
+Excavation Site: Wetlands | Lost Marsh
+Felwood | Bloodvenom Falls
+Felwood | Bloodvenom River
+Hillsbrad Foothills | Dun Garok
+Hillsbrad Foothills | Eastern Strand
+Hillsbrad Foothills | Hillsbrad
+Hillsbrad Foothills | Hillsbrad Fields
+Hillsbrad Foothills | Nethander Stead
+Hillsbrad Foothills | Western Strand
+Ironforge | City of Ironforge
+Loch Modan | Algaz Gate
+Loch Modan | Ironband's Excavation Site
+Loch Modan | North Gate Pass
+Loch Modan | Silver Stream Mine
+Loch Modan | Stonewrought Dam
+Loch Modan | The Farstrider Lodge
+Loch Modan | Thelsamar
+Mulgore | Brambleblade Ravine
+Mulgore | Brave Wind Mesa
+Mulgore | Camp Gev'rek
+Mulgore | Fire Stone Mesa
+Mulgore | Galak Camp
+Mulgore | Gloomrise
+Mulgore | Kodo Rock
+Mulgore | Mantle Rock
+Mulgore | Ravaged Caravan
+Mulgore | Red Rocks
+Mulgore | Skyline Ridge
+Mulgore | Skywatcher Plateau
+Naxxramas | Sapphiron's Lair
+Redridge Mountains | Lake Everstill
+Redridge Mountains | Lakeshire Town Hall
+Redridge Mountains | Redridge Canyons
+Redridge Mountains | Rethban Caverns
+Redridge Mountains | Stonewatch
+Redridge Mountains | Stonewatch Falls
+Redridge Mountains | Tower of Ilgalar
+Riverglades | Ashwood's Fall
+Riverglades | Bristle Hills
+Riverglades | Meadowsbrook
+Riverglades | Terral's Watch
+Riverglades | Turner's Logging Camp
+Ruins of Lordaeron | King's Alley
+Ruins of Lordaeron | Lordaeron Graveyard
+Ruins of Lordaeron | Lordamere Overlook
+Ruins of Lordaeron | Market Street
+Shen'dralas | Bristleback Retreat
+Shen'dralas | Evenshade's Overlook
+Shen'dralas | Forlorn Gardens
+Shen'dralas | Magram Front
+Shen'dralas | Outcast Hideaway
+Silithus | Hive'Regal
+Silverpine Forest | Deep Elem Mine
+Silverpine Forest | Malden's Orchard
+Silverpine Forest | Shadowfang Keep
+Silverpine Forest | The Dawning Isles
+Silverpine Forest | The Dead Field
+Silverpine Forest | The Decrepit Ferry
+Silverpine Forest | The Ivar Patch
+Silverpine Forest | Valgan's Field
+Stonetalon Mountains | Blackwolf River
+Stonetalon Mountains | Cragpool Lake
+Stonetalon Mountains | Mirkfallon Lake
+Stonetalon Mountains | The Charred Vale
+Stonetalon Mountains | The Talondeep Path
+Stonetalon Mountains | Valley of the Bloodfuries
+Stonetalon Mountains | Windshear Crag
+Stranglethorn Vale | Blackwater Cove
+Stranglethorn Vale | The Riptide
+Stranglethorn Vale | The Vile Reef
+Teldrassil | Fel Rock
+Teldrassil | Lake Al'Ameth
+Teldrassil | Pools of Arlithrien
+Teldrassil | Shadowthread Cave
+Teldrassil | The Oracle Glade
+The Barrens | Bael Modan
+The Barrens | Gold Road
+The Deadmines | Ironclad Cove
+The Hinterlands | Aerie Peak
+The Hinterlands | The Overlook Cliffs
+The Hinterlands | Wildhammer Keep
+Thousand Needles | Camp E'thok
+Thousand Needles | Galak Hold
+Thousand Needles | Highperch
+Thousand Needles | Roguefeather Den
+Thousand Needles | Scalding Ridge
+Thousand Needles | Splithoof Crag
+Thousand Needles | The Great Lift
+Thousand Needles | The Rustmaul Dig Site
+Thousand Needles | The Screeching Canyon
+Thousand Needles | The Weathered Nook
+Tirisfal Glades | Brightwater Lake
+Tirisfal Glades | Brill Town Hall
+Tirisfal Glades | Cold Hearth Manor
+Tirisfal Glades | Crusader Outpost
+Tirisfal Glades | Faol's Rest
+Tirisfal Glades | Garren's Haunt
+Tirisfal Glades | Gunther's Retreat
+Tirisfal Glades | Night Web's Hollow
+Tirisfal Glades | Solliden Farmstead
+Tirisfal Glades | Terrace of Repose
+Tirisfal Glades | The Bulwark
+Tirisfal Glades | The North Coast
+Tirisfal Glades | Whispering Gardens
+Tyler's Test Map (Desolace) | Tyler's Test Subzone (Desolace)
+Undercity | Canals
+Undercity | Magic Quarter
+Undercity | Rogues' Quarter
+Undercity | Royal Quarter
+Undercity | Sewers
+Undercity | War Quarter
+Westfall | Alexston Farmstead
+Westfall | Gold Coast Quarry
+Westfall | Longshore
+Westfall | Moonbrook
+Westfall | Saldean's Farm
+Westfall | Westfall Lighthouse
+Wetlands | Raptor Ridge

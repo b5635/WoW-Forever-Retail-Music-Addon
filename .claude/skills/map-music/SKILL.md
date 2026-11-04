@@ -1,6 +1,6 @@
 ---
 name: map-music
-description: Change which music plays where in the RetailMusic addon by editing mapping/suggestions.csv, categories.csv, overrides.csv or unchecked.csv and rebuilding. Use whenever the user wants to add, suggest, sprinkle, move, exclude or untick tracks for a zone, subzone, interior, town or category, wants ideas for unmapped music, or says something like "add orc music to every orc town", even if they don't mention the CSV files.
+description: Change which music plays where in the RetailMusic addon by editing mapping/suggestions.csv, categories.csv, aliases.csv, overrides.csv or unchecked.csv and rebuilding. Use whenever the user wants to add, suggest, sprinkle, move, exclude, alias or untick tracks for a zone, subzone, interior, town or category, wants ideas for unmapped music, or says something like "add orc music to every orc town", even if they don't mention the CSV files.
 ---
 
 # Map music
@@ -15,6 +15,7 @@ Source of truth is `mapping/*.csv`. `Data/Data.lua` is generated, so never edit 
 | Specific files from `music/` | `suggestions.csv` | `Stormwind City,,file:^warcraft3/wc3_frostmourne\.,1,Warcraft 3 human music` |
 | Retail music for a shared-track group | `categories.csv` | `Mystery,retail_set,^Zone-50-Cave-GenericWalk$,1,generic caves` |
 | Specific files for a shared-track group | `categories.csv` | `Dark Forest,file,^battleforazeroth/mus_81_islands_darkforest_a\.mp3$,1,Havenswood's dark woods` |
+| A place that should also count as having a Forever set | `aliases.csv` | `Orgrimmar,,Zone-Orgrimmar,1,"Forever's interior row says this set"` |
 | A track to stop playing in one place or category | `unchecked.csv` | `category,Jungle,citymusic/stormwind/stormwind01-moment.mp3,"reason"` |
 | A set, track or place left out everywhere | `overrides.csv` | `exclude_set`, `exclude_track`, `exclude_place`, `no_category` |
 

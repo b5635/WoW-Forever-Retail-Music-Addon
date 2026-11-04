@@ -49,10 +49,12 @@ LENGTH_WARNING = 2  # seconds a file may differ from Data.lua before it's logged
 TICK_MS = 250
 BUILD_DELAY_MS = 500  # lets a few clicks share one rebuild
 WHY_MIN_WIDTH = 300
+BROWSE_WIDTH = 380
 CELL_PADDING = 16
 TICKED = "\u2611"
 UNTICKED = "\u2610"
 INCLUDE_COLUMN = "#1"
+SAME_COLUMN = "#3"
 MAPPED = {"official": "Retail", "suggested": "AI", "category": "AI", "Forever": "Forever"}
 NOT_RECORDED = "N/A"
 
@@ -219,10 +221,14 @@ def list_owners(data, zone, sub, zone_music=False, uncategorized=True):
     if not here:
         return {"official": zone, "suggested": zone, "native": zone}
     if zone_music or (uncategorized and "c" not in here):
+        # A list with every track unticked isn't in Data.lua, but its tracks stay listed.
+        unticked = data["Info"]["places"].get(own, {}).get("unchecked", {})
         return {
             "official": own if "o" in here else zone,
-            "suggested": own if "s" in here else (None if "o" in here else zone),
+            "suggested": own if "s" in here or unticked.get("suggested") else (None if "o" in here else zone),
+            # The zone's Forever tracks play here then, so the pool's still belong to the zone.
             "native": own if "n" in here else zone,
+            "native_unticked": own if unticked.get("native") else None,
         }
     if "o" in here or "s" in here or "n" in here:
         return {"official": own, "suggested": own, "native": own}
@@ -290,7 +296,9 @@ def retail_entry(data, file, length, kind, where, checked=True):
 def native_entry(data, native_paths, fid, where, length=None, checked=True):
     rel = native_paths.get(fid)
     length = length or data["Native"].get(fid)
-    forever_set = data["Info"]["places"].get(where, {}).get("forever_set")
+    info = data["Info"]["places"].get(where, {})
+    forever_set = info.get("forever_set")
+    alias = info.get("alias_why", {}).get(str(fid))
     return Entry(
         fid,
         "Forever",
@@ -298,7 +306,7 @@ def native_entry(data, native_paths, fid, where, length=None, checked=True):
         length or NATIVE_LENGTH,
         MUSIC / rel if rel else None,
         known_length=length is not None,
-        why=f"The game's own music here: {forever_set}." if forever_set else NOT_RECORDED,
+        why=alias or (f"The game's own music here: {forever_set}." if forever_set else NOT_RECORDED),
         scope=("place", where),
         checked=checked,
     )
@@ -332,9 +340,9 @@ def unticked_entries(data, native_paths, c, owners=None):
         where = owners.get(kind)
         for file, length in places.get(where, {}).get("unchecked", {}).get(kind, []):
             found[kind].append(retail_entry(data, file, length, kind, where, checked=False))
-    where = owners.get("native")
-    for fid, length in places.get(where, {}).get("unchecked", {}).get("native", []):
-        found["forever"].append(native_entry(data, native_paths, fid, where, length, checked=False))
+    for where in dict.fromkeys((owners.get("native_unticked"), owners.get("native"))):
+        for fid, length in places.get(where, {}).get("unchecked", {}).get("native", []):
+            found["forever"].append(native_entry(data, native_paths, fid, where, length, checked=False))
     name = category_name(data, c)
     for file, length in data["Info"]["categories"].get(name, {}).get("unchecked", []):
         found["category"].append(retail_entry(data, file, length, "category", name, checked=False))
@@ -558,8 +566,10 @@ class App:
         self.zones = self.listbox(places, 2)
         self.zones.bind("<<ListboxSelect>>", lambda _: self.zone_selected())
         ttk.Label(places, text="Subzone").grid(row=3, column=0, sticky="w", pady=(4, 0))
-        self.subs = self.listbox(places, 4)
-        self.subs.bind("<<ListboxSelect>>", lambda _: self.sub_selected())
+        self.subs = self.subzone_tree(places, 4)
+        self.subs.bind("<<TreeviewSelect>>", lambda _: self.sub_selected())
+        self.subs.bind("<Button-1>", self.subs_click)
+        self.subs.bind("<space>", lambda _: self.toggle_same(self.subs.focus()))
 
         right = ttk.Frame(panes)
         right.columnconfigure(0, weight=1)
@@ -663,6 +673,14 @@ class App:
         log_scroll.grid(row=0, column=1, sticky="ns")
         self.log_box.configure(yscrollcommand=log_scroll.set)
 
+        # Wide enough for the Subzone list's columns. It can only be set once the window has its size.
+        def place_sash(_event):
+            panes.unbind("<Map>")
+            panes.update_idletasks()
+            panes.sashpos(0, BROWSE_WIDTH)
+
+        panes.bind("<Map>", place_sash)
+
     @staticmethod
     def listbox(parent, row):
         frame = ttk.Frame(parent)
@@ -675,6 +693,26 @@ class App:
         scroll.grid(row=0, column=1, sticky="ns")
         box.configure(yscrollcommand=scroll.set)
         return box
+
+    @staticmethod
+    def subzone_tree(parent, row):
+        frame = ttk.Frame(parent)
+        frame.grid(row=row, column=0, sticky="nsew")
+        frame.columnconfigure(0, weight=1)
+        frame.rowconfigure(0, weight=1)
+        tree = ttk.Treeview(frame, columns=("sub", "category", "same"), show="headings", selectmode="browse")
+        for column, title, width, stretch in (
+            ("sub", "Subzone", 150, True),
+            ("category", "Category", 90, False),
+            ("same", "Same as zone", 85, False),
+        ):
+            tree.heading(column, text=title, anchor="w")
+            tree.column(column, width=width, minwidth=width, stretch=stretch, anchor="w")
+        tree.grid(row=0, column=0, sticky="nsew")
+        scroll = ttk.Scrollbar(frame, command=tree.yview)
+        scroll.grid(row=0, column=1, sticky="ns")
+        tree.configure(yscrollcommand=scroll.set)
+        return tree
 
     @staticmethod
     def slider(parent, label, value, command=None):
@@ -744,7 +782,7 @@ class App:
             self.zones.see(at)
             self.zone_selected()
         else:
-            self.subs.delete(0, "end")
+            self.subs.delete(*self.subs.get_children())
             self.shown_subs = []
 
     def zone_selected(self):
@@ -760,21 +798,60 @@ class App:
             place_changed = True
         else:
             place_changed = False
-        self.subs.delete(0, "end")
-        for shown in self.shown_subs:
-            category = self.category_at(zone, "" if shown == WHOLE_ZONE else shown)
-            self.subs.insert("end", f"{shown}   [{category}]" if category else shown)
-        at = self.shown_subs.index(self.sub)
+        self.subs.delete(*self.subs.get_children())
+        for at, shown in enumerate(self.shown_subs):
+            sub = "" if shown == WHOLE_ZONE else shown
+            self.subs.insert(
+                "", "end", iid=str(at),
+                values=(shown, self.category_at(zone, sub), self.same_mark(zone, sub)),
+            )
+        at = str(self.shown_subs.index(self.sub))
         self.subs.selection_set(at)
+        self.subs.focus(at)
         self.subs.see(at)
         if place_changed:
             self.place_changed()
 
     def sub_selected(self):
-        selected = self.subs.curselection()
-        if selected and self.shown_subs[selected[0]] != self.sub:
-            self.sub = self.shown_subs[selected[0]]
+        selected = self.subs.selection()
+        if selected and self.shown_subs[int(selected[0])] != self.sub:
+            self.sub = self.shown_subs[int(selected[0])]
             self.place_changed()
+
+    # --- Same as zone: mapping/same_as_zone.csv, then Data.lua ------------------
+    def same_state(self, zone, sub):
+        """True if ticked, False if it could be, None if it doesn't have its zone's Forever tracks."""
+        return self.data["Info"]["places"].get(rm.place_where(zone, sub), {}).get("same_as_zone") if sub else None
+
+    def same_mark(self, zone, sub):
+        state = self.same_state(zone, sub)
+        return "" if state is None else TICKED if state else UNTICKED
+
+    def subs_click(self, event):
+        if self.subs.identify_region(event.x, event.y) == "cell" and self.subs.identify_column(event.x) == SAME_COLUMN:
+            self.toggle_same(self.subs.identify_row(event.y))
+
+    def toggle_same(self, row):
+        if not row:
+            return
+        shown = self.shown_subs[int(row)]
+        if shown == WHOLE_ZONE:
+            return
+        if self.same_state(self.zone, shown) is None:
+            self.log(f"{shown} doesn't have {self.zone}'s Forever tracks, so it can't be same as zone.")
+            return
+        where = rm.place_where(self.zone, shown)
+        try:
+            places = rm.read_same_as_zone()
+            ticked = where not in places
+            places.symmetric_difference_update({where})
+            rm.write_same_as_zone(places)
+        except OSError as error:
+            messagebox.showerror("Can't save the tick", str(error))
+            return
+        self.subs.set(row, "same", TICKED if ticked else UNTICKED)
+        self.log(f"{self.zone} > {shown}: {'same as zone' if ticked else 'plays its own lists'}. Rebuilding...")
+        self.queue_build()
 
     def fill_categories(self):
         categories = self.data["Categories"]
@@ -846,6 +923,8 @@ class App:
         self.addon_active = bool(o or s or c)
         where = self.zone + (f" > {sub}" if sub else "")
         state = "" if self.addon_active else "   Addon stays out here: the game's own music plays."
+        if self.follows_zone():
+            state += f"   Same as zone: tick its tracks in {self.zone}."
         name = category_name(self.data, c)
         category = f"{len(self.pool['category'])} category ({name})" if name else "0 category"
         self.place_text.set(
@@ -887,9 +966,15 @@ class App:
         self.tree.yview_moveto(view)
         self.tree.xview_moveto(across)
 
+    def follows_zone(self):
+        return self.sub != WHOLE_ZONE and self.same_state(self.zone, self.sub) is True
+
     def locked(self, entry):
-        """A category's tracks change every subzone using it, so only its tab can tick them."""
-        return bool(entry.scope) and entry.scope[0] == "category" and not self.in_category_tab()
+        """A category's tracks change every subzone using it, so only its tab can tick them.
+        A subzone that's same as zone shows the zone's tracks, so only the zone can tick those."""
+        if not entry.scope or self.in_category_tab():
+            return False
+        return entry.scope[0] == "category" or self.follows_zone()
 
     def row_tags(self, entry):
         locked = ("locked",) if self.locked(entry) else ()
@@ -915,7 +1000,10 @@ class App:
         if not entry or not entry.scope:
             return
         if self.locked(entry):
-            self.log(f"Tick {entry.scope[1]}'s tracks in the Categories tab: {entry.label}")
+            if entry.scope[0] == "category":
+                self.log(f"Tick {entry.scope[1]}'s tracks in the Categories tab: {entry.label}")
+            else:
+                self.log(f"{self.sub} is same as zone, so tick this in {self.zone}: {entry.label}")
             return
         key = (*entry.scope, str(entry.id))
         try:

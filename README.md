@@ -74,6 +74,13 @@ Untick a track to stop it playing. "Unticking applies to" says what for: the zon
 the category. A category track is unticked for every subzone using that category, so it can only
 be ticked or unticked in the Categories tab. A subzone without music of its own shows its zone's
 tracks, so unticking one of those is for the whole zone.
+
+The Subzone list has a "Same as zone" column, with a box for each subzone that has exactly its zone's
+Forever tracks. Ticked, the subzone plays its zone's retail, AI and Forever tracks, plus its category.
+Its track boxes are grayed out, because those tracks belong to the zone: tick them there. Any additions
+of its own stop playing but stay recorded, and come back if you untick it. It saves to
+`mapping\same_as_zone.csv` and rebuilds at once; `/reload` in game to hear it.
+
 It saves to `mapping\unchecked.csv` and rebuilds `Data\Data.lua` at once; `/reload` in game to hear
 it. Unticking a Forever track does nothing where the addon stays out, as the game then plays it.
 
@@ -85,9 +92,13 @@ Edit these, run `tools\mapping.bat`, then `/reload`:
   `file:` pattern picks files in `sound\music` directly, such as the Warcraft 3 tracks in `sound\music\warcraft3`.
   On a subzone with no music of its own, those tracks add to its zone's music instead of replacing it.
 - `mapping\categories.csv`: groups of subzones with the same Forever tracks, and retail music for each, as whole retail sets (`retail_set`) or specific tracks (`file`).
+- `mapping\aliases.csv`: places that also count as having a Forever set their area row doesn't name, such as
+  Orgrimmar and `Zone-Orgrimmar`. The set's tracks join the place's Forever list, and retail or suggested copies of
+  the same tunes drop out. The tester's Why column shows the row's note.
 - `mapping\overrides.csv`: music to leave out, such as sets that sound post-Cataclysm, and
   subzones to keep out of a category.
 - `mapping\unchecked.csv`: tracks unticked in the tester, for one place or category.
+- `mapping\same_as_zone.csv`: subzones ticked "Same as zone" in the tester.
 
 To go through a whole expansion, ask Claude to walk it (the `walk-expansion` skill), or run
 `python tools\walkthrough.py next legion`. Each stop is a zone or instance, and it writes
