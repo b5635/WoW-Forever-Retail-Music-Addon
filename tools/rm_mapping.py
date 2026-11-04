@@ -1,7 +1,8 @@
 """Builds RetailMusic's mapping from the cached tables in mappings/.
 
 For every place in WoW Forever this works out:
-  native     Forever's own tracks there (played by file ID)
+  native     Forever's own tracks there (played by file ID), plus any set from
+             mapping/aliases.csv
   official   tracks retail plays in the same place that Forever doesn't have,
              and that exist in music/
   suggested  tracks from mapping/suggestions.csv
@@ -108,6 +109,32 @@ def write_unchecked(entries):
         for key in sorted(entries):
             w.writerow([*key, entries[key]])
     temp.replace(UNCHECKED)
+
+
+SAME_AS_ZONE = CONFIG / "same_as_zone.csv"
+SAME_AS_ZONE_HEADER = """\
+# Subzones ticked "Same as zone" in the music tester: they play their zone's lists, plus their category.
+# Only a subzone with exactly its zone's Forever tracks can be one. Its own additions stay in the
+# other CSVs and come back when it's unticked.
+# The tester writes this file; editing it by hand works too. After that, run tools\\mapping.bat and /reload in game.
+"""
+
+
+def read_same_as_zone():
+    """{"Zone | Subzone"}"""
+    return {row["where"].strip() for row in config(SAME_AS_ZONE.name)}
+
+
+def write_same_as_zone(places):
+    """Replaces the file in one step, so a build running now reads the old or the new one."""
+    temp = SAME_AS_ZONE.with_suffix(".tmp")
+    with open(temp, "w", encoding="utf-8", newline="") as f:
+        f.write(SAME_AS_ZONE_HEADER)
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["where"])
+        for where in sorted(places):
+            w.writerow([where])
+    temp.replace(SAME_AS_ZONE)
 
 
 def place_where(zone, sub):
@@ -260,10 +287,13 @@ class Mapping:
         self.warnings = []
         self._areas()
         self._interiors()
+        self._aliases()
         self._suggestions()
         self._categories()
         self._keep_zone_music()
+        self._find_same_as_zone()
         self._unchecked()
+        self._same_as_zone()
 
     # ---- tracks ---------------------------------------------------------------
     def usable(self, fdid):
@@ -397,6 +427,48 @@ class Mapping:
             files_of[z["SetName"]] |= self.R.files(z["ID"])
         return files_of
 
+    def _forever_sets(self):
+        """{Forever set name: its files}"""
+        files_of = collections.defaultdict(set)
+        for z in self.F.zm.values():
+            files_of[z["SetName"]] |= self.F.files(z["ID"])
+        return files_of
+
+    def _aliases(self):
+        """A place also counts as having a Forever set from aliases.csv. Before suggestions,
+        which skip the tunes it brings."""
+        files_of = self._forever_sets()
+        for row in config("aliases.csv"):
+            if (row.get("enabled") or "1").strip() in ("0", "no", "false"):
+                continue
+            zone, sub = row["zone"].strip(), (row.get("subzone") or "").strip()
+            name = row["forever_set"].strip()
+            where = place_where(zone, sub)
+            if name not in files_of:
+                self.warnings.append(f"aliases.csv: no Forever set called {name!r}")
+                continue
+            place = self.places.get((zone, sub))
+            if place is None:
+                base = self.places.get((zone, ""))
+                if base is None:
+                    self.warnings.append(f"aliases.csv: no zone called {zone!r}")
+                    continue
+                place = self._place(zone, sub, base["map"])
+                place["source"] = "alias"
+                place["note"] = "subzone added by aliases.csv"
+            note = (row.get("note") or "").strip()
+            if not note:
+                self.warnings.append(f"aliases.csv: {where} has no note")
+            files = files_of[name]
+            place["native"] = sorted(set(place["native"]) | files, key=int)
+            place.setdefault("alias_sets", []).append(name)
+            why = place.setdefault("alias_why", {})
+            for f in files:
+                why.setdefault(f, f"Alias of {name}: {note or 'N/A'}")
+            known = place.setdefault("alias_tunes", set())
+            known.update(tune(self.fd[f]) for f in files)
+            place["official"] = [t for t in place["official"] if tune(t) not in known]
+
     def _suggestions(self):
         files_of = self._retail_sets()
         names = set(files_of)
@@ -424,6 +496,8 @@ class Mapping:
                 base = self.places.get((zone, ""))
                 place = self._place(zone, sub, base["map"] if base else "")
                 place["note"] = "subzone added by suggestions.csv"
+            known = place.get("alias_tunes", ())
+            tracks = {t for t in tracks if tune(t) not in known}
             if value.lower().startswith(LOCAL_FILES) and sub and not (place["official"] or place["native"] or place["suggested"]):
                 place["keep_zone"] = True
             place["suggested"] = sorted(set(place["suggested"]) | (tracks - set(place["official"])))
@@ -431,7 +505,7 @@ class Mapping:
             why = place.setdefault("suggest_why", {})
             note = (row.get("note") or "").strip()
             for n, rels in found.items():
-                for rel in rels:
+                for rel in rels & tracks:
                     add_reason(why, rel, (n, note))
 
     def _keep_zone_music(self):
@@ -443,7 +517,10 @@ class Mapping:
                 continue
             for field in ("official", "native", "fset", "rset"):
                 place[field] = zone[field]
-            place["suggested"] = sorted(set(place["suggested"]) | (set(zone["suggested"]) - set(zone["official"])))
+            for field in ("alias_sets", "alias_why"):
+                if field in zone:
+                    place[field] = zone[field]
+            place["suggested"] =sorted(set(place["suggested"]) | (set(zone["suggested"]) - set(zone["official"])))
             place["suggest_sets"] = sorted(set(place.get("suggest_sets", [])) | set(zone.get("suggest_sets", [])))
             why = place.setdefault("suggest_why", {})
             for rel, reasons in zone.get("suggest_why", {}).items():
@@ -463,9 +540,7 @@ class Mapping:
     def _categories(self):
         """Groups of places that play the same Forever tracks, and retail music for each."""
         retail_files = self._retail_sets()
-        forever_files = collections.defaultdict(set)
-        for z in self.F.zm.values():
-            forever_files[z["SetName"]] |= self.F.files(z["ID"])
+        forever_files = self._forever_sets()
 
         for row in config("categories.csv"):
             if (row.get("enabled") or "1").strip() in ("0", "no", "false"):
@@ -554,6 +629,29 @@ class Mapping:
                 for field, tracks in zone.items():
                     place[field] = [t for t in place[field] if t not in tracks]
 
+    def _find_same_as_zone(self):
+        """Subzones with exactly their zone's Forever tracks. Before unticks, so unticking
+        a track doesn't change the answer."""
+        for place in self.places.values():
+            zone = self.places.get((place["zone"], "")) if place["sub"] else None
+            if zone and place["native"] and not place.get("keep_zone") and set(place["native"]) == set(zone["native"]):
+                place["can_match_zone"] = True
+
+    def _same_as_zone(self):
+        """Empties the lists of subzones ticked "Same as zone", so they use their zone's. Last,
+        so that unticks recorded for their own lists still find their tracks. The category stays."""
+        for where in read_same_as_zone():
+            zone, _, sub = (part.strip() for part in where.partition("|"))
+            place = self.places.get((zone, sub))
+            if not place or not place.get("can_match_zone"):
+                self.warnings.append(f"same_as_zone.csv: {where!r} doesn't have its zone's Forever tracks, so it's ignored")
+                continue
+            place["same_as_zone"] = True
+            place["explicit"] = False
+            place["official"], place["suggested"], place["native"] = [], [], []
+            place.pop("unchecked", None)
+            place.pop("suggest_sets", None)
+
     # ---- how it got there -------------------------------------------------------
     def mapped(self, place):
         """Retail: Blizzard's own table puts it here. AI: a pick made for this addon."""
@@ -566,7 +664,13 @@ class Mapping:
         return "; ".join(kinds)
 
     # ---- what a place is, for the reports ---------------------------------------
+    def forever_sets(self, place):
+        """The place's own Forever set and any aliased ones, for display."""
+        return " + ".join(s for s in (place["fset"], *place.get("alias_sets", [])) if s)
+
     def status(self, place):
+        if place.get("same_as_zone"):
+            return "same as zone"
         if place["official"] and place["suggested"]:
             return "official+suggested"
         if place["official"]:

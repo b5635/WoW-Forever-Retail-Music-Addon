@@ -32,10 +32,11 @@ def main():
 
     write_csv("areas.csv",
               ["zone", "subzone", "map", "status", "mapped", "forever_set", "forever_tracks", "retail_set",
-               "official_added", "suggested_added", "suggested_sets", "category", "unchecked", "found_in", "note"],
-              [[p["zone"], p["sub"], p["map"], m.status(p), m.mapped(p), p["fset"], len(p["native"]), p["rset"],
+               "official_added", "suggested_added", "suggested_sets", "category", "same_as_zone", "unchecked", "found_in", "note"],
+              [[p["zone"], p["sub"], p["map"], m.status(p), m.mapped(p), m.forever_sets(p), len(p["native"]), p["rset"],
                 len(p["official"]), len(p["suggested"]), "; ".join(p.get("suggest_sets", [])),
-                p["category"], sum(map(len, p.get("unchecked", {}).values())), p["source"], p["note"]]
+                p["category"], "ticked" if p.get("same_as_zone") else "can tick" if p.get("can_match_zone") else "",
+                sum(map(len, p.get("unchecked", {}).values())), p["source"], p["note"]]
                for p in places])
 
     in_category = collections.defaultdict(list)
