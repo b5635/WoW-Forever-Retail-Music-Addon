@@ -14,7 +14,7 @@
 local ADDON, ns = ...
 
 local PREFIX = "|cff66ccffRetail Music|r: "
-local MUSIC_PATH = "Interface\\AddOns\\" .. ADDON .. "\\music\\"
+local MUSIC_PATH = "Sound\\Music\\"  -- from the game's folder, not the addon's: _forever_\sound\music
 local SILENCE = "Interface\\AddOns\\" .. ADDON .. "\\media\\silence.mp3"
 local VOLUME = "Sound_MusicVolume"
 
