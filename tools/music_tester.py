@@ -53,6 +53,7 @@ BROWSE_WIDTH = 380
 CELL_PADDING = 16
 TICKED = "\u2611"
 UNTICKED = "\u2610"
+INHERITS = "="  # no box: it has no music of its own, so it already plays its zone's
 INCLUDE_COLUMN = "#1"
 SAME_COLUMN = "#3"
 MAPPED = {"official": "Retail", "suggested": "AI", "category": "AI", "Forever": "Forever"}
@@ -823,9 +824,16 @@ class App:
         """True if ticked, False if it could be, None if it doesn't have its zone's Forever tracks."""
         return self.data["Info"]["places"].get(rm.place_where(zone, sub), {}).get("same_as_zone") if sub else None
 
+    def inherits_zone(self, zone, sub):
+        """True if it has no lists or category of its own, so it already plays its zone's."""
+        here = self.data["Zones"][zone].get("subs", {}).get(sub)
+        return bool(sub) and here is not None and not any(key in here for key in "osnc")
+
     def same_mark(self, zone, sub):
         state = self.same_state(zone, sub)
-        return "" if state is None else TICKED if state else UNTICKED
+        if state is None:
+            return INHERITS if self.inherits_zone(zone, sub) else ""
+        return TICKED if state else UNTICKED
 
     def subs_click(self, event):
         if self.subs.identify_region(event.x, event.y) == "cell" and self.subs.identify_column(event.x) == SAME_COLUMN:
@@ -836,6 +844,9 @@ class App:
             return
         shown = self.shown_subs[int(row)]
         if shown == WHOLE_ZONE:
+            return
+        if self.inherits_zone(self.zone, shown):
+            self.log(f"{shown} has no music of its own, so it already plays {self.zone}'s.")
             return
         if self.same_state(self.zone, shown) is None:
             self.log(f"{shown} doesn't have {self.zone}'s Forever tracks, so it can't be same as zone.")
