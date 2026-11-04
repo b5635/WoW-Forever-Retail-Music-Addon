@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "Data" / "Data.lua"
 TESTER_INFO = ROOT / "Data" / "TesterInfo.json"
 BUILD = ROOT / "tools" / "build_data.py"
-MUSIC = ROOT / "music"
+MUSIC = rm.MUSIC
 LISTFILE = ROOT / "mappings" / "listfile_music.csv"
 
 # The same defaults and constants as Core.lua.

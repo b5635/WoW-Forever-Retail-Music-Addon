@@ -20,8 +20,34 @@ import subprocess
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def env_setting(name):
+    """A value from .env at the project's root, or None."""
+    try:
+        lines = (ROOT / ".env").read_text(encoding="utf-8-sig").splitlines()
+    except FileNotFoundError:
+        return None
+    for line in lines:
+        key, sep, value = line.partition("=")
+        if sep and key.strip() == name:
+            return value.strip().strip('"') or None
+    return None
+
+
+def music_folder():
+    """RM_MUSIC_DIR from .env: the game's sound/music folder. Stops if it isn't set or isn't there."""
+    value = env_setting("RM_MUSIC_DIR")
+    if not value:
+        raise SystemExit("RM_MUSIC_DIR isn't set. Copy .env.example to .env and set it.")
+    folder = pathlib.Path(value)
+    if not folder.is_dir():
+        raise SystemExit(f"RM_MUSIC_DIR in .env isn't a folder: {folder}")
+    return folder
+
+
 MAPPINGS = ROOT / "mappings"
-MUSIC = ROOT / "music"
+MUSIC = music_folder()
 CONFIG = ROOT / "mapping"
 REPORTS = ROOT / "reports"
 

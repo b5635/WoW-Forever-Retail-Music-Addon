@@ -10,7 +10,7 @@ First work out which route applies. Non-WoW music is not on wago.tools.
 ## WoW music (retail or Forever)
 
 1. Find missing files by comparing the cached `listfile_music.csv` (`MAPPINGS` in `tools/rm_mapping.py`)
-   with `music/`. The listfile's `sound/music/<rest>` becomes `music/<rest>`.
+   with `RM_MUSIC_DIR` from `.env` (called `music/` here). The listfile's `sound/music/<rest>` becomes `music/<rest>`.
 2. Test one file per build before the full run.
 3. Download from `https://wago.tools/api/casc/{fileId}?version={build}&download` with a plain client
    User-Agent such as `RetailMusic-addon-tools`. Get builds from `https://wago.tools/api/builds` and the
