@@ -59,6 +59,10 @@ def write(m, out):
     for (zone, sub), place in m.places.items():
         zones.setdefault(zone, {})[sub] = place
 
+    place_types = {row["zone"].strip(): row["type"].strip() for row in rm.config("place_types.csv")}
+    for zone in sorted(set(place_types) - set(zones)):
+        m.warnings.append(f"place_types.csv: no zone called {zone}")
+
     lines = []
     for zone in sorted(zones):
         subs = zones[zone]
@@ -66,6 +70,8 @@ def write(m, out):
         if not any(has_pool(p) for p in subs.values()):
             continue
         parts = fields(base) if base else []
+        if zone in place_types:
+            parts.append(f"type={lua_str(place_types[zone])}")
         # Every subzone is listed: one with its own music but nothing to add has to be, or
         # its zone's additions would play there, and the tester shows the rest as well.
         sub_lines = [f"    [{lua_str(sub)}]={{{','.join(fields(subs[sub]))}}}," for sub in sorted(s for s in subs if s)]
@@ -96,7 +102,7 @@ def write(m, out):
         f.write("}\n\n-- Groups of places that play the same Forever tracks. list: an ns.Lists index.\nns.Categories = {\n")
         f.write("\n".join(category_lines))
         f.write("\n}\n\n-- o: official retail list, s: suggested list, n: Forever's list (0: none).\n")
-        f.write("-- A subzone with any of those plays only its own, unless zone music is on in the settings; without, its zone's. c: a subzone's category, added to either; zones have none.\nns.Zones = {\n")
+        f.write("-- A subzone with any of those plays only its own, unless zone music is on in the settings; without, its zone's. c: a subzone's category, added to either; zones have none. type: dungeon, raid or capital, for the lists only.\nns.Zones = {\n")
         f.write("\n".join(lines))
         f.write("\n}\n")
     return len(tracks), len(lines)

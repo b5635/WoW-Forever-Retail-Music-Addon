@@ -4,7 +4,8 @@ Adds retail's zone music to WoW Forever. Each place shuffles retail's tracks wit
 Forever's own, plus music shared by subzones that play the same Forever tracks; where
 there's nothing to add, the game plays its music as usual.
 Type `/rm` in game for what's playing, `/rm help` for the commands. The settings are under
-Options > AddOns > Retail Music, or `/rm options`.
+Options > AddOns > Retail Music, or `/rm options`. Its Places page lists every place with music,
+under Dungeons, Raids, Capitals and Zones, with track counts. It's read-only.
 
 A subzone with no music of its own plays its zone's. One with music of its own depends on two
 settings, both also in the tester:
@@ -62,7 +63,8 @@ Run `tools\mapping.bat`, then open `reports\`:
 
 Run `tools\music_tester.bat` to play each zone and subzone's music from `Data\Data.lua`,
 shuffled as in game. Forever's tracks that aren't in `sound\music` can only play in game: they're
-greyed out, and logged when the shuffle rolls them. Pick a category to list only its subzones;
+greyed out, and logged when the shuffle rolls them. The Zones tab has Dungeons, Raids, Capitals and
+Zones tabs, set in `mapping\place_types.csv`; each shows how many places match the search. Pick a category to list only its subzones;
 the subzone list shows each one's category in brackets. The Categories tab lists a category's
 tracks and the subzones using it, and plays from it alone.
 

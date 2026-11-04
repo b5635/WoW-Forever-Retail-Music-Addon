@@ -45,6 +45,7 @@ ATTEMPTS = 8
 
 WHOLE_ZONE = "(whole zone)"
 ALL_CATEGORIES = "All categories"
+PLACE_TYPES = (("dungeon", "Dungeons"), ("raid", "Raids"), ("capital", "Capitals"), ("zone", "Zones"))
 LENGTH_WARNING = 2  # seconds a file may differ from Data.lua before it's logged
 TICK_MS = 250
 BUILD_DELAY_MS = 500  # lets a few clicks share one rebuild
@@ -563,7 +564,12 @@ class App:
         self.category_box.grid(row=1, column=1, sticky="ew", pady=(4, 0))
         self.category_box.bind("<<ComboboxSelected>>", lambda _: self.fill_zones())
 
-        ttk.Label(places, text="Zone").grid(row=1, column=0, sticky="w")
+        self.type_tabs = ttk.Notebook(places, height=1)
+        self.type_tabs.grid(row=1, column=0, sticky="ew")
+        for _ in PLACE_TYPES:
+            self.type_tabs.add(ttk.Frame(self.type_tabs))
+        self.type_tabs.select(len(PLACE_TYPES) - 1)  # Zones
+        self.type_tabs.bind("<<NotebookTabChanged>>", lambda _: self.fill_zones())
         self.zones = self.listbox(places, 2)
         self.zones.bind("<<ListboxSelect>>", lambda _: self.zone_selected())
         ttk.Label(places, text="Subzone").grid(row=3, column=0, sticky="w", pady=(4, 0))
@@ -774,7 +780,13 @@ class App:
         return bool(hits), hits
 
     def fill_zones(self):
-        names = [z for z in sorted(self.data["Zones"], key=str.lower) if self.matches(z)[0]]
+        found = [z for z in sorted(self.data["Zones"], key=str.lower) if self.matches(z)[0]]
+        place_type = lambda z: self.data["Zones"][z].get("type", "zone")
+        # The counts show where a search's hits are when the open tab has none.
+        for at, (kind, title) in enumerate(PLACE_TYPES):
+            self.type_tabs.tab(at, text=f"{title} ({sum(place_type(z) == kind for z in found)})")
+        wanted_type = PLACE_TYPES[self.type_tabs.index("current")][0]
+        names = [z for z in found if place_type(z) == wanted_type]
         self.zones.delete(0, "end")
         self.zones.insert("end", *names)
         if names:
