@@ -81,6 +81,9 @@ Its track boxes are grayed out, because those tracks belong to the zone: tick th
 of its own stop playing but stay recorded, and come back if you untick it. It saves to
 `mapping\same_as_zone.csv` and rebuilds at once; `/reload` in game to hear it.
 
+A `=` in that column instead of a box means the subzone has no music or category of its own, so it
+already plays its zone's tracks and there's nothing to tick. A blank means it plays something different.
+
 It saves to `mapping\unchecked.csv` and rebuilds `Data\Data.lua` at once; `/reload` in game to hear
 it. Unticking a Forever track does nothing where the addon stays out, as the game then plays it.
 

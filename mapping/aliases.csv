@@ -11,3 +11,6 @@
 zone,subzone,forever_set,enabled,note
 Orgrimmar,,Zone-Orgrimmar,1,"Forever's area row says Zone-BarrenDry, but its interior row named Orgrimmar (WMO 21142) says this set; MusicBox adds it to the city by hand too"
 Orgrimmar,Valley of Strength,Zone-Orgrimmar,1,"retail plays the city's set here, and this is Forever's copy of it"
+Elwynn Forest,Lion's Pride Inn,Zone-TavernAlliance,1,"Forever's interior row says this set, though its table files the inn oddly"
+Duskwood,Scarlet Raven Tavern,Zone-TavernAlliance,1,"Forever's interior row says this set"
+Blackrock Depths,The Grim Guzzler,Zone-TavernAlliance,1,"Forever's interior row says this set"
