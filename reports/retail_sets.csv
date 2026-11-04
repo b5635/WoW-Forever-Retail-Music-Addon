@@ -58,10 +58,10 @@ DGN_72_ToS_LegionWalk,4,0,False,False,mus_72_feltitanh.mp3; mus_72_kiljaedenh.mp
 DGN_72_ToS_LibraryWalk,4,0,False,False,mus_72_awakeningsb.mp3; mus_72_ruinedcathedralc.mp3; mus_72_tombofsargerasa.mp3
 DGN_80_CityofGold,6,6,False,False,mus_80_ataldazar_a.mp3; mus_80_ataldazar_b.mp3; mus_80_ataldazar_c.mp3
 DGN_80_Freehold_Battle,3,0,True,False,mus_80_freeholdcombat_h.mp3; mus_80_kultiran_highseas_h.mp3; mus_80_kultiran_parley_h.mp3
-DGN_80_Freehold_Outskirts,4,2,False,False,mus_80_freehold_b.mp3; mus_80_outlawharbor_b.mp3; mus_80_outlawharbor_c.mp3
-DGN_80_Freehold_Town1,3,0,False,False,mus_80_freeholdcombat_a.mp3; mus_80_kultiran_highseas_a.mp3; mus_80_kultiran_parley_b.mp3
-DGN_80_Freehold_Town2,3,1,False,False,mus_80_freehold_a.mp3; mus_80_kultiran_parley_a.mp3; mus_80_outlawharbor_a.mp3
-DGN_80_King'sRest,6,0,False,False,mus_80_bloodmagic_a.mp3; mus_80_bloodmagic_h.mp3; mus_80_bloodsacrifice_d.mp3
+DGN_80_Freehold_Outskirts,4,4,False,False,mus_80_freehold_b.mp3; mus_80_outlawharbor_b.mp3; mus_80_outlawharbor_c.mp3
+DGN_80_Freehold_Town1,3,2,False,False,mus_80_freeholdcombat_a.mp3; mus_80_kultiran_highseas_a.mp3; mus_80_kultiran_parley_b.mp3
+DGN_80_Freehold_Town2,3,2,False,False,mus_80_freehold_a.mp3; mus_80_kultiran_parley_a.mp3; mus_80_outlawharbor_a.mp3
+DGN_80_King'sRest,6,4,False,False,mus_80_bloodmagic_a.mp3; mus_80_bloodmagic_h.mp3; mus_80_bloodsacrifice_d.mp3
 DGN_80_ShrineOfStorms_Shadows,2,0,False,False,mus_80_shrineofstorms_1_h.mp3; mus_80_shrineofstorms_2_h.mp3
 DGN_80_ShrineOfStorms_StormsEnd,2,0,False,False,mus_80_shrineofstorms_1_e.mp3; mus_80_shrineofstorms_2_a.mp3
 DGN_80_ShrineOfStorms_Walk,3,0,False,False,mus_80_shrineofstorms_1_c.mp3; mus_80_shrineofstorms_1_d.mp3; mus_80_shrineofstorms_2_d.mp3
@@ -69,39 +69,39 @@ DGN_80_SiegeOfBoralus_Kraken,3,0,False,False,mus_80_shrineofstorms_1_h.mp3; mus_
 DGN_80_SiegeOfBoralus_Walk,4,0,False,False,mus_80_ashvanecompany_a.mp3; mus_80_ashvanecompany_b.mp3; mus_80_ashvanecompany_d.mp3
 DGN_80_TempleofSethraliss,8,0,False,False,mus_80_heartofsethraliss_1_a.mp3; mus_80_heartofsethraliss_1_h.mp3; mus_80_heartofsethraliss_2_a.mp3
 DGN_80_TempleofSethraliss_Alt,6,6,False,False,mus_80_voldun_a.mp3; mus_80_voldun_b.mp3; mus_80_voldun_c.mp3
-DGN_80_TheMotherlode_BombArea_Walk,4,0,False,False,mus_80_goblingreed_b.mp3; mus_80_goblingreed_c.mp3; mus_80_motherlode_c.mp3
+DGN_80_TheMotherlode_BombArea_Walk,4,4,False,False,mus_80_goblingreed_b.mp3; mus_80_goblingreed_c.mp3; mus_80_motherlode_c.mp3
 DGN_80_TheMotherlode_BossFight,5,0,True,False,mus_80_motherlode_a.mp3; mus_80_motherlode_a2.mp3; mus_80_motherlode_b.mp3
 DGN_80_TheMotherlode_Disco,2,0,False,False,mus_725_auctionhousedanceparty_horde_01.mp3; mus_725_auctionhousedanceparty_horde_02.mp3
-DGN_80_TheMotherlode_General_Walk,4,0,False,False,mus_80_goblingreed_a.mp3; mus_80_goblingreed_d.mp3; mus_80_goblingreed_e.mp3
-DGN_80_TheUnderrot,6,2,False,False,mus_80_nazmirswamp_a.mp3; mus_80_nazmirswamp_c.mp3; mus_80_nazmirswamp_f.mp3
+DGN_80_TheMotherlode_General_Walk,4,2,False,False,mus_80_goblingreed_a.mp3; mus_80_goblingreed_d.mp3; mus_80_goblingreed_e.mp3
+DGN_80_TheUnderrot,6,3,False,False,mus_80_nazmirswamp_a.mp3; mus_80_nazmirswamp_c.mp3; mus_80_nazmirswamp_f.mp3
 DGN_80_TolDagor_Armory,2,0,False,False,mus_80_toldagor_b.mp3; mus_80_toldagor_d.mp3
 DGN_80_TolDagor_Inside_Lower,4,0,False,False,mus_80_freeholdcombat_a.mp3; mus_80_houseashvane_a.mp3; mus_80_toldagor_b.mp3
 DGN_80_TolDagor_Inside_Upper,3,0,False,False,mus_80_ashvanecompany_c.mp3; mus_80_ashvanecompany_e.mp3; mus_80_houseashvane_a.mp3
 DGN_80_TolDagor_Outside,2,0,False,False,mus_80_toldagor_a.mp3; mus_80_toldagor_c.mp3
 DGN_80_TolDagor_Summit,2,0,False,False,mus_80_houseashvane_h.mp3; mus_80_toldagor_h.mp3
-DGN_80_WaycrestManor_Catacombs [NOT USED],1,0,False,False,mus_80_waycrestmanor_woods_1_b.mp3
+DGN_80_WaycrestManor_Catacombs [NOT USED],1,1,False,False,mus_80_waycrestmanor_woods_1_b.mp3
 DGN_80_WaycrestManor_Outdoors,5,1,False,False,mus_80_drustvar_a.mp3; mus_80_glenbrookwoods_a.mp3; mus_80_glenbrookwoods_h.mp3
 DGN_80_Waycrest_Boss04_StageA,1,0,True,False,mus_soundtest_music01.mp3
-DGN_80_Waycrest_Boss04_StageB,4,0,True,False,mus_80_waycrestmanor_woods_1_b.mp3; mus_80_waycrestorgan_drust1.mp3; mus_80_waycrestorgan_drust2.mp3
+DGN_80_Waycrest_Boss04_StageB,4,1,True,False,mus_80_waycrestmanor_woods_1_b.mp3; mus_80_waycrestorgan_drust1.mp3; mus_80_waycrestorgan_drust2.mp3
 DGN_80_Waycrest_BossMusic,4,0,True,False,mus_80_waycrestorgan_drust1.mp3; mus_80_waycrestorgan_drust2.mp3; mus_80_waycrestorgan_woods1.mp3
-DGN_80_Waycrest_Catacombs [NOT USED],1,0,False,False,mus_80_waycrestmanor_woods_1_b.mp3
+DGN_80_Waycrest_Catacombs [NOT USED],1,1,False,False,mus_80_waycrestmanor_woods_1_b.mp3
 DGN_80_Waycrest_EE,6,0,False,False,mus_80_waycrestorgan_easteregg1.mp3; mus_80_waycrestorgan_easteregg2.mp3; mus_80_waycrestorgan_easteregg3.mp3
-DGN_80_Waycrest_General_Walk_Organ,4,0,False,False,mus_80_waycrestmanor_drust_1_a.mp3; mus_80_waycrestmanor_drust_2_h.mp3; mus_80_waycrestmanor_woods_1_b.mp3
+DGN_80_Waycrest_General_Walk_Organ,4,2,False,False,mus_80_waycrestmanor_drust_1_a.mp3; mus_80_waycrestmanor_drust_2_h.mp3; mus_80_waycrestmanor_woods_1_b.mp3
 DGN_80_Waycrest_Hallway_Walk_NoOrgan,4,0,False,False,mus_80_waycrestmanor_drust_1_b.mp3; mus_80_waycrestmanor_drust_2_b.mp3; mus_80_waycrestmanor_woods_1_a.mp3
-DGN_80_Waycrest_TheRupture,4,0,False,False,mus_80_crimsonrise_b.mp3; mus_80_crimsonrise_c.mp3; mus_80_crimsonrise_d.mp3
-DGN_82_Mechagon_IslandCombat,3,0,True,False,mus_82_mechagonjunkergnomes_b.mp3; mus_82_mechagonworkshop_a.mp3; mus_82_mechagonworkshop_c.mp3
-DGN_82_Mechagon_IslandWalk,5,0,False,False,mus_82_mechagonjunkergnomes_a.mp3; mus_82_mechagonjunkergnomes_c.mp3; mus_82_mechagonjunkergnomes_e.mp3
-DGN_82_Mechagon_Island_GobbamakCombat,3,0,True,False,mus_60_smackthegiant_h1.mp3; mus_60_smackthegiant_h2.mp3; mus_60_smackthegiant_h3.mp3
+DGN_80_Waycrest_TheRupture,4,2,False,False,mus_80_crimsonrise_b.mp3; mus_80_crimsonrise_c.mp3; mus_80_crimsonrise_d.mp3
+DGN_82_Mechagon_IslandCombat,3,3,True,False,mus_82_mechagonjunkergnomes_b.mp3; mus_82_mechagonworkshop_a.mp3; mus_82_mechagonworkshop_c.mp3
+DGN_82_Mechagon_IslandWalk,5,5,False,False,mus_82_mechagonjunkergnomes_a.mp3; mus_82_mechagonjunkergnomes_c.mp3; mus_82_mechagonjunkergnomes_e.mp3
+DGN_82_Mechagon_Island_GobbamakCombat,3,2,True,False,mus_60_smackthegiant_h1.mp3; mus_60_smackthegiant_h2.mp3; mus_60_smackthegiant_h3.mp3
 DGN_82_Mechagon_KingMechagonDefeat,1,0,False,False,mus_82_mechagonjunkergnomes_g.mp3
-DGN_82_Mechagon_WorkshopCombat01,3,0,True,False,mus_82_mechagontinkmaster_c.mp3; mus_82_mechagontinkmaster_d.mp3; mus_82_mechagonworkshop_a.mp3
-DGN_82_Mechagon_WorkshopCombat02,8,0,True,False,mus_82_mechagontinkmaster_b.mp3; mus_82_mechagontinkmaster_c.mp3; mus_82_mechagontinkmaster_h.mp3
-DGN_82_Mechagon_WorkshopWalk,5,0,False,False,mus_82_mechagonjunkergnomes_d.mp3; mus_82_mechagontinkmaster_a.mp3; mus_82_mechagontinkmaster_e.mp3
-DGN_901_NPE_DarkmaulCitadel_02_BeforeThunk_Walk,2,0,False,False,mus_80_warfrontsbattle_m.mp3; mus_80_warfrontsbattle_n.mp3
-DGN_901_NPE_DarkmaulCitadel_03_ThunkFight,2,0,False,False,mus_80_warfrontsbattle_a.mp3; mus_80_warfrontsbattle_c.mp3
-DGN_901_NPE_DarkmaulCitadel_04_AfterThunk_Walk,3,0,False,False,mus_80_warfrontsbattle_d.mp3; mus_80_warfrontsbattle_i.mp3; mus_80_warfrontsbattle_j.mp3
-DGN_901_NPE_DarkmaulCitadel_05_Balcony_Walk,2,0,False,False,mus_80_warfrontsbattle_g.mp3; mus_80_warfrontsbattle_k.mp3
-DGN_901_NPE_DarkmaulCitadel_07_VolstraszaFight,1,0,False,False,mus_80_warfrontsbattle_o.mp3
-DGN_901_NPE_DarkmaulCitadel_08_Balcony_AfterFight_Walk,2,0,False,False,mus_80_warfrontsbattle_l.mp3; mus_80_warfrontsbattle_p.mp3
+DGN_82_Mechagon_WorkshopCombat01,3,3,True,False,mus_82_mechagontinkmaster_c.mp3; mus_82_mechagontinkmaster_d.mp3; mus_82_mechagonworkshop_a.mp3
+DGN_82_Mechagon_WorkshopCombat02,8,3,True,False,mus_82_mechagontinkmaster_b.mp3; mus_82_mechagontinkmaster_c.mp3; mus_82_mechagontinkmaster_h.mp3
+DGN_82_Mechagon_WorkshopWalk,5,5,False,False,mus_82_mechagonjunkergnomes_d.mp3; mus_82_mechagontinkmaster_a.mp3; mus_82_mechagontinkmaster_e.mp3
+DGN_901_NPE_DarkmaulCitadel_02_BeforeThunk_Walk,2,2,False,False,mus_80_warfrontsbattle_m.mp3; mus_80_warfrontsbattle_n.mp3
+DGN_901_NPE_DarkmaulCitadel_03_ThunkFight,2,2,False,False,mus_80_warfrontsbattle_a.mp3; mus_80_warfrontsbattle_c.mp3
+DGN_901_NPE_DarkmaulCitadel_04_AfterThunk_Walk,3,3,False,False,mus_80_warfrontsbattle_d.mp3; mus_80_warfrontsbattle_i.mp3; mus_80_warfrontsbattle_j.mp3
+DGN_901_NPE_DarkmaulCitadel_05_Balcony_Walk,2,2,False,False,mus_80_warfrontsbattle_g.mp3; mus_80_warfrontsbattle_k.mp3
+DGN_901_NPE_DarkmaulCitadel_07_VolstraszaFight,1,1,False,False,mus_80_warfrontsbattle_o.mp3
+DGN_901_NPE_DarkmaulCitadel_08_Balcony_AfterFight_Walk,2,2,False,False,mus_80_warfrontsbattle_l.mp3; mus_80_warfrontsbattle_p.mp3
 DGN_90_AW_DeOtherSide_AW_Battle,1,0,True,False,mus_90_aw_loa_maintheme_pre_aw_d.mp3
 DGN_90_AW_DeOtherSide_AW_Walk,3,0,False,False,mus_90_aw_loa_maintheme_aw_a.mp3; mus_90_aw_loa_maintheme_aw_b.mp3; mus_90_aw_loa_maintheme_aw_c.mp3
 DGN_90_AW_DeOtherSide_Final_Battle,3,0,True,False,mus_90_aw_loa_muehzala_a.mp3; mus_90_aw_loa_muehzala_d.mp3; mus_90_aw_loa_muehzala_h.mp3
@@ -134,7 +134,7 @@ DGN_90_RD_SanguineDepths_Walk1,5,3,False,False,mus_90_rd_ritual_b.mp3; mus_90_rd
 DGN_90_RD_SanguineDepths_Walk2,4,2,False,False,mus_90_rd_ritual_d.mp3; mus_90_rd_ritual_feral_b.mp3; mus_90_rd_ritual_feral_c.mp3
 DGN_91_Broker_Battle_1,2,0,True,False,mus_91_broker_engage_a.mp3; mus_91_broker_engage_h.mp3
 DGN_91_Broker_Battle_2,2,0,True,False,mus_91_broker_engage_b.mp3; mus_91_broker_engage_h.mp3
-DGN_91_Broker_Boralus_Walk,6,1,False,False,mus_80_ashvanecompany_a.mp3; mus_80_ashvanecompany_e.mp3; mus_80_freehold_h.mp3
+DGN_91_Broker_Boralus_Walk,6,3,False,False,mus_80_ashvanecompany_a.mp3; mus_80_ashvanecompany_e.mp3; mus_80_freehold_h.mp3
 DGN_91_Broker_Hospitality_Walk,4,0,False,False,mus_91_broker_cartel_h.mp3; mus_91_broker_curiosities_h.mp3; mus_91_broker_hospitality_h.mp3
 DGN_91_Broker_MailRoom,4,0,False,False,mus_91_broker_cartel_h.mp3; mus_91_broker_curiosities_h.mp3; mus_91_broker_hospitality_h.mp3
 DGN_91_Broker_Oasis_PostFight,2,0,False,False,mus_91_broker_curiosities_h.mp3; mus_91_broker_patrol_a.mp3
@@ -373,8 +373,8 @@ EVENT 102 - Legendary Quest - Aberrus - Walk,4,0,False,False,mus_102_fury_incarn
 EVENT 102 - Tyr Quest - Ch 4 - Indoor Walk,6,0,False,False,mus_70_moonrising_a.mp3; mus_70_moonrising_b.mp3; mus_70_moonrising_c.mp3
 EVENT_80_Intro_Alliance_TolDagor_Inside,4,0,False,False,mus_80_houseashvane_a.mp3; mus_80_toldagor_b.mp3; mus_80_toldagor_d.mp3
 EVENT_80_Intro_Alliance_TolDagor_Outside,2,0,False,False,mus_80_toldagor_b.mp3; mus_80_toldagor_c.mp3
-EVENT_80_Intro_Horde_Stormwind_Walk,7,0,False,False,mus_54_noquarter_01.mp3; mus_54_noquarter_04.mp3; mus_735_pointofimpact_c.mp3
-EVENT_80_Teldrassil_Burning_Walk,12,3,False,False,mus_80_warfrontsbattle_k.mp3; mus_80_warfrontsbattle_l.mp3; mus_80_warfrontsbattle_m.mp3
+EVENT_80_Intro_Horde_Stormwind_Walk,7,4,False,False,mus_54_noquarter_01.mp3; mus_54_noquarter_04.mp3; mus_735_pointofimpact_c.mp3
+EVENT_80_Teldrassil_Burning_Walk,12,7,False,False,mus_80_warfrontsbattle_k.mp3; mus_80_warfrontsbattle_l.mp3; mus_80_warfrontsbattle_m.mp3
 EVENT_90_AW_CovCh8_Finale_Scenario_Battle,5,0,True,False,mus_90_aw_choice_oblivion_a.mp3; mus_90_aw_choice_oblivion_ambient_h.mp3; mus_90_aw_choice_oblivion_b.mp3
 EVENT_90_Prologue_Icecrown_ArgentTourneymentWalk,6,0,False,False,mus_90_shadow_unbrokenwill_action_b.mp3; mus_90_shadow_unbrokenwill_action_h.mp3; mus_90_shadow_unbrokenwill_ambient_a.mp3
 EVENT_90_Prologue_Icecrown_GeneralWalk,19,1,False,False,ic_generalwalk_day03.mp3; ic_generalwalk_day04.mp3; ir_summit5.mp3
@@ -382,12 +382,12 @@ EVENT_90_Prologue_Icecrown_MawSworn,3,0,False,False,mus_90_shadow_domination_amb
 EVENT_91_Campaign_Ch1_Oribos_Maw,3,0,False,False,mus_90_maw_themaw_ambient_b.mp3; mus_90_maw_themaw_ambient_c.mp3; mus_90_maw_themaw_ambient_f.mp3
 EVENT_91_Campaign_Ch3_RunecarverScenario_Combat,6,0,True,False,mus_90_maw_hopeabandoned_d.mp3; mus_90_maw_hopeabandoned_f.mp3; mus_90_maw_hopeabandoned_h.mp3
 EVENT_91_Campaign_Ch6_NW_Ritual_After,1,0,False,False,mus_91_nightwarrior_tides_b.mp3
-EVENT_91_Campaign_Ch6_NW_Ritual_Before,2,0,False,False,mus_81_nightwarrior_b.mp3; mus_81_nightwarrior_c.mp3
+EVENT_91_Campaign_Ch6_NW_Ritual_Before,2,2,False,False,mus_81_nightwarrior_b.mp3; mus_81_nightwarrior_c.mp3
 EVENT_91_Maw_Rift_Walk,3,0,False,False,mus_90_shadow_death_a.mp3; mus_90_shadow_death_b.mp3; mus_90_shadow_death_c.mp3
 EVENT_NPE_Alliance_BoatWalk,2,1,False,False,mus_51_forthealliance_01.mp3; mus_51_forthealliance_02.mp3
 EVENT_NPE_Alliance_CampBronzebeard (NU),2,0,False,False,nr_dwarf_generalwalka_day01.mp3; nr_dwarf_generalwalkb_day02.mp3
 EVENT_NPE_CampOnFire,3,2,False,False,mus_60_protectthethrone_h1.mp3; mus_60_protectthethrone_h2.mp3; mus_60_protectthethrone_h3.mp3
-EVENT_NPE_DarkmaulCitadel,4,0,False,False,mus_60_mystic_a1.mp3; mus_60_mystic_b1.mp3; mus_60_plightoftheogres_h1.mp3
+EVENT_NPE_DarkmaulCitadel,4,3,False,False,mus_60_mystic_a1.mp3; mus_60_mystic_b1.mp3; mus_60_plightoftheogres_h1.mp3
 Event - ZFBigBattle,7,0,True,False,zfbigbattle13.mp3; zfbigbattle14.mp3; zfbigbattle16.mp3
 Event - ZFMagic,2,2,False,False,zfmagic17.mp3; zfmagic18.mp3
 Event - ZFMedBattle,4,0,True,False,zfmedbattle3.mp3; zfmedbattle4.mp3; zfmedbattle5.mp3
@@ -396,16 +396,16 @@ Event - ZFRally,1,1,False,False,zfrally9.mp3
 Event 100 Azmerloth - Battle,5,0,True,False,mus_83_orgrimmarnzothed_a.mp3; mus_83_orgrimmarnzothed_b.mp3; mus_83_orgrimmarnzothed_h.mp3
 Event 100 Azmerloth - Post-Battle,1,0,True,False,mus_60_tshaveit_b.mp3
 Event 100 AzureSpan - Tuskarr - Food,2,0,False,False,mus_100_tuskarr_4_d.mp3; mus_100_tuskarr_4_h.mp3
-Event 100 Level Up - Z3 - Khadgar Shooting Gallery,2,0,False,False,mus_60_khadgarsplan_v2.mp3; mus_60_khadgarsplan_v3.mp3
+Event 100 Level Up - Z3 - Khadgar Shooting Gallery,2,1,False,False,mus_60_khadgarsplan_v2.mp3; mus_60_khadgarsplan_v3.mp3
 Event 100 Storms - Primalist - Heavy,5,0,False,False,mus_100_primalist_1_h.mp3; mus_100_primalist_2_b.mp3; mus_100_primalist_2_h.mp3
 Event 100 Storms - Primalist - Light,4,0,False,False,mus_100_primalist_1_a.mp3; mus_100_primalist_1_b.mp3; mus_100_primalist_2_a.mp3
-Event 100 Thaldraszus - Inn - Dance,3,2,False,False,mus_92_darkmoondance_calltoarms_h.mp3; mus_92_darkmoondance_lionspride_h.mp3; mus_92_darkmoondance_prideoftheseas_h.mp3
+Event 100 Thaldraszus - Inn - Dance,3,0,False,False,mus_92_darkmoondance_calltoarms_h.mp3; mus_92_darkmoondance_lionspride_h.mp3; mus_92_darkmoondance_prideoftheseas_h.mp3
 Event 1007 Baine Quest - Village - PreFuneral,2,1,False,False,mus_mulgoreplains_gu02.mp3; thunderbluff walking 02.mp3
 Event 1007 Baine Questline - Ambush,3,0,False,False,mus_100_ohnahran_centaur_3_a.mp3; mus_100_ohnahran_centaur_3_b.mp3; mus_100_ohnahran_centaur_3_c.mp3
 Event 1007 Baine Questline - Nokhud Hold - Combat,3,0,True,False,mus_1007_old_hatreds_c.mp3; mus_1007_old_hatreds_h.mp3; mus_82_savingbaine_b.mp3
 Event 1007 Baine Questline - Nokhud Hold - Stealth,2,0,False,False,mus_1007_old_hatreds_a.mp3; mus_1007_old_hatreds_b.mp3
 Event 1007 Human Heritage- Northshire Abbey,1,1,False,False,mus_stormwind_gu03.mp3
-Event 1007 Orc Heritage - Razor Hill - Kosh'harg,1,0,False,False,mus_60_village_h.mp3
+Event 1007 Orc Heritage - Razor Hill - Kosh'harg,1,1,False,False,mus_60_village_h.mp3
 Event 101 - Dragon Isles - Fyrakk - Boss - Combat,3,0,True,False,mus_1007_primalist_redux_2_a.mp3; mus_1007_primalist_redux_3_h.mp3; mus_1007_primalist_redux_4_a.mp3
 Event 101 - Dragon Isles - Fyrakk - Camp - Active - Walk,7,0,False,False,mus_1007_primalist_redux_1_a.mp3; mus_101_djaradin_d.mp3; mus_101_djaradin_h.mp3
 Event 101 - Dragon Isles - Fyrakk - Camp - Cooldown - Walk,7,0,False,False,mus_1007_primalist_redux_3_a.mp3; mus_101_djaradin_a.mp3; mus_101_djaradin_b.mp3
@@ -433,26 +433,26 @@ Event-MidsummerFireFestival_H,1,0,False,False,hordefirepole.mp3
 Event-SunwellBombRun,1,0,False,False,sw_sunwellbombingrununi01.mp3
 Event-Tanaris-CoT-Anniversary-Override,9,0,False,False,mus_90_npe_onlyhuman_a.mp3; mus_90_npe_onlyhuman_b.mp3; mus_90_npe_onlyhuman_c.mp3
 Event_80_Lordaeron_A_Battle,4,0,True,False,mus_80_lordaeronalliance_1_a.mp3; mus_80_lordaeronalliance_1_h.mp3; mus_80_pointofimpact_pvp_b.mp3
-Event_80_Lordaeron_A_General_Walk,7,0,False,False,mus_80_lordaeronalliance_1_c.mp3; mus_80_lordaeronalliance_2_a.mp3; mus_80_lordaeronalliance_2_c.mp3
-Event_80_Lordaeron_H_Battle,6,0,True,False,mus_80_lordaeronhorde_2_a.mp3; mus_80_lordaeronhorde_2_b.mp3; mus_80_lordaeronhorde_2_d.mp3
-Event_80_Lordaeron_H_Ruins_Walk,6,1,False,False,mus_80_lordaeronhorde_1_a.mp3; mus_80_lordaeronhorde_1_b.mp3; mus_80_lordaeronhorde_2_c.mp3
+Event_80_Lordaeron_A_General_Walk,7,4,False,False,mus_80_lordaeronalliance_1_c.mp3; mus_80_lordaeronalliance_2_a.mp3; mus_80_lordaeronalliance_2_c.mp3
+Event_80_Lordaeron_H_Battle,6,2,True,False,mus_80_lordaeronhorde_2_a.mp3; mus_80_lordaeronhorde_2_b.mp3; mus_80_lordaeronhorde_2_d.mp3
+Event_80_Lordaeron_H_Ruins_Walk,6,4,False,False,mus_80_lordaeronhorde_1_a.mp3; mus_80_lordaeronhorde_1_b.mp3; mus_80_lordaeronhorde_2_c.mp3
 Event_80_Lordaeron_H_UC_Walk,4,4,False,False,mus_80_lordaeronhorde_1_a.mp3; mus_80_lordaeronhorde_1_c.mp3; undercity02-zone.mp3
 Event_80_Magni_ChamberofHeart_Walk,3,0,False,False,mus_73_seatofthepantheon_a.mp3; mus_73_seatofthepantheon_b.mp3; mus_73_seatofthepantheon_c.mp3
-Event_80_Teldrassil_PrePatch_Walk_01,7,0,False,False,mus_80_classicbattle_d.mp3; mus_80_classicbattle_f.mp3; mus_80_warfrontsbattle_k.mp3
-Event_80_Teldrassil_PrePatch_Walk_02,8,0,False,False,mus_735_pointofimpact_b.mp3; mus_735_pointofimpact_h.mp3; mus_80_pointofimpact_pvp_b.mp3
+Event_80_Teldrassil_PrePatch_Walk_01,7,7,False,False,mus_80_classicbattle_d.mp3; mus_80_classicbattle_f.mp3; mus_80_warfrontsbattle_k.mp3
+Event_80_Teldrassil_PrePatch_Walk_02,8,5,False,False,mus_735_pointofimpact_b.mp3; mus_735_pointofimpact_h.mp3; mus_80_pointofimpact_pvp_b.mp3
 Event_815_BrawlersTrial,1,0,False,False,mus_815_abrawltoarms_h.mp3
-Event_81_Assaults_Alliance_FinalBattle,7,0,True,False,mus_80_classicbattle_a.mp3; mus_80_classicbattle_b.mp3; mus_80_lordaeronalliance_1_b.mp3
-Event_81_Assaults_Horde_FinalBattle,7,0,True,False,mus_80_lordaeronhorde_2_a.mp3; mus_80_lordaeronhorde_2_d.mp3; mus_80_pointofimpact_pvp_a.mp3
+Event_81_Assaults_Alliance_FinalBattle,7,4,True,False,mus_80_classicbattle_a.mp3; mus_80_classicbattle_b.mp3; mus_80_lordaeronalliance_1_b.mp3
+Event_81_Assaults_Horde_FinalBattle,7,4,True,False,mus_80_lordaeronhorde_2_a.mp3; mus_80_lordaeronhorde_2_d.mp3; mus_80_pointofimpact_pvp_a.mp3
 Event_81_WalkingtheShadows_Voljin,5,3,False,False,naxxramasabominationwing1.mp3; naxxramasabominationwing2.mp3; naxxramasabominationwing3.mp3
 Event_825_CoT_Anniversary,8,0,False,False,bc_main_theme.mp3; mus_50_heartofpandaria_01.mp3; mus_60_asiegeofworlds_maintitle.mp3
 Event_825_WC_AfterBattle,2,0,True,False,mus_735_pointofimpact_c.mp3; mus_80_windrunner_e.mp3
-Event_825_WC_BeforetheBattle_Loyalist,7,4,True,False,mus_735_pointofimpact_b.mp3; mus_80_lordaeronhorde_1_a.mp3; mus_80_lordaeronhorde_1_b.mp3
-Event_825_WC_BeforetheBattle_Tension,9,0,True,False,mus_735_pointofimpact_b.mp3; mus_80_classicbattle_d.mp3; mus_80_lordaeronalliance_1_c.mp3
+Event_825_WC_BeforetheBattle_Loyalist,7,7,True,False,mus_735_pointofimpact_b.mp3; mus_80_lordaeronhorde_1_a.mp3; mus_80_lordaeronhorde_1_b.mp3
+Event_825_WC_BeforetheBattle_Tension,9,6,True,False,mus_735_pointofimpact_b.mp3; mus_80_classicbattle_d.mp3; mus_80_lordaeronalliance_1_c.mp3
 Event_82_SavingBaine_FinalRoom,2,0,False,False,mus_82_savingbaine_b.mp3; mus_82_savingbaine_h.mp3
 Event_82_SavingBaine_GeneralWalk,4,0,False,False,mus_54_noquarter_02.mp3; mus_54_noquarter_04.mp3; mus_82_savingbaine_a.mp3
 Event_82_TaurenHeritage_SpiritRealm,4,2,False,False,mus_ghosts_uu01.mp3; mus_ghosts_uu02.mp3; mus_ghosts_uu03.mp3
 Event_835_NPE_Camp (NU),2,0,False,False,nr_dwarf_generalwalka_day01.mp3; nr_dwarf_generalwalkb_day02.mp3
-Event_835_NPE_DarkmaulCitadel,2,0,False,False,mus_60_plightoftheogres_h1.mp3; mus_60_plightoftheogres_h2.mp3
+Event_835_NPE_DarkmaulCitadel,2,2,False,False,mus_60_plightoftheogres_h1.mp3; mus_60_plightoftheogres_h2.mp3
 Event_90_BA_CovCh2_GhostMusic,4,2,False,False,mus_90_shadow_death_h.mp3; mus_ghosts_uu01.mp3; mus_ghosts_uu02.mp3
 Event_90_BA_CovCh7_UtherRPWalk,1,0,False,False,mus_90_utherconfront.mp3
 Event_92_ZM_CampCh1_Malganis_Duel,1,0,False,False,mus_92_celestial_battle_domination_d.mp3
@@ -508,7 +508,7 @@ Housing 11.2.7 - Interior - General,30,0,False,False,mus_1127_housing_interior_1
 Housing 11.2.7 - Neighborhood - Endeavor - Eversong,7,0,False,False,mus_120_eversong_village_a.mp3; mus_120_eversong_village_c.mp3; mus_120_eversong_village_d.mp3
 Housing 11.2.7 - Neighborhood - Endeavor - Forbidden Reach,6,0,False,False,mus_100_forbiddenreach_1_a.mp3; mus_100_forbiddenreach_1_h.mp3; mus_100_forbiddenreach_2_b.mp3
 Housing 11.2.7 - Neighborhood - Endeavor - Kun-Lai,7,0,False,False,mus_50_bottomsup_01.mp3; mus_50_jinyu_d_01.mp3; mus_50_jinyu_d_night_hero_01.mp3
-Housing 11.2.7 - Neighborhood - Endeavor - Mechagon,6,0,False,False,mus_82_mechagonjunkergnomes_a.mp3; mus_82_mechagonjunkergnomes_b.mp3; mus_82_mechagonjunkergnomes_d.mp3
+Housing 11.2.7 - Neighborhood - Endeavor - Mechagon,6,5,False,False,mus_82_mechagonjunkergnomes_a.mp3; mus_82_mechagonjunkergnomes_b.mp3; mus_82_mechagonjunkergnomes_d.mp3
 Housing 11.2.7 - Neighborhood - Endeavor - Netherstorm,12,6,False,False,mus_112_karesh_base_c.mp3; mus_112_karesh_base_d.mp3; mus_112_karesh_base_e.mp3
 Housing 11.2.7 - Neighborhood - Endeavor - Niffen,5,0,False,False,mus_101_loamm_inn_a.mp3; mus_101_loamm_inn_h.mp3; mus_101_loamm_town_a.mp3
 Housing 11.2.7 - Neighborhood - Founder's Point - Brumewood,5,0,False,False,mus_1127_housing_brumewood_a.mp3; mus_1127_housing_brumewood_b.mp3; mus_1127_housing_brumewood_c.mp3
@@ -519,7 +519,7 @@ Housing 11.2.7 - Neighborhood - Razordwind - General,13,5,False,False,mus_1127_h
 Housing 12.1 - Cursed Keepsake - Dragonkin - Walk,3,0,False,False,bo_coldarrawalkuni03.mp3; mus_43_dragonsoula_moment_04.mp3; nz_nexusquietwalkuni01.mp3
 Housing 12.1 - Cursed Keepsake - Legion - Walk,4,0,False,False,mus_70_demonhunterpt1_c.mp3; mus_70_demonhunterpt2_b1.mp3; mus_70_menaceofthedarktitans_h1.mp3
 Housing 12.1 - Cursed Keepsake - Nerubian - Walk,9,0,False,False,mus_110_crawling_chasm_a.mp3; mus_110_crawling_chasm_b.mp3; mus_110_crawling_chasm_d.mp3
-Housing 12.1 - Cursed Keepsake - Old God - Walk,8,0,False,False,mus_110_maddening_deep_a.mp3; mus_110_maddening_deep_b.mp3; mus_110_maddening_deep_c.mp3
+Housing 12.1 - Cursed Keepsake - Old God - Walk,8,2,False,False,mus_110_maddening_deep_a.mp3; mus_110_maddening_deep_b.mp3; mus_110_maddening_deep_c.mp3
 Housing 12.1 - Cursed Keepsake - Scourge - Walk,8,0,False,False,ir_icefortress2.mp3; ir_icefortress3.mp3; ir_icefortress4.mp3
 Housing 12.1 - Cursed Keepsake - Void - Walk,10,0,False,False,mus_120_devouring_host_d.mp3; mus_120_devouring_host_f.mp3; mus_120_devouring_host_i.mp3
 Housing 12.1 - Neighborhood - Endeavor - Amani,6,0,False,False,mus_120_amanizar_village_a.mp3; mus_120_amanizar_village_b.mp3; mus_120_amanizar_village_c.mp3
@@ -541,7 +541,7 @@ Islands_80_Winter_Invasion_Walk,2,0,False,False,mus_80_islands_winter_b.mp3; mus
 Islands_80_Winter_Walk,2,0,False,False,mus_80_islands_winter_a.mp3; mus_80_islands_winter_d.mp3
 Islands_81_Havenswood_Intro,1,0,False,False,mus_81_islands_darkforest_h2.mp3
 Islands_81_Havenswood_Invasion_Walk,3,0,False,False,mus_81_islands_darkforest_f.mp3; mus_81_islands_darkforest_h1.mp3; mus_81_islands_darkforest_h2.mp3
-Islands_81_Havenswood_Walk,7,0,False,False,mus_81_islands_darkforest_a.mp3; mus_81_islands_darkforest_b.mp3; mus_81_islands_darkforest_c.mp3
+Islands_81_Havenswood_Walk,7,3,False,False,mus_81_islands_darkforest_a.mp3; mus_81_islands_darkforest_b.mp3; mus_81_islands_darkforest_c.mp3
 Islands_81_Jorundall_Intro,1,0,False,False,mus_81_islands_jorundall_2_h.mp3
 Islands_81_Jorundall_Invasion_Walk,3,0,False,False,mus_81_islands_jorundall_1_d.mp3; mus_81_islands_jorundall_1_h.mp3; mus_81_islands_jorundall_2_h.mp3
 Islands_81_Jorundall_Walk,8,0,False,False,mus_81_islands_jorundall_1_a.mp3; mus_81_islands_jorundall_1_b.mp3; mus_81_islands_jorundall_1_c.mp3
@@ -570,7 +570,7 @@ MUS_50_MischiefMakers_GeneralWalk,4,0,False,False,mus_50_jinyu_d_01.mp3; mus_50_
 MUS_PlantsVsZombies_EU,3,2,False,False,mus_goblin_uu12.mp3; mus_goblin_uu14.mp3; mus_goblin_uu17.mp3
 MUS_SecretCow_Music,5,0,False,False,mus_71_event_diabloanniversary_tristramguitar_everything_05.mp3; mus_71_event_diabloanniversary_tristramguitar_everything_06.mp3; mus_71_event_diabloanniversary_tristramguitar_everything_07.mp3
 Moment - AhnQiraj Intro 1,1,0,False,False,ahnqirajintro1.mp3
-Moment - Corrupt,7,1,False,False,ol_corrupt01.mp3; ol_corrupt02.mp3; ol_corrupt03.mp3
+Moment - Corrupt,7,3,False,False,ol_corrupt01.mp3; ol_corrupt02.mp3; ol_corrupt03.mp3
 Moment - ZulGurub,1,1,False,False,zulgurubvoodoo.mp3
 Moment-60-Proudmoore-01,3,0,False,False,mus_60_quietheart_a1.mp3; mus_60_quietheart_a2.mp3; mus_60_quietheart_h1.mp3
 Moment-60-Proudmoore-02,2,0,False,False,mus_60_proudmoore_h.mp3; mus_60_quietheart_h.mp3
@@ -622,15 +622,15 @@ Moment-ValleyofHeros,1,0,False,False,stormwind_intro-moment.mp3
 Moment-WarriorTerrace,1,1,False,False,warrior terrace.mp3
 NaxxramasDeathKnight,6,5,False,False,naxxramaswalking1.mp3; naxxramaswalking2.mp3; naxxramaswalking3.mp3
 OL_Demon01,1,0,False,False,ol_demonintrouni01.mp3
-PVP_82_MechagonArena,6,0,True,False,mus_82_mechagontinkmaster_a.mp3; mus_82_mechagontinkmaster_b.mp3; mus_82_mechagontinkmaster_c.mp3
+PVP_82_MechagonArena,6,6,True,False,mus_82_mechagontinkmaster_a.mp3; mus_82_mechagontinkmaster_b.mp3; mus_82_mechagontinkmaster_c.mp3
 PVP_BattleGrounds,10,10,True,False,mus_pvp6_01.mp3; mus_pvp7_01.mp3; mus_pvp7_02.mp3
 PVP_BattleGrounds-DeepwindGorge,10,4,True,False,mus_50_battleforpandaria_hero_01.mp3; mus_50_battleforpandaria_hero_02.mp3; mus_50_pandaria_c_hero_02.mp3
 PVP_BattleGrounds-Pandaria,10,7,True,False,mus_50_battleforpandaria_hero_02.mp3; mus_50_pandariapvp_hero_01.mp3; mus_50_pandariapvp_hero_02.mp3
 PVP_BattleGrounds-SilvershardMines,10,9,True,False,mus_goblin_uu08.mp3; mus_goblin_uu14.mp3; mus_goblin_uu47.mp3
 PVP_Battlegrounds_EyeOfTheStorm,7,0,True,False,ns_generalwalkuni01.mp3; ns_generalwalkuni03.mp3; ns_generalwalkuni08.mp3
-Prototype_Zone_80_WF_Barrens_A_Battle_Heavy,9,0,True,False,mus_80_warfrontsbattle_b.mp3; mus_80_warfrontsbattle_e.mp3; mus_80_warfrontsbattle_g.mp3
-Prototype_Zone_80_WF_Barrens_A_Battle_Medium,7,0,True,False,mus_80_lordaeronhorde_1_h.mp3; mus_80_lordaeronhorde_2_a.mp3; mus_80_lordaeronhorde_2_d.mp3
-Prototype_Zone_80_WF_Barrens_A_General,1,0,False,False,mus_80_warfrontsbattle_f.mp3
+Prototype_Zone_80_WF_Barrens_A_Battle_Heavy,9,9,True,False,mus_80_warfrontsbattle_b.mp3; mus_80_warfrontsbattle_e.mp3; mus_80_warfrontsbattle_g.mp3
+Prototype_Zone_80_WF_Barrens_A_Battle_Medium,7,7,True,False,mus_80_lordaeronhorde_1_h.mp3; mus_80_lordaeronhorde_2_a.mp3; mus_80_lordaeronhorde_2_d.mp3
+Prototype_Zone_80_WF_Barrens_A_General,1,1,False,False,mus_80_warfrontsbattle_f.mp3
 PvP 11.0 - Deephaul Ravine - General - Walk,17,0,True,False,mus_110_earthen_combat_b.mp3; mus_110_earthen_combat_c.mp3; mus_110_earthen_combat_d.mp3
 PvP 12.0 - Slayer's Rise - Devouring Host - Walk,6,0,True,False,mus_120_devouring_host_a.mp3; mus_120_devouring_host_b.mp3; mus_120_devouring_host_c.mp3
 PvP 12.0 - Slayer's Rise - General - Intro,1,0,True,False,mus_120_midnight_battle_c.mp3
@@ -639,7 +639,7 @@ PvP 12.0 - Slayer's Rise - Husk - Walk,6,0,True,False,mus_120_gnawing_reach_a.mp
 PvP 12.0 - Slayer's Rise - Shadowguard - Walk,5,0,True,False,mus_120_shadowguard_void_a.mp3; mus_120_shadowguard_void_b.mp3; mus_120_shadowguard_void_c.mp3
 RAID - 11.0.5 - Blackrock Depths - Fire - Walk,5,5,False,False,mus_42_firelandsb_uu04.mp3; mus_fire_uu01.mp3; mus_fire_uu02.mp3
 RAID - 11.0.5 - Blackrock Depths - Shadowforge - Walk,5,5,False,False,mus_burningsteppes_gu01.mp3; mus_burningsteppes_gu02.mp3; mus_burningsteppes_gu04.mp3
-RAID - 11.0.5 - Blackrock Depths- GrimGuzzler - Keg Event,2,2,False,False,mus_92_darkmoondance_calltoarms_h.mp3; mus_92_darkmoondance_prideoftheseas_h.mp3
+RAID - 11.0.5 - Blackrock Depths- GrimGuzzler - Keg Event,2,0,False,False,mus_92_darkmoondance_calltoarms_h.mp3; mus_92_darkmoondance_prideoftheseas_h.mp3
 RAID 100 Vault of the Incarnates - Bombing Run - Event,1,0,False,False,mus_100_primalist_2_h.mp3
 RAID 100 Vault of the Incarnates - Boss A - Battle,4,0,True,False,mus_100_primalist_1_h.mp3; mus_100_primalist_2_h.mp3; mus_100_scene_eranog_fire_transformation.mp3
 RAID 100 Vault of the Incarnates - Boss B - Battle,3,0,True,False,mus_100_primalist_3_h.mp3; mus_100_scene_lost_in_time.mp3; mus_100_scene_windsong_showdown.mp3
@@ -683,32 +683,32 @@ RAID_72_ToS_Naga_GeneralWalk,6,2,False,False,mus_43_wellofeternity_uu02.mp3; mus
 RAID_72_ToS_NightElfWalk,7,0,False,False,mus_72_awakeningsc.mp3; mus_72_feltitana.mp3; mus_72_feltitanb.mp3
 RAID_72_ToS_TitanWalk,4,0,False,False,mus_72_placeofresta.mp3; mus_72_placeofrestb.mp3; mus_72_placeofresth2.mp3
 RAID_72_ToS_TombRaid_GeneralWalk,11,0,False,False,mus_72_awakeningsa.mp3; mus_72_feltitanh.mp3; mus_72_kiljaedenb.mp3
-RAID_80_Uldir_Blood,7,2,False,False,mus_80_bloodmagic_a.mp3; mus_80_bloodmagic_b.mp3; mus_80_bloodmagic_h.mp3
-RAID_80_Uldir_Corruption,7,3,False,False,mus_80_nazmirswamp_a.mp3; mus_80_nazmirswamp_c.mp3; mus_80_nazmirswamp_e.mp3
+RAID_80_Uldir_Blood,7,5,False,False,mus_80_bloodmagic_a.mp3; mus_80_bloodmagic_b.mp3; mus_80_bloodmagic_h.mp3
+RAID_80_Uldir_Corruption,7,4,False,False,mus_80_nazmirswamp_a.mp3; mus_80_nazmirswamp_c.mp3; mus_80_nazmirswamp_e.mp3
 RAID_80_Uldir_Titan,7,0,False,False,sb_firewalkuni03.mp3; sb_firewalkuni04.mp3; ur_algalonplanetaryhallwalk.mp3
 RAID_815_CrucibleofStorms_Boss01,3,0,True,False,mus_80_shrineofstorms_1_d.mp3; mus_80_shrineofstorms_2_b.mp3; mus_80_shrineofstorms_2_d.mp3
 RAID_815_CrucibleofStorms_Boss02,3,0,True,False,mus_80_shrineofstorms_1_e.mp3; mus_80_shrineofstorms_1_h.mp3; mus_80_shrineofstorms_2_a.mp3
 RAID_815_CrucibleofStorms_GeneralWalk,4,0,False,False,mus_80_shrineofstorms_1_c.mp3; mus_815_crucibleofstorms_1_a.mp3; mus_815_crucibleofstorms_1_b.mp3
 RAID_81_Zuldazar_Alliance_BloodMoon,6,3,False,False,mus_80_nazmirswamp_d.mp3; mus_80_nazmirswamp_e.mp3; mus_80_nazmirswamp_f.mp3
-RAID_81_Zuldazar_Alliance_BossApe,6,1,True,False,mus_80_bloodsacrifice_a.mp3; mus_80_bloodsacrifice_h.mp3; mus_80_nazmirswamp_b.mp3
+RAID_81_Zuldazar_Alliance_BossApe,6,5,True,False,mus_80_bloodsacrifice_a.mp3; mus_80_bloodsacrifice_h.mp3; mus_80_nazmirswamp_b.mp3
 RAID_81_Zuldazar_Alliance_BossDuo,5,0,True,False,mus_80_pointofimpact_pvp_c.mp3; mus_80_pointofimpact_pvp_d.mp3; mus_81_kultiran_battle_1_h.mp3
-RAID_81_Zuldazar_Alliance_BossPally,4,0,True,False,mus_81_zandalarforever_a.mp3; mus_81_zandalarforever_f.mp3; mus_81_zandalarforever_g.mp3
+RAID_81_Zuldazar_Alliance_BossPally,4,4,True,False,mus_81_zandalarforever_a.mp3; mus_81_zandalarforever_f.mp3; mus_81_zandalarforever_g.mp3
 RAID_81_Zuldazar_Alliance_Port,7,0,False,False,mus_81_kultiran_battle_1_b.mp3; mus_81_kultiran_battle_1_c.mp3; mus_81_kultiran_battle_2_a.mp3
 RAID_81_Zuldazar_Alliance_Ship,5,0,False,False,mus_81_kultiran_battle_1_b.mp3; mus_81_kultiran_battle_1_c.mp3; mus_81_kultiran_battle_2_a.mp3
 RAID_81_Zuldazar_BossJaina01,4,0,True,False,mus_81_kultiran_battle_1_a.mp3; mus_81_kultiran_battle_1_c.mp3; mus_81_kultiran_battle_2_b.mp3
 RAID_81_Zuldazar_BossJaina02,4,0,True,False,mus_81_kultiran_battle_2_h.mp3; mus_81_kultiran_battle_3_a.mp3; mus_81_kultiran_battle_3_d.mp3
-RAID_81_Zuldazar_BossLoa,5,0,True,False,mus_80_loa_akunda_a.mp3; mus_80_loa_akunda_b.mp3; mus_80_loa_bwonsamdi_d.mp3
+RAID_81_Zuldazar_BossLoa,5,5,True,False,mus_80_loa_akunda_a.mp3; mus_80_loa_akunda_b.mp3; mus_80_loa_bwonsamdi_d.mp3
 RAID_81_Zuldazar_BossMekkatorque,5,0,True,False,mus_80_lordaeronalliance_1_h.mp3; mus_80_pointofimpact_pvp_h.mp3; mus_81_kultiran_battle_1_h.mp3
-RAID_81_Zuldazar_BossRastakhan,5,0,True,False,mus_81_zandalarforever_f.mp3; mus_81_zandalarforever_g.mp3; mus_81_zandalarforever_h.mp3
-RAID_81_Zuldazar_BossSeaPriest,5,0,True,False,mus_80_lordaeronalliance_1_c.mp3; mus_80_pointofimpact_pvp_f.mp3; mus_81_kultiran_battle_2_h.mp3
-RAID_81_Zuldazar_BossTreasure,5,0,True,False,mus_80_lordaeronalliance_1_c.mp3; mus_81_kultiran_battle_2_h.mp3; mus_81_kultiran_battle_3_a.mp3
-RAID_81_Zuldazar_Horde_BossApe,5,0,True,False,mus_80_lordaeronhorde_2_h.mp3; mus_81_zandalarforever_a.mp3; mus_81_zandalarforever_h.mp3
-RAID_81_Zuldazar_Horde_BossDuo,5,0,True,False,mus_80_lordaeronhorde_1_h.mp3; mus_80_pointofimpact_pvp_d.mp3; mus_81_zandalarforever_a.mp3
-RAID_81_Zuldazar_Horde_BossPally,5,0,True,False,mus_80_darkirondwarves_3_h.mp3; mus_80_darkirondwarves_4_h.mp3; mus_81_zandalarforever_a.mp3
-RAID_81_Zuldazar_Horde_Dead,4,2,False,False,mus_80_ataldazar_c.mp3; mus_80_ataldazar_d.mp3; mus_80_vanquished_b.mp3
-RAID_81_Zuldazar_Horde_Port,6,0,False,False,mus_81_kultiran_battle_1_b.mp3; mus_81_kultiran_battle_2_a.mp3; mus_81_kultiran_battle_3_c.mp3
-RAID_81_Zuldazar_Horde_Walk,7,2,False,False,mus_80_lordaeronhorde_1_a.mp3; mus_80_nazmirswamp_b.mp3; mus_80_nazmirswamp_d.mp3
-RAID_81_Zuldazar_Pyramid,7,1,False,False,mus_80_ataldazar_b.mp3; mus_80_lordaeronalliance_1_b.mp3; mus_80_lordaeronalliance_2_a.mp3
+RAID_81_Zuldazar_BossRastakhan,5,5,True,False,mus_81_zandalarforever_f.mp3; mus_81_zandalarforever_g.mp3; mus_81_zandalarforever_h.mp3
+RAID_81_Zuldazar_BossSeaPriest,5,2,True,False,mus_80_lordaeronalliance_1_c.mp3; mus_80_pointofimpact_pvp_f.mp3; mus_81_kultiran_battle_2_h.mp3
+RAID_81_Zuldazar_BossTreasure,5,3,True,False,mus_80_lordaeronalliance_1_c.mp3; mus_81_kultiran_battle_2_h.mp3; mus_81_kultiran_battle_3_a.mp3
+RAID_81_Zuldazar_Horde_BossApe,5,4,True,False,mus_80_lordaeronhorde_2_h.mp3; mus_81_zandalarforever_a.mp3; mus_81_zandalarforever_h.mp3
+RAID_81_Zuldazar_Horde_BossDuo,5,4,True,False,mus_80_lordaeronhorde_1_h.mp3; mus_80_pointofimpact_pvp_d.mp3; mus_81_zandalarforever_a.mp3
+RAID_81_Zuldazar_Horde_BossPally,5,3,True,False,mus_80_darkirondwarves_3_h.mp3; mus_80_darkirondwarves_4_h.mp3; mus_81_zandalarforever_a.mp3
+RAID_81_Zuldazar_Horde_Dead,4,4,False,False,mus_80_ataldazar_c.mp3; mus_80_ataldazar_d.mp3; mus_80_vanquished_b.mp3
+RAID_81_Zuldazar_Horde_Port,6,3,False,False,mus_81_kultiran_battle_1_b.mp3; mus_81_kultiran_battle_2_a.mp3; mus_81_kultiran_battle_3_c.mp3
+RAID_81_Zuldazar_Horde_Walk,7,7,False,False,mus_80_lordaeronhorde_1_a.mp3; mus_80_nazmirswamp_b.mp3; mus_80_nazmirswamp_d.mp3
+RAID_81_Zuldazar_Pyramid,7,5,False,False,mus_80_ataldazar_b.mp3; mus_80_lordaeronalliance_1_b.mp3; mus_80_lordaeronalliance_2_a.mp3
 RAID_82_EternalPalace_AzsharaBattle01,2,0,True,False,mus_82_nagaambush_d.mp3; mus_82_nagaambush_h.mp3
 RAID_82_EternalPalace_AzsharaBattle02,3,0,True,False,mus_80_pointofimpact_pvp_d.mp3; mus_80_pointofimpact_pvp_f.mp3; mus_80_pointofimpact_pvp_h.mp3
 RAID_82_EternalPalace_AzsharaWalk01,2,0,False,False,mus_82_nazjatarrise_h.mp3; mus_82_nazjatarrise_i.mp3
@@ -723,12 +723,12 @@ RAID_83_Nyalotha_Battle_A,4,0,True,False,mus_83_forgingnyalotha_a.mp3; mus_83_fo
 RAID_83_Nyalotha_Battle_B,4,0,True,False,mus_83_forgingnyalotha_d.mp3; mus_83_forgingnyalotha_g.mp3; mus_83_oldmadeye_f.mp3
 RAID_83_Nyalotha_Battle_C,4,0,True,False,mus_83_forgingnyalotha_b.mp3; mus_83_forgingnyalotha_h.mp3; mus_83_scaredofthedark_b.mp3
 RAID_83_Nyalotha_ExteriorWalk_A,4,1,False,False,mus_83_oldmadeye_d.mp3; mus_83_oldmadeye_e.mp3; mus_83_scaredofthedark_t.mp3
-RAID_83_Nyalotha_ExteriorWalk_B,5,2,False,False,mus_83_forgingnyalotha_f.mp3; mus_83_oldmadeye_g.mp3; mus_83_whispererintheshadows_a.mp3
+RAID_83_Nyalotha_ExteriorWalk_B,5,5,False,False,mus_83_forgingnyalotha_f.mp3; mus_83_oldmadeye_g.mp3; mus_83_whispererintheshadows_a.mp3
 RAID_83_Nyalotha_HeartChamber_PostRaid,3,0,False,False,mus_73_seatofthepantheon_a.mp3; nr_dwarf_generalwalkc_day03.mp3; nr_dwarf_generalwalkc_night03.mp3
-RAID_83_Nyalotha_InteriorWalk_A,8,1,False,False,mus_83_forgingnyalotha_l.mp3; mus_83_forgingnyalotha_m.mp3; mus_83_oldmadeye_c.mp3
+RAID_83_Nyalotha_InteriorWalk_A,8,5,False,False,mus_83_forgingnyalotha_l.mp3; mus_83_forgingnyalotha_m.mp3; mus_83_oldmadeye_c.mp3
 RAID_83_Nyalotha_InteriorWalk_B,4,0,False,False,mus_82_fromthedepths_1_b.mp3; mus_82_fromthedepths_1_d.mp3; mus_83_oldmadeye_a.mp3
 RAID_83_Nyalotha_InteriorWalk_C,2,0,False,False,mus_82_fromthedepths_1_e.mp3; mus_83_whispererintheshadows_i.mp3
-RAID_83_Nyalotha_NzothCarapace,3,1,False,False,mus_82_fromthedepths_1_c.mp3; mus_83_scaredofthedark_e.mp3; mus_83_whispererintheshadows_c.mp3
+RAID_83_Nyalotha_NzothCarapace,3,2,False,False,mus_82_fromthedepths_1_c.mp3; mus_83_scaredofthedark_e.mp3; mus_83_whispererintheshadows_c.mp3
 RAID_83_Nyalotha_Nzoth_Mind_Convergence,3,0,False,False,mus_83_forgingnyalotha_i.mp3; mus_83_forgingnyalotha_j.mp3; mus_83_scaredofthedark_j.mp3
 RAID_83_Nyalotha_Nzoth_Mind_GeneralWalk,3,0,False,False,mus_83_forgingnyalotha_j.mp3; mus_83_forgingnyalotha_k.mp3; mus_83_oldmadeye_l.mp3
 RAID_83_Nyalotha_Nzoth_Mind_LowHP,2,0,False,False,mus_83_forgingnyalotha_i.mp3; mus_83_scaredofthedark_i.mp3
@@ -927,7 +927,7 @@ STATE_90_DeathMusic,4,0,False,False,mus_90_shadow_death_a.mp3; mus_90_shadow_dea
 STATE_91_DeathMusic_EtherealCloak_Invis (NOT USED),4,0,False,False,mus_90_shadow_death_a.mp3; mus_90_shadow_death_b.mp3; mus_90_shadow_death_c.mp3
 Scenario 11.1.5 - Nightfall - General - Walk,10,0,True,False,mus_110_crawling_chasm_b.mp3; mus_110_crawling_chasm_h1.mp3; mus_110_nerubian_combat_b.mp3
 Scenario 11.1.7 - Lorewalking - Frozen Throne - Walk,1,0,True,False,ir_frozenthrone_02.mp3
-Scenario 11.1.7 - Lorewalking - Lordaeron Garrison - Walk,7,0,True,False,mus_80_classicbattle_c.mp3; mus_80_classicbattle_e.mp3; mus_80_classicbattle_f.mp3
+Scenario 11.1.7 - Lorewalking - Lordaeron Garrison - Walk,7,5,True,False,mus_80_classicbattle_c.mp3; mus_80_classicbattle_e.mp3; mus_80_classicbattle_f.mp3
 Scenario 12.0 - Bridge Battle - Bridge - 6,1,0,True,False,mus_120_midnight_battle_d.mp3
 Scenario 12.0 - Bridge Battle - Bridge - Combat,2,0,True,False,mus_120_midnight_battle_c.mp3; mus_120_midnight_battle_e.mp3
 Scenario 12.0 - Bridge Battle - Ethereal - Combat,3,0,True,False,mus_112_ethereal_combat_h.mp3; mus_120_ethereal_combat_void_a.mp3; mus_120_ethereal_combat_void_b.mp3
@@ -935,18 +935,18 @@ Scenario 12.0 - Bridge Battle - General - Combat,3,0,True,False,mus_120_midnight
 Scenario 12.0 - Bridge Battle - Silvermoon - Walk,1,0,True,False,mus_120_midnight_battle_d.mp3
 Scenario 12.0 - Bridge Battle - Twilight Blade - Combat,3,0,True,False,mus_120_twilights_blade_a.mp3; mus_120_twilights_blade_d.mp3; mus_120_twilights_blade_h.mp3
 Scenario 12.0 - Bridge Battle - Void - Combat,2,0,True,False,mus_120_void_combat_f.mp3; mus_120_void_combat_i.mp3
-ShadowmoonValleyWalking,6,2,False,False,sv_generalwalkuni01.mp3; sv_generalwalkuni02.mp3; sv_generalwalkuni03.mp3
+ShadowmoonValleyWalking,6,3,False,False,sv_generalwalkuni01.mp3; sv_generalwalkuni02.mp3; sv_generalwalkuni03.mp3
 TWW 11.0 - Battle - Nerubian - Combat 1,3,0,True,False,mus_110_nerubian_raid_a.mp3; mus_110_nerubian_raid_b.mp3; mus_110_nerubian_raid_c.mp3
 Trigger-EbonHFinalBattleStart,1,0,True,False,sp_templeofstormsactionuni01.mp3
 Trigger-EbonHFinalBattleWalk,4,0,True,False,eh_assaultuni01.mp3; eh_assaultuni02.mp3; eh_assaultuni03.mp3
-WARFRONT_80_Arathi_Alliance_FinalAssault,4,0,False,False,mus_80_classicbattle_a.mp3; mus_80_classicbattle_b.mp3; mus_80_lordaeronalliance_1_b.mp3
-WARFRONT_80_Arathi_Alliance_GeneralWalk,6,0,False,False,mus_80_classicbattle_c.mp3; mus_80_classicbattle_d.mp3; mus_80_classicbattle_e.mp3
-WARFRONT_80_Arathi_Horde_FinalAssault,7,0,False,False,mus_80_lordaeronhorde_1_h.mp3; mus_80_lordaeronhorde_2_a.mp3; mus_80_lordaeronhorde_2_d.mp3
-WARFRONT_80_Arathi_Horde_GeneralWalk,9,0,False,False,mus_80_warfrontsbattle_b.mp3; mus_80_warfrontsbattle_e.mp3; mus_80_warfrontsbattle_g.mp3
+WARFRONT_80_Arathi_Alliance_FinalAssault,4,4,False,False,mus_80_classicbattle_a.mp3; mus_80_classicbattle_b.mp3; mus_80_lordaeronalliance_1_b.mp3
+WARFRONT_80_Arathi_Alliance_GeneralWalk,6,6,False,False,mus_80_classicbattle_c.mp3; mus_80_classicbattle_d.mp3; mus_80_classicbattle_e.mp3
+WARFRONT_80_Arathi_Horde_FinalAssault,7,7,False,False,mus_80_lordaeronhorde_1_h.mp3; mus_80_lordaeronhorde_2_a.mp3; mus_80_lordaeronhorde_2_d.mp3
+WARFRONT_80_Arathi_Horde_GeneralWalk,9,9,False,False,mus_80_warfrontsbattle_b.mp3; mus_80_warfrontsbattle_e.mp3; mus_80_warfrontsbattle_g.mp3
 WARFRONT_81_Darkshore_Alliance_FinalAssault,4,0,False,False,mus_81_nightwarrior_f.mp3; mus_81_nightwarrior_g.mp3; mus_81_nightwarrior_h.mp3
-WARFRONT_81_Darkshore_Alliance_GeneralWalk,6,0,False,False,mus_81_nightwarrior_a.mp3; mus_81_nightwarrior_b.mp3; mus_81_nightwarrior_c.mp3
-WARFRONT_81_Darkshore_Horde_FinalAssault,4,2,False,False,mus_81_forsakenflame_g.mp3; mus_81_forsakenflame_h.mp3; mus_81_forsakenflame_i.mp3
-WARFRONT_81_Darkshore_Horde_GeneralWalk,6,5,False,False,mus_81_forsakenflame_a.mp3; mus_81_forsakenflame_b.mp3; mus_81_forsakenflame_c.mp3
+WARFRONT_81_Darkshore_Alliance_GeneralWalk,6,6,False,False,mus_81_nightwarrior_a.mp3; mus_81_nightwarrior_b.mp3; mus_81_nightwarrior_c.mp3
+WARFRONT_81_Darkshore_Horde_FinalAssault,4,4,False,False,mus_81_forsakenflame_g.mp3; mus_81_forsakenflame_h.mp3; mus_81_forsakenflame_i.mp3
+WARFRONT_81_Darkshore_Horde_GeneralWalk,6,6,False,False,mus_81_forsakenflame_a.mp3; mus_81_forsakenflame_b.mp3; mus_81_forsakenflame_c.mp3
 WQ_92_ZM_Desert,5,0,False,False,mus_92_ephemeral_plains_a.mp3; mus_92_ephemeral_plains_b.mp3; mus_92_ephemeral_plains_c.mp3
 ZONE 1015 - Thaldraszus - Whelp Daycare,6,0,False,False,mus_100_dragonnpc_harp_1.mp3; mus_100_dragonnpc_harp_2.mp3; mus_100_dragonnpc_harp_3.mp3
 ZONE 1017 - 10.2 Prologue - DotF - Keeper Combat,3,0,True,False,mus_101_fyrakk_e.mp3; mus_101_fyrakk_g.mp3; mus_101_fyrakk_h.mp3
@@ -958,63 +958,63 @@ ZONE_80_DiveBars,3,0,False,False,mus_80_divebar_a.mp3; mus_80_divebar_b.mp3; mus
 ZONE_80_Drustvar_AromsStand,4,2,False,False,mus_80_drustvar_aromsstand_02.mp3; mus_80_drustvar_c.mp3; mus_80_fletchershollow_b1.mp3
 ZONE_80_Drustvar_BarrowknollCemetery,3,3,False,False,mus_80_fletchershollow_b1.mp3; mus_80_fletchershollow_b2.mp3; mus_80_fletchershollow_c3.mp3
 ZONE_80_Drustvar_CarversHarbor,1,1,False,False,mus_80_fletchershollow_b1.mp3
-ZONE_80_Drustvar_Chandlery,4,1,False,False,mus_80_freehold_a.mp3; mus_80_freehold_b.mp3; mus_80_outlawharbor_a.mp3
+ZONE_80_Drustvar_Chandlery,4,3,False,False,mus_80_freehold_a.mp3; mus_80_freehold_b.mp3; mus_80_outlawharbor_a.mp3
 ZONE_80_Drustvar_Corlain,4,1,False,False,mus_80_drustvar_aromsstand_02.mp3; mus_80_drustvar_corlain_03.mp3; mus_80_fletchershollow_b2.mp3
-ZONE_80_Drustvar_CrimsonForest,4,0,False,False,mus_80_crimsonforest_a.mp3; mus_80_crimsonforest_b.mp3; mus_80_crimsonforest_c.mp3
-ZONE_80_Drustvar_CrimsonRise,5,0,False,False,mus_80_crimsonrise_a.mp3; mus_80_crimsonrise_b.mp3; mus_80_crimsonrise_c.mp3
+ZONE_80_Drustvar_CrimsonForest,4,2,False,False,mus_80_crimsonforest_a.mp3; mus_80_crimsonforest_b.mp3; mus_80_crimsonforest_c.mp3
+ZONE_80_Drustvar_CrimsonRise,5,3,False,False,mus_80_crimsonrise_a.mp3; mus_80_crimsonrise_b.mp3; mus_80_crimsonrise_c.mp3
 ZONE_80_Drustvar_Fallhaven,10,8,False,False,mus_80_drustvar_b.mp3; mus_80_drustvar_c.mp3; mus_80_drustvar_h.mp3
 ZONE_80_Drustvar_FletchersHollow,1,0,False,False,mus_80_fletchershollow_h.mp3
 ZONE_80_Drustvar_GolKoval,1,0,False,False,mus_80_toldagor_a.mp3
 ZONE_80_Drustvar_HighroadPass,6,4,False,False,mus_80_drustvar_a.mp3; mus_80_drustvar_b.mp3; mus_80_drustvar_h.mp3
-ZONE_80_Drustvar_Thros_BlightedLands,5,0,False,False,mus_80_crimsonrise_a.mp3; mus_80_crimsonrise_b.mp3; mus_80_crimsonrise_c.mp3
+ZONE_80_Drustvar_Thros_BlightedLands,5,3,False,False,mus_80_crimsonrise_a.mp3; mus_80_crimsonrise_b.mp3; mus_80_crimsonrise_c.mp3
 ZONE_80_Drustvar_Town,6,2,False,False,mus_80_drustvar_a.mp3; mus_80_drustvar_b.mp3; mus_80_drustvar_h.mp3
 ZONE_80_Drustvar_Walk,8,8,False,False,mus_80_drustvar_b.mp3; mus_80_drustvar_c.mp3; mus_80_fletchershollow_a.mp3
-ZONE_80_Drustvar_Waycrest,5,0,False,False,mus_80_waycrestmanor_drust_1_b.mp3; mus_80_waycrestmanor_woods_1_a.mp3; mus_80_waycrestorgan_distant1.mp3
+ZONE_80_Drustvar_Waycrest,5,2,False,False,mus_80_waycrestmanor_drust_1_b.mp3; mus_80_waycrestmanor_woods_1_a.mp3; mus_80_waycrestorgan_distant1.mp3
 ZONE_80_Drustvar_WaycrestDistantOrgan,4,0,False,False,mus_80_waycrestorgan_drust1_distant.mp3; mus_80_waycrestorgan_drust2_distant.mp3; mus_80_waycrestorgan_woods1_distant.mp3
 ZONE_80_Drustvar_WhitegroveChapel_Flashback,2,0,True,False,mus_80_waycrestwedding_a.mp3; mus_80_waycrestwedding_b.mp3
-ZONE_80_Nazmir_BloodTrolls,4,2,False,False,mus_80_bloodmagic_a.mp3; mus_80_bloodmagic_b.mp3; mus_80_bloodsacrifice_a.mp3
+ZONE_80_Nazmir_BloodTrolls,4,4,False,False,mus_80_bloodmagic_a.mp3; mus_80_bloodmagic_b.mp3; mus_80_bloodsacrifice_a.mp3
 ZONE_80_Nazmir_GeneralWalk,4,4,False,False,mus_80_nazmirswamp_a.mp3; mus_80_nazmirswamp_d.mp3; mus_80_nazmirswamp_e.mp3
-ZONE_80_Nazmir_Jurassic,5,4,False,False,mus_80_nazmirswamp_b.mp3; mus_80_zuldazarjungle_e.mp3; mus_80_zuldazarjungle_f.mp3
-ZONE_80_Nazmir_Naga,3,0,False,False,mus_80_nagaincursion_a.mp3; mus_80_nagaincursion_b.mp3; mus_80_nagaincursion_c.mp3
-ZONE_80_Nazmir_Necropolis,3,0,False,False,mus_80_vanquished_a.mp3; mus_80_vanquished_b.mp3; mus_80_vanquished_c.mp3
+ZONE_80_Nazmir_Jurassic,5,5,False,False,mus_80_nazmirswamp_b.mp3; mus_80_zuldazarjungle_e.mp3; mus_80_zuldazarjungle_f.mp3
+ZONE_80_Nazmir_Naga,3,3,False,False,mus_80_nagaincursion_a.mp3; mus_80_nagaincursion_b.mp3; mus_80_nagaincursion_c.mp3
+ZONE_80_Nazmir_Necropolis,3,1,False,False,mus_80_vanquished_a.mp3; mus_80_vanquished_b.mp3; mus_80_vanquished_c.mp3
 ZONE_80_Nazmir_Sethrak,2,0,False,False,mus_80_sethrak_1_a.mp3; mus_80_sethrak_2_a.mp3
 ZONE_80_Nazmir_Void,3,0,False,False,mus_80_nazmirvoid_a.mp3; mus_80_nazmirvoid_b.mp3; mus_80_nazmirvoid_h.mp3
 ZONE_80_PVP_KulTirasArena,5,0,True,False,mus_80_ashvanecompany_b.mp3; mus_80_ashvanecompany_c.mp3; mus_80_ashvanecompany_d.mp3
-ZONE_80_PVP_ZandalarArena,5,0,True,False,mus_80_loa_akunda_a.mp3; mus_80_loa_akunda_b.mp3; mus_80_loa_akunda_h.mp3
-ZONE_80_PVP_ZuldazarArena,5,0,True,False,mus_80_loa_akunda_a.mp3; mus_80_loa_akunda_b.mp3; mus_80_loa_akunda_h.mp3
+ZONE_80_PVP_ZandalarArena,5,3,True,False,mus_80_loa_akunda_a.mp3; mus_80_loa_akunda_b.mp3; mus_80_loa_akunda_h.mp3
+ZONE_80_PVP_ZuldazarArena,5,3,True,False,mus_80_loa_akunda_a.mp3; mus_80_loa_akunda_b.mp3; mus_80_loa_akunda_h.mp3
 ZONE_80_StormsongValley_Ashvane,4,1,False,False,mus_80_ashvanecompany_a.mp3; mus_80_ashvanecompany_d.mp3; mus_80_houseashvane_a.mp3
 ZONE_80_StormsongValley_Deadwash,4,3,False,False,mus_80_freehold_b.mp3; mus_80_outlawharbor_a.mp3; mus_80_stormsong_b.mp3
-ZONE_80_StormsongValley_Horde,6,0,False,False,he_rampartswalkuni01.mp3; he_rampartswalkuni02.mp3; mus_80_warfrontsbattle_d.mp3
-ZONE_80_StormsongValley_Kezan,5,0,False,False,mus_80_goblingreed_a.mp3; mus_80_goblingreed_b.mp3; mus_80_motherlode_a1.mp3
-ZONE_80_StormsongValley_Naga,3,0,False,False,mus_80_nagaincursion_a.mp3; mus_80_nagaincursion_b.mp3; mus_80_nagaincursion_h.mp3
-ZONE_80_StormsongValley_OldGods,4,1,False,False,mus_80_kthir_a.mp3; mus_80_kthir_b.mp3; mus_80_kthir_c.mp3
-ZONE_80_StormsongValley_Quilboar,5,1,False,False,mus_60_vows_c1.mp3; mus_60_vows_c2.mp3; mus_60_vows_d1.mp3
+ZONE_80_StormsongValley_Horde,6,4,False,False,he_rampartswalkuni01.mp3; he_rampartswalkuni02.mp3; mus_80_warfrontsbattle_d.mp3
+ZONE_80_StormsongValley_Kezan,5,4,False,False,mus_80_goblingreed_a.mp3; mus_80_goblingreed_b.mp3; mus_80_motherlode_a1.mp3
+ZONE_80_StormsongValley_Naga,3,2,False,False,mus_80_nagaincursion_a.mp3; mus_80_nagaincursion_b.mp3; mus_80_nagaincursion_h.mp3
+ZONE_80_StormsongValley_OldGods,4,2,False,False,mus_80_kthir_a.mp3; mus_80_kthir_b.mp3; mus_80_kthir_c.mp3
+ZONE_80_StormsongValley_Quilboar,5,5,False,False,mus_60_vows_c1.mp3; mus_60_vows_c2.mp3; mus_60_vows_d1.mp3
 ZONE_80_StormsongValley_ShrineOfStorms,4,0,False,False,mus_80_shrineofstorms_1_c.mp3; mus_80_shrineofstorms_1_e.mp3; mus_80_shrineofstorms_2_b.mp3
 ZONE_80_StormsongValley_Sprucewood,4,0,False,False,bl_generalwalkuni01.mp3; bl_generalwalkuni03.mp3; bl_ogrewalkuni01.mp3
 ZONE_80_StormsongValley_Tortollan,3,0,False,False,mus_80_thetortollan_a.mp3; mus_80_thetortollan_c.mp3; mus_80_thetortollan_d.mp3
 ZONE_80_StormsongValley_Walk,11,11,False,False,mus_80_kultiras_peaks_day_05.mp3; mus_80_kultiras_peaks_night_04.mp3; mus_80_kultiras_sky_night_02.mp3
 ZONE_80_TheGreatSea_WarCampaign,6,1,False,False,mus_80_thetortollan_a.mp3; mus_80_thetortollan_b.mp3; mus_80_thetortollan_c.mp3
-ZONE_80_TiragardeSound_Anglepoint_OldGods,4,0,False,False,mus_80_kthir_a.mp3; mus_80_kthir_b.mp3; mus_80_kthir_c.mp3
+ZONE_80_TiragardeSound_Anglepoint_OldGods,4,1,False,False,mus_80_kthir_a.mp3; mus_80_kthir_b.mp3; mus_80_kthir_c.mp3
 ZONE_80_TiragardeSound_Ashvane,6,0,False,False,mus_80_ashvanecompany_b.mp3; mus_80_ashvanecompany_c.mp3; mus_80_ashvanecompany_d.mp3
-ZONE_80_TiragardeSound_Boralus,17,4,False,False,mus_80_classicbattle_c.mp3; mus_80_classicbattle_d.mp3; mus_80_classicbattle_e.mp3
+ZONE_80_TiragardeSound_Boralus,17,13,False,False,mus_80_classicbattle_c.mp3; mus_80_classicbattle_d.mp3; mus_80_classicbattle_e.mp3
 ZONE_80_TiragardeSound_Boralus_Monastery,3,1,False,False,mus_80_houseashvane_a.mp3; mus_80_kthir_b.mp3; mus_80_stormsong_b.mp3
-ZONE_80_TiragardeSound_Estate,6,0,False,False,mus_80_kultiras_peaks_night_05.mp3; mus_80_kultiras_sky_day_06.mp3; mus_80_kultiras_sky_day_07.mp3
-ZONE_80_TiragardeSound_Freehold,5,1,False,False,mus_80_freehold_a.mp3; mus_80_freehold_b.mp3; mus_80_freehold_h.mp3
+ZONE_80_TiragardeSound_Estate,6,6,False,False,mus_80_kultiras_peaks_night_05.mp3; mus_80_kultiras_sky_day_06.mp3; mus_80_kultiras_sky_day_07.mp3
+ZONE_80_TiragardeSound_Freehold,5,5,False,False,mus_80_freehold_a.mp3; mus_80_freehold_b.mp3; mus_80_freehold_h.mp3
 ZONE_80_TiragardeSound_Harbormaster,6,6,False,False,mus_80_freehold_b.mp3; mus_80_kultiran_highseas_b.mp3; mus_80_kultiran_parley_a.mp3
 ZONE_80_TiragardeSound_Proudmoore,10,4,False,False,mus_51_jainahomeland_lyrical_01.mp3; mus_51_jainahomeland_lyrical_02.mp3; mus_51_jainahomeland_lyrical_hero_01.mp3
-ZONE_80_TiragardeSound_ProudmooreAcademy,4,3,False,False,mus_80_freehold_b.mp3; mus_80_kultiran_highseas_b.mp3; mus_80_kultiran_parley_a.mp3
+ZONE_80_TiragardeSound_ProudmooreAcademy,4,4,False,False,mus_80_freehold_b.mp3; mus_80_kultiran_highseas_b.mp3; mus_80_kultiran_parley_a.mp3
 ZONE_80_TiragardeSound_SirenSong,4,0,False,False,mus_80_sirenssong_a.mp3; mus_80_sirenssong_b.mp3; mus_80_sirenssong_c.mp3
 ZONE_80_TiragardeSound_SirenSong_Cave,1,0,False,False,mus_80_sirenssong_h.mp3
-ZONE_80_TiragardeSound_Taverns,6,1,False,False,mus_80_kultiran_parley_a.mp3; mus_80_tiragardetavern_a.mp3; mus_80_tiragardetavern_b.mp3
-ZONE_80_TiragardeSound_VigilHill,4,2,False,False,mus_80_freehold_b.mp3; mus_80_outlawharbor_a.mp3; mus_80_outlawharbor_b.mp3
-ZONE_80_TiragardeSound_Walk,12,1,False,False,mus_80_kultiras_peaks_night_02.mp3; mus_80_kultiras_peaks_night_04.mp3; mus_80_kultiras_peaks_night_06.mp3
+ZONE_80_TiragardeSound_Taverns,6,2,False,False,mus_80_kultiran_parley_a.mp3; mus_80_tiragardetavern_a.mp3; mus_80_tiragardetavern_b.mp3
+ZONE_80_TiragardeSound_VigilHill,4,3,False,False,mus_80_freehold_b.mp3; mus_80_outlawharbor_a.mp3; mus_80_outlawharbor_b.mp3
+ZONE_80_TiragardeSound_Walk,12,12,False,False,mus_80_kultiras_peaks_night_02.mp3; mus_80_kultiras_peaks_night_04.mp3; mus_80_kultiras_peaks_night_06.mp3
 ZONE_80_TiragardeSound_Witch,4,2,False,False,mus_80_drustvar_corlain_03.mp3; mus_80_fletchershollow_b1.mp3; mus_80_fletchershollow_c1.mp3
 ZONE_80_Vol'dun_Alliance,5,5,False,False,mus_80_freehold_b.mp3; mus_80_kultiran_highseas_b.mp3; mus_80_kultiran_parley_a.mp3
 ZONE_80_Vol'dun_Ashvane,4,0,False,False,mus_80_houseashvane_a.mp3; mus_80_houseashvane_h.mp3; mus_80_toldagor_b.mp3
-ZONE_80_Vol'dun_Azerite,8,0,False,False,mus_735_pointofimpact_a.mp3; mus_735_pointofimpact_b.mp3; mus_735_pointofimpact_c.mp3
+ZONE_80_Vol'dun_Azerite,8,2,False,False,mus_735_pointofimpact_a.mp3; mus_735_pointofimpact_b.mp3; mus_735_pointofimpact_c.mp3
 ZONE_80_Vol'dun_Distorted,2,2,False,False,mus_80_nazmirswamp_e.mp3; mus_80_nazmirswamp_f.mp3
 ZONE_80_Vol'dun_GeneralWalk,6,6,False,False,mus_80_voldun_a.mp3; mus_80_voldun_b.mp3; mus_80_voldun_c.mp3
-ZONE_80_Vol'dun_Naga,3,0,False,False,mus_80_nagaincursion_a.mp3; mus_80_nagaincursion_b.mp3; mus_80_nagaincursion_c.mp3
+ZONE_80_Vol'dun_Naga,3,3,False,False,mus_80_nagaincursion_a.mp3; mus_80_nagaincursion_b.mp3; mus_80_nagaincursion_c.mp3
 ZONE_80_Vol'dun_SanctuaryoftheDevoted,4,2,False,False,mus_80_sethrak_1_a.mp3; mus_80_sethrak_2_a.mp3; mus_80_voldun_c.mp3
 ZONE_80_Vol'dun_Sethrak,8,0,False,False,mus_80_heartofsethraliss_1_a.mp3; mus_80_heartofsethraliss_1_h.mp3; mus_80_heartofsethraliss_2_a.mp3
 ZONE_80_Vol'dun_TempleoftheFang,4,4,False,False,mus_41_za_templebethek_uu01.mp3; mus_41_za_templebethek_uu02.mp3; mus_41_za_thecoil_uu01.mp3
@@ -1022,16 +1022,16 @@ ZONE_80_Vol'dun_Tortollan,5,0,False,False,mus_80_thetortollan_a.mp3; mus_80_thet
 ZONE_80_Vol'dun_Vulpera,4,2,False,False,mus_80_vulpera_1_b.mp3; mus_80_vulpera_1_c.mp3; mus_80_vulpera_1_h.mp3
 ZONE_80_Vol'dun_Zem'lan,5,0,False,False,zd_generalintro_02.mp3; zd_generalintro_05.mp3; zd_generalwalk_day02.mp3
 ZONE_80_Zuldazar_Atal'Dazar,6,6,False,False,mus_80_ataldazar_a.mp3; mus_80_ataldazar_b.mp3; mus_80_ataldazar_c.mp3
-ZONE_80_Zuldazar_Azerite,8,0,False,False,mus_735_pointofimpact_a.mp3; mus_735_pointofimpact_b.mp3; mus_735_pointofimpact_c.mp3
+ZONE_80_Zuldazar_Azerite,8,2,False,False,mus_735_pointofimpact_a.mp3; mus_735_pointofimpact_b.mp3; mus_735_pointofimpact_c.mp3
 ZONE_80_Zuldazar_BloodMagic,6,6,False,False,mus_52_zandalari_1_a_03.mp3; mus_52_zandalari_1_b_03.mp3; mus_52_zandalari_2_a_04.mp3
-ZONE_80_Zuldazar_Dazar'alor,15,3,False,False,mus_80_cityofgold_a.mp3; mus_80_cityofgold_b.mp3; mus_80_zandalarilament_b.mp3
-ZONE_80_Zuldazar_Dazar'alor_Bazaar,2,0,False,False,mus_80_zuldazarbazaar_1_h.mp3; mus_80_zuldazarbazaar_2_h.mp3
-ZONE_80_Zuldazar_Dazar'alor_Hub,12,3,False,False,mus_80_cityofgold_a.mp3; mus_80_cityofgold_b.mp3; mus_80_zandalarilament_b.mp3
+ZONE_80_Zuldazar_Dazar'alor,15,15,False,False,mus_80_cityofgold_a.mp3; mus_80_cityofgold_b.mp3; mus_80_zandalarilament_b.mp3
+ZONE_80_Zuldazar_Dazar'alor_Bazaar,2,2,False,False,mus_80_zuldazarbazaar_1_h.mp3; mus_80_zuldazarbazaar_2_h.mp3
+ZONE_80_Zuldazar_Dazar'alor_Hub,12,12,False,False,mus_80_cityofgold_a.mp3; mus_80_cityofgold_b.mp3; mus_80_zandalarilament_b.mp3
 ZONE_80_Zuldazar_GeneralWalk,7,7,False,False,mus_80_zuldazar_1_h.mp3; mus_80_zuldazarjungle_a.mp3; mus_80_zuldazarjungle_e.mp3
-ZONE_80_Zuldazar_Naga,3,0,False,False,mus_80_nagaincursion_a.mp3; mus_80_nagaincursion_b.mp3; mus_80_nagaincursion_c.mp3
-ZONE_80_Zuldazar_Savagelands,5,3,False,False,mus_80_zuldazar_1_h.mp3; mus_80_zuldazar_2_a.mp3; mus_80_zuldazar_2_c.mp3
+ZONE_80_Zuldazar_Naga,3,3,False,False,mus_80_nagaincursion_a.mp3; mus_80_nagaincursion_b.mp3; mus_80_nagaincursion_c.mp3
+ZONE_80_Zuldazar_Savagelands,5,5,False,False,mus_80_zuldazar_1_h.mp3; mus_80_zuldazar_2_a.mp3; mus_80_zuldazar_2_c.mp3
 ZONE_80_Zuldazar_Sethrak,4,0,False,False,mus_80_heartofsethraliss_1_a.mp3; mus_80_heartofsethraliss_2_a.mp3; mus_80_sethrak_1_a.mp3
-ZONE_80_Zuldazar_TempleofRezan,5,0,False,False,mus_80_loa_bwonsamdi_c.mp3; mus_80_loa_bwonsamdi_d.mp3; mus_80_nazmirvoid_a.mp3
+ZONE_80_Zuldazar_TempleofRezan,5,1,False,False,mus_80_loa_bwonsamdi_c.mp3; mus_80_loa_bwonsamdi_d.mp3; mus_80_nazmirvoid_a.mp3
 ZONE_80_Zuldazar_Tortollan,5,0,False,False,mus_80_thetortollan_a.mp3; mus_80_thetortollan_b.mp3; mus_80_thetortollan_c.mp3
 ZONE_901_NPE_BoatWalk_Alliance,4,0,False,False,mus_90_npe_onlyhuman_a.mp3; mus_90_npe_onlyhuman_c.mp3; mus_90_npe_onlyhuman_d.mp3
 ZONE_901_NPE_BoatWalk_Horde,4,0,False,False,mus_90_npe_orc2orc_a.mp3; mus_90_npe_orc2orc_c.mp3; mus_90_npe_orc2orc_d.mp3
@@ -1041,7 +1041,7 @@ ZONE_901_NPE_GeneralWalk_Horde1,4,0,False,False,mus_80_islands_adventure_b.mp3; 
 ZONE_901_NPE_GeneralWalk_Horde2,7,0,False,False,mus_80_islands_adventure_b.mp3; mus_80_islands_adventure_d.mp3; mus_80_islands_adventure_f.mp3
 ZONE_901_NPE_GeneralWalk_Neutral,3,0,False,False,mus_80_islands_adventure_b.mp3; mus_80_islands_adventure_d.mp3; mus_80_islands_adventure_f.mp3
 ZONE_901_NPE_HarpyWalk,3,3,False,False,dayevilforest01.mp3; dayevilforest02.mp3; dayevilforest03.mp3
-ZONE_901_NPE_QuillboarWalk,2,0,False,False,mus_80_quilboar_a.mp3; mus_80_quilboar_h.mp3
+ZONE_901_NPE_QuillboarWalk,2,2,False,False,mus_80_quilboar_a.mp3; mus_80_quilboar_h.mp3
 ZONE_901_NPE_SpiderWalk,3,1,False,False,mus_crypt_uu01.mp3; mystery01-zone.mp3; mystery02-zone.mp3
 ZONE_90_AW_Amphitheater,3,0,False,False,mus_90_aw_nocturne_melancholy_dream_a.mp3; mus_90_aw_nocturne_melancholy_dream_b.mp3; mus_90_aw_nocturne_melancholy_dream_l.mp3
 ZONE_90_AW_Devious,7,0,False,False,mus_90_aw_choice_oblivion_ambient_d.mp3; mus_90_aw_choice_oblivion_desolate_h.mp3; mus_90_aw_nocturne_devious_b.mp3
@@ -1118,7 +1118,7 @@ ZONE_90_RD_Sinister,6,3,False,False,mus_90_rd_decadence_pride_a.mp3; mus_90_rd_d
 ZONE_90_RD_Swamp,2,0,False,False,mus_90_rd_decadence_drainageswamp_b.mp3; mus_90_rd_decadence_fear_drainageswamp_b.mp3
 ZONE_91_BA_CitadelofLoyalty (RTPC),1,0,False,False,mus_soundtest_music01.mp3
 ZONE_91_Ch1_AW_BattleforAW,4,0,True,False,mus_90_aw_nocturne_devious_domination.mp3; mus_90_aw_nocturne_hunger_domination.mp3; mus_90_shadow_sylvanas_freewill_b.mp3
-ZONE_91_Ch1_AW_PostScenario_NightWarrior,1,0,True,False,mus_81_nightwarrior_j.mp3
+ZONE_91_Ch1_AW_PostScenario_NightWarrior,1,1,True,False,mus_81_nightwarrior_j.mp3
 ZONE_91_Ch2_OR_CombatPhase,6,0,True,False,mus_90_maw_themaw_ambient_a.mp3; mus_90_maw_themaw_ambient_d.mp3; mus_90_maw_themaw_ambient_e.mp3
 ZONE_91_Ch5_NathrezimHunt,3,0,False,False,mus_91_revendreth_sired_a.mp3; mus_91_revendreth_sired_b.mp3; mus_91_revendreth_sired_d.mp3
 ZONE_91_Ch7_BA_FontofFealty_Devotion,5,0,False,False,mus_90_ba_kyrian_l.mp3; mus_90_ba_kyrian_m.mp3; mus_91_uther_devotion_a.mp3
@@ -1160,7 +1160,7 @@ Zone -50-SSB �Brewhall_walk,3,0,False,False,mus_50_monk_mistweaver_b_01.mp3; m
 Zone -50-SSB-Brewhall_walk,3,0,False,False,mus_50_hozen_b_01.mp3; mus_50_hozen_b_02.mp3; mus_50_hozen_b_03.mp3
 Zone -50-SSB-GrainCellar_walk,3,0,False,False,mus_50_hozen_a_02.mp3; mus_50_hozen_a_06.mp3; mus_50_hozen_a_11.mp3
 Zone -50-SSB-TricklingPassage-B_walk,4,0,False,False,mus_50_hozen_a_04.mp3; mus_50_hozen_a_05.mp3; mus_50_hozen_a_09.mp3
-Zone 10.1 Theramore - Base Walk,6,0,False,False,mus_70_dalaransewers1_b.mp3; mus_70_dalaransewers1_c.mp3; mus_70_dalaransewers2_a.mp3
+Zone 10.1 Theramore - Base Walk,6,2,False,False,mus_70_dalaransewers1_b.mp3; mus_70_dalaransewers1_c.mp3; mus_70_dalaransewers2_a.mp3
 Zone 100 AzureSpan - Blue Dragon,6,0,False,False,mus_100_azurespan_bluedragon_1_a.mp3; mus_100_azurespan_bluedragon_1_b.mp3; mus_100_azurespan_bluedragon_1_h.mp3
 Zone 100 AzureSpan - Caves - Frost,2,2,False,False,mus_100_azurespan_tundra_2_a.mp3; mus_100_azurespan_tundra_2_c.mp3
 Zone 100 AzureSpan - Explorer,4,0,False,False,mus_100_azurespan_explorer_a.mp3; mus_100_azurespan_explorer_b.mp3; mus_100_azurespan_explorer_c.mp3
@@ -1182,7 +1182,7 @@ Zone 100 Dragon Isles - Inn - Dragon Ruins,2,2,False,False,mus_100_thaldraszus_2
 Zone 100 Dragon Isles - Inn - Dragonscale Expedition,1,0,False,False,mus_soundtest_music01.mp3
 Zone 100 Dragon Isles - Inn - Ruby Feast - Base,3,0,False,False,mus_100_dragonisles_inn_1_h.mp3; mus_100_dragonisles_inn_2_h.mp3; mus_100_dragonisles_inn_3_h.mp3
 Zone 100 Dragon Isles - Inn - Ruby Feast - Day 1,5,5,False,False,ra_undeadtavern1a.mp3; ra_undeadtavern1b.mp3; ra_undeadtavern2.mp3
-Zone 100 Dragon Isles - Inn - Ruby Feast - Day 2,2,0,False,False,mus_80_zuldazarbazaar_1_h.mp3; mus_80_zuldazarbazaar_2_h.mp3
+Zone 100 Dragon Isles - Inn - Ruby Feast - Day 2,2,2,False,False,mus_80_zuldazarbazaar_1_h.mp3; mus_80_zuldazarbazaar_2_h.mp3
 Zone 100 Dragon Isles - Inn - Ruby Feast - Day 3,6,0,False,False,ra_taurenrestarea1a.mp3; ra_taurenrestarea1b.mp3; ra_taurenrestarea2a.mp3
 Zone 100 Dragon Isles - Inn - Ruby Feast - Day 4,5,5,False,False,mus_70_requiemforthelostcities_a.mp3; mus_70_requiemforthelostcities_b.mp3; mus_70_requiemforthelostcities_c.mp3
 Zone 100 Dragon Isles - Inn - Ruby Feast - Day 5,3,0,False,False,mus_80_tiragardetavern_a.mp3; mus_80_tiragardetavern_b.mp3; mus_80_tiragardetavern_h.mp3
@@ -1273,10 +1273,10 @@ Zone 102 - Emerald Dream - Shore - General - Walk,7,0,False,False,mus_102_emeral
 Zone 102 - Emerald Dream - Shore - Generall - Combat,6,0,True,False,mus_102_dreams_hope_e.mp3; mus_102_dreams_hope_f.mp3; mus_102_dreams_hope_m.mp3
 Zone 102 - Emerald Dream - Tunnels - Flame - Walk,5,0,False,False,mus_102_barrows_of_flame_a.mp3; mus_102_barrows_of_flame_b.mp3; mus_102_barrows_of_flame_h.mp3
 Zone 102 - Emerald Dream - Tunnels - Peaceful - Walk,4,0,False,False,mus_102_barrows_of_reverie_a.mp3; mus_102_barrows_of_reverie_b.mp3; mus_102_barrows_of_reverie_c.mp3
-Zone 1026 - Plunderstorm - Arathi - General - High,4,0,False,False,mus_1107_plunderstorm_2_h.mp3; mus_80_classicbattle_h.mp3; mus_80_kultiran_highseas_h.mp3
-Zone 1026 - Plunderstorm - Arathi - General - Low,6,3,False,False,mus_80_classicbattle_f.mp3; mus_80_warfrontsbattle_m.mp3; mus_80_warfrontsbattle_p.mp3
-Zone 1026 - Plunderstorm - Arathi - General - Med,6,2,False,False,battle05.mp3; mus_80_classicbattle_a.mp3; mus_80_classicbattle_c.mp3
-Zone 1026 - Plunderstorm - Lobby - General,5,0,False,False,mus_80_classicbattle_c.mp3; mus_80_classicbattle_e.mp3; mus_80_kultiran_highseas_a.mp3
+Zone 1026 - Plunderstorm - Arathi - General - High,4,2,False,False,mus_1107_plunderstorm_2_h.mp3; mus_80_classicbattle_h.mp3; mus_80_kultiran_highseas_h.mp3
+Zone 1026 - Plunderstorm - Arathi - General - Low,6,6,False,False,mus_80_classicbattle_f.mp3; mus_80_warfrontsbattle_m.mp3; mus_80_warfrontsbattle_p.mp3
+Zone 1026 - Plunderstorm - Arathi - General - Med,6,6,False,False,battle05.mp3; mus_80_classicbattle_a.mp3; mus_80_classicbattle_c.mp3
+Zone 1026 - Plunderstorm - Lobby - General,5,3,False,False,mus_80_classicbattle_c.mp3; mus_80_classicbattle_e.mp3; mus_80_kultiran_highseas_a.mp3
 Zone 11.0 - Azj-Kahet - Battle - General - Walk,9,0,True,False,mus_110_arachnophobia_d.mp3; mus_110_arachnophobia_e.mp3; mus_110_nerubian_combat_b.mp3
 Zone 11.0 - Azj-Kahet - Battle - Rak-Zakaz - Walk,4,0,True,False,mus_110_nerubian_combat_k.mp3; mus_110_nerubian_raid_d.mp3; mus_110_silken_path_d.mp3
 Zone 11.0 - Azj-Kahet - Battle - Siegehold - Walk,4,0,True,False,mus_110_nerubian_combat_k.mp3; mus_110_nerubian_raid_d.mp3; mus_110_silken_path_d.mp3
@@ -1380,7 +1380,7 @@ Zone 11.0 - Khaz Algar - Inn - Earthen - Dornogal,2,0,False,False,mus_110_khaz_a
 Zone 11.0 - Ringing Deeps - Awakening Machine - General - Combat,11,0,True,False,mus_110_earthen_combat_a.mp3; mus_110_earthen_combat_b.mp3; mus_110_earthen_combat_c.mp3
 Zone 11.0 - Ringing Deeps - Awakening Machine - General - Walk,6,5,False,False,mus_110_earthen_factory_c.mp3; mus_110_earthen_works_b.mp3; mus_110_earthen_works_c.mp3
 Zone 11.0 - Ringing Deeps - Hub - Camp - Walk,2,0,False,False,mus_110_gundargaz_b.mp3; mus_110_gundargaz_c.mp3
-Zone 11.0 - Ringing Deeps - Hub - Goblin - Walk,3,0,False,False,mus_80_goblingreed_b.mp3; mus_80_goblingreed_d.mp3; mus_80_goblingreed_e.mp3
+Zone 11.0 - Ringing Deeps - Hub - Goblin - Walk,3,2,False,False,mus_80_goblingreed_b.mp3; mus_80_goblingreed_d.mp3; mus_80_goblingreed_e.mp3
 Zone 11.0 - Ringing Deeps - Hub - Gundargaz - Walk,4,0,False,False,mus_110_gundargaz_a.mp3; mus_110_gundargaz_b.mp3; mus_110_gundargaz_c.mp3
 Zone 11.0 - Ringing Deeps - Hub - Shadowvein - Walk,2,0,False,False,mus_110_gundargaz_b.mp3; mus_110_gundargaz_c.mp3
 Zone 11.0 - Ringing Deeps - Industrial - Foundry - Walk,6,6,False,False,mus_110_earthen_factory_a.mp3; mus_110_earthen_factory_b.mp3; mus_110_earthen_factory_c.mp3
@@ -1390,7 +1390,7 @@ Zone 11.0 - Ringing Deeps - Kobold - Dark - Walk,5,0,False,False,mus_110_lost_mi
 Zone 11.0 - Ringing Deeps - Kobold - Light - Walk,5,0,False,False,mus_110_the_warrens_a.mp3; mus_110_the_warrens_b.mp3; mus_110_the_warrens_c.mp3
 Zone 11.0 - Ringing Deeps - Kobold - Medium - Walk,4,0,False,False,mus_110_chittering_den_a.mp3; mus_110_chittering_den_b.mp3; mus_110_chittering_den_c.mp3
 Zone 11.0 - Ringing Deeps - Nature - Chasm - Walk,5,0,False,False,mus_110_earthen_works_c.mp3; mus_110_ringing_deeps_base_b.mp3; mus_110_ringing_deeps_base_e.mp3
-Zone 11.0 - Ringing Deeps - Nature - Earthen - Walk,5,0,False,False,mus_80_goblingreed_a.mp3; mus_80_goblingreed_b.mp3; mus_80_goblingreed_c.mp3
+Zone 11.0 - Ringing Deeps - Nature - Earthen - Walk,5,4,False,False,mus_80_goblingreed_a.mp3; mus_80_goblingreed_b.mp3; mus_80_goblingreed_c.mp3
 Zone 11.0 - Ringing Deeps - Nature - General - Walk,6,0,False,False,mus_110_ancient_falls_a.mp3; mus_110_ancient_falls_c.mp3; mus_110_ancient_falls_h.mp3
 Zone 11.0 - Ringing Deeps - Nature - Waterworks - Walk,6,0,False,False,mus_110_ancient_falls_b.mp3; mus_110_ancient_falls_d.mp3; mus_110_chittering_den_a.mp3
 Zone 11.0 - Ringing Deeps - Skardyn - General - Walk,5,0,False,False,mus_110_taelloch_a.mp3; mus_110_taelloch_b.mp3; mus_110_taelloch_c.mp3
@@ -1651,7 +1651,7 @@ Zone-50-DW_ForgottenMire_Walk,4,0,False,False,bl_generalwalkuni02.mp3; bl_genera
 Zone-50-DW_Klaxxivess_Walk,8,2,False,False,mus_50_shadopan_b_hero_01.mp3; mus_50_shadopan_b_hero_02.mp3; mus_50_templeofthejadeserpent_hero_01.mp3
 Zone-50-DW_KorvesMantidHouse_Walk,8,1,False,False,mystery01-zone.mp3; mystery02-zone.mp3; mystery03-zone.mp3
 Zone-50-DW_KypaIk_Walk,3,0,False,False,mus_42_elemental_eartha_uu01.mp3; mus_42_elemental_eartha_uu02.mp3; mus_42_elemental_eartha_uu03.mp3
-Zone-50-DW_LakeOfStars_Walk,7,1,False,False,ol_corrupt01.mp3; ol_corrupt02.mp3; ol_corrupt03.mp3
+Zone-50-DW_LakeOfStars_Walk,7,3,False,False,ol_corrupt01.mp3; ol_corrupt02.mp3; ol_corrupt03.mp3
 Zone-50-DW_MiscMantidHouses_Walk,5,1,False,False,mus_darkevent_e01.mp3; mystery01-zone.mp3; mystery02-zone.mp3
 Zone-50-DW_RikkitunVillage_Walk,2,0,False,False,mus_50_theriver_03.mp3; mus_50_theriver_04.mp3
 Zone-50-DW_SoggysGamble_Walk,3,0,False,False,mus_50_jinyu_d_01.mp3; mus_50_monk_mistweaver_a_walk_01.mp3; mus_50_monk_mistweaver_a_walk_02.mp3
@@ -1900,7 +1900,7 @@ Zone-53-Scenario-BattleontheHighSeas,3,0,True,False,mus_43_warships_hero_01.mp3;
 Zone-53-Scenario-BloodintheSnow,7,7,True,False,mus_darkironforge_gu02.mp3; mus_darkironforge_gu06.mp3; mus_darkironforge_gu07.mp3
 Zone-53-Scenario-DarkHeartofPandaria-Ext,8,3,True,False,mus_50_shawalk_hero_01.mp3; mus_50_shawalk_hero_02.mp3; mus_50_shawalk_hero_03.mp3
 Zone-53-Scenario-DarkHeartofPandaria-Int,8,0,True,False,mus_50_shawalk_hero_01.mp3; mus_50_shawalk_hero_02.mp3; mus_50_shawalk_hero_03.mp3
-Zone-53-Scenario-SecretsofRagefire,6,4,True,False,he_rampartswalkuni02.mp3; mus_51_garroshtheme_a_02.mp3; mus_51_garroshtheme_b_hero_01.mp3
+Zone-53-Scenario-SecretsofRagefire,6,5,True,False,he_rampartswalkuni02.mp3; mus_51_garroshtheme_a_02.mp3; mus_51_garroshtheme_b_hero_01.mp3
 Zone-54-ProvingGrounds,6,0,False,False,mus_50_battleforpandaria_hero_01.mp3; mus_50_monk_windwalker_a_hero_02.mp3; mus_50_pandaria_c_hero_02.mp3
 Zone-54-SOR-FULLRAID-General-Walk,3,0,False,False,mus_54_corruptedvale_day_04.mp3; mus_54_legendary_01.mp3; mus_54_legendary_04.mp3
 Zone-54-SOR-Gates-CleftofShadow-Walk,4,0,False,False,mus_54_mok-rah_06.mp3; mus_54_mok-rah_07.mp3; mus_54_noquarter_04.mp3
@@ -1928,171 +1928,171 @@ Zone-54-VEB-Corrupted-Moderate,12,0,False,False,mus_54_corruptedvale_day_01.mp3;
 Zone-54-VEB-Corrupted-Worst,10,0,False,False,mus_54_corruptedvale_day_04.mp3; mus_54_corruptedvale_day_hero.mp3; mus_54_corruptedvale_night_01.mp3
 Zone-60-Draenor-Mushroom-Sea-Walk,13,0,False,False,mus_60_malevolentmystique_h.mp3; mus_60_mandown_b.mp3; mus_60_nagrand_v1.mp3
 Zone-60-Dungeon-Auchindoun-CongregationOfSouls,5,0,False,False,bt_stormwalkuni01.mp3; bt_stormwalkuni03.mp3; bt_summitwalkuni03.mp3
-Zone-60-Dungeon-Auchindoun-EasternTransept,4,0,False,False,bt_illidariwalkuni03.mp3; bt_illidariwalkuni06.mp3; mus_60_felwasteland_b.mp3
-Zone-60-Dungeon-Auchindoun-Happy-Walk,5,0,False,False,ai_exodarwalkuni01.mp3; ai_exodarwalkuni02.mp3; mus_60_tome_h.mp3
+Zone-60-Dungeon-Auchindoun-EasternTransept,4,1,False,False,bt_illidariwalkuni03.mp3; bt_illidariwalkuni06.mp3; mus_60_felwasteland_b.mp3
+Zone-60-Dungeon-Auchindoun-Happy-Walk,5,2,False,False,ai_exodarwalkuni01.mp3; ai_exodarwalkuni02.mp3; mus_60_tome_h.mp3
 Zone-60-Dungeon-Auchindoun-NaveOfEternalRest-Battle,3,0,True,False,mus_60_forsaken_a.mp3; mus_60_gardensofkarabor_b.mp3; mus_60_malach_h4.mp3
 Zone-60-Dungeon-Auchindoun-WesternTransept-Battle,4,0,True,False,mus_60_malach_h1.mp3; mus_60_mystic_a1.mp3; mus_60_mystic_a2.mp3
 Zone-60-Dungeon-BlackRock-Foundry-BlackForge,6,6,False,False,mus_60_blackrock_a.mp3; mus_60_irondawn_v2.mp3; mus_60_mobilize_b1.mp3
-Zone-60-Dungeon-BlackRock-Foundry-Crucible,6,3,False,False,mus_60_blackrock_a.mp3; mus_60_blackrock_c.mp3; mus_60_grinspiration_h2.mp3
-Zone-60-Dungeon-BlackRock-Foundry-DreadGrotto,6,2,False,False,mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3; mus_60_protectthethrone_h3.mp3
-Zone-60-Dungeon-BlackRock-Foundry-General,7,0,False,False,mus_60_army_a.mp3; mus_60_armylife_h.mp3; mus_60_blackrock_h.mp3
-Zone-60-Dungeon-BlackRock-Foundry-IronAssembly,7,1,False,False,mus_60_army_a.mp3; mus_60_blackrock_d.mp3; mus_60_irondawn_v1.mp3
+Zone-60-Dungeon-BlackRock-Foundry-Crucible,6,6,False,False,mus_60_blackrock_a.mp3; mus_60_blackrock_c.mp3; mus_60_grinspiration_h2.mp3
+Zone-60-Dungeon-BlackRock-Foundry-DreadGrotto,6,4,False,False,mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3; mus_60_protectthethrone_h3.mp3
+Zone-60-Dungeon-BlackRock-Foundry-General,7,6,False,False,mus_60_army_a.mp3; mus_60_armylife_h.mp3; mus_60_blackrock_h.mp3
+Zone-60-Dungeon-BlackRock-Foundry-IronAssembly,7,6,False,False,mus_60_army_a.mp3; mus_60_blackrock_d.mp3; mus_60_irondawn_v1.mp3
 Zone-60-Dungeon-BlackRock-Foundry-SlagWorks,4,4,False,False,mus_60_irondawn_v3a.mp3; mus_60_mobilize_d.mp3; mus_60_risetothedark_h1.mp3
-Zone-60-Dungeon-Everbloom-PoolsofLife,4,0,False,False,mus_60_patiencepoint_b1.mp3; mus_60_sacrifice_2h.mp3; mus_60_sacrifice_b.mp3
-Zone-60-Dungeon-Everbloom-Stormwind-Walk,2,0,False,False,mus_60_warriorsjourney_a.mp3; mus_60_warriorsjourney_h3.mp3
-Zone-60-Dungeon-Everbloom-VerdantGrove,4,2,False,False,mus_60_patiencepoint_b2.mp3; mus_60_patiencepoint_h.mp3; mus_60_sacrifice_2a.mp3
-Zone-60-Dungeon-Everbloom-VioletBluff,3,0,False,False,mus_60_warriorsjourney_b2.mp3; mus_60_warriorsjourney_b3.mp3; mus_60_warriorsjourney_h4.mp3
-Zone-60-Dungeon-Everbloom-Xeritacs_Burrow,2,0,False,False,mus_60_shakedown_b.mp3; mus_60_warriorsjourney_b1.mp3
-Zone-60-Dungeon-Grimrail-CrashSite-Walk,2,0,False,False,mus_60_irondawn_v1.mp3; mus_60_irondawn_v3b.mp3
-Zone-60-Dungeon-Grimrail-Depot-Walk,5,1,False,False,mus_60_grinspiration_a.mp3; mus_60_grinspiration_h1.mp3; mus_60_irondawn_v3a.mp3
-Zone-60-Dungeon-Grimrail-Train-Walk,7,2,False,False,mus_60_bfreedom_h1.mp3; mus_60_bfreedom_h2.mp3; mus_60_blackrock_a.mp3
-Zone-60-Dungeon-IronDocks-Battle,4,1,True,False,mus_60_ogremines_a2.mp3; mus_60_ogremines_h2.mp3; mus_60_protectthethrone_h3.mp3
-Zone-60-Dungeon-IronDocks-BlackhandsMight,4,0,False,False,mus_60_blackrock_h.mp3; mus_60_grinspiration_b.mp3; mus_60_grinspiration_h2.mp3
-Zone-60-Dungeon-IronDocks-Walk,4,3,False,False,mus_60_irondawn_v2.mp3; mus_60_irondawn_v4.mp3; mus_60_protectthethrone_h1.mp3
+Zone-60-Dungeon-Everbloom-PoolsofLife,4,4,False,False,mus_60_patiencepoint_b1.mp3; mus_60_sacrifice_2h.mp3; mus_60_sacrifice_b.mp3
+Zone-60-Dungeon-Everbloom-Stormwind-Walk,2,1,False,False,mus_60_warriorsjourney_a.mp3; mus_60_warriorsjourney_h3.mp3
+Zone-60-Dungeon-Everbloom-VerdantGrove,4,4,False,False,mus_60_patiencepoint_b2.mp3; mus_60_patiencepoint_h.mp3; mus_60_sacrifice_2a.mp3
+Zone-60-Dungeon-Everbloom-VioletBluff,3,1,False,False,mus_60_warriorsjourney_b2.mp3; mus_60_warriorsjourney_b3.mp3; mus_60_warriorsjourney_h4.mp3
+Zone-60-Dungeon-Everbloom-Xeritacs_Burrow,2,1,False,False,mus_60_shakedown_b.mp3; mus_60_warriorsjourney_b1.mp3
+Zone-60-Dungeon-Grimrail-CrashSite-Walk,2,2,False,False,mus_60_irondawn_v1.mp3; mus_60_irondawn_v3b.mp3
+Zone-60-Dungeon-Grimrail-Depot-Walk,5,5,False,False,mus_60_grinspiration_a.mp3; mus_60_grinspiration_h1.mp3; mus_60_irondawn_v3a.mp3
+Zone-60-Dungeon-Grimrail-Train-Walk,7,6,False,False,mus_60_bfreedom_h1.mp3; mus_60_bfreedom_h2.mp3; mus_60_blackrock_a.mp3
+Zone-60-Dungeon-IronDocks-Battle,4,2,True,False,mus_60_ogremines_a2.mp3; mus_60_ogremines_h2.mp3; mus_60_protectthethrone_h3.mp3
+Zone-60-Dungeon-IronDocks-BlackhandsMight,4,4,False,False,mus_60_blackrock_h.mp3; mus_60_grinspiration_b.mp3; mus_60_grinspiration_h2.mp3
+Zone-60-Dungeon-IronDocks-Walk,4,4,False,False,mus_60_irondawn_v2.mp3; mus_60_irondawn_v4.mp3; mus_60_protectthethrone_h1.mp3
 Zone-60-Dungeon-SMBurialGrounds-AltarofShadow,4,0,False,False,an_generalwalk_02.mp3; an_generalwalk_04.mp3; an_generalwalk_07.mp3
-Zone-60-Dungeon-SMBurialGrounds-CryptsoftheAncients,4,2,False,False,mus_60_felwasteland_a.mp3; mus_60_felwasteland_b.mp3; mus_60_mystic_b1.mp3
-Zone-60-Dungeon-SMBurialGrounds-PoolsofReflection,7,1,False,False,an_generalintro_03.mp3; an_generalintro_04.mp3; an_generalwalk_09.mp3
+Zone-60-Dungeon-SMBurialGrounds-CryptsoftheAncients,4,4,False,False,mus_60_felwasteland_a.mp3; mus_60_felwasteland_b.mp3; mus_60_mystic_b1.mp3
+Zone-60-Dungeon-SMBurialGrounds-PoolsofReflection,7,2,False,False,an_generalintro_03.mp3; an_generalintro_04.mp3; an_generalwalk_09.mp3
 Zone-60-Dungeon-SMBurialGrounds-Walk,4,0,False,False,mus_60_elunesshadow_a.mp3; mus_60_elunesshadow_c.mp3; mus_60_mystic_a1.mp3
-Zone-60-Dungeon-Skyreach-Lower-GrandSpire,10,4,False,False,mus_60_traversingthespires_c.mp3; mus_60_vows_c2.mp3; mus_60_vows_d2.mp3
-Zone-60-Dungeon-Skyreach-Upper-GrandSpire,6,0,False,False,mus_60_malevolentmystique_b2.mp3; mus_60_nightspires_v1.mp3; mus_60_nightspires_v3.mp3
-Zone-60-Dungeon-Skyreach-Walk,5,0,False,False,mus_60_malevolentmystique_b2.mp3; mus_60_malevolentprescience_b.mp3; mus_60_malevolentprescience_h.mp3
-Zone-60-FF-BloodmaulSlagMines1(BC),4,3,False,False,mus_60_felwasteland_a.mp3; mus_60_felwasteland_b.mp3; mus_60_felwasteland_c.mp3
-Zone-60-FF-BloodmaulSlagMines2(BC),5,2,False,False,mus_60_felwasteland_b.mp3; mus_60_felwasteland_c.mp3; mus_60_felwasteland_h.mp3
-Zone-60-FF-Exterior-BladespireWalk(BC),4,3,False,False,mus_60_magnificentdesolation_b.mp3; mus_60_magnificentdesolation_h.mp3; mus_60_theclansjoin_a.mp3
-Zone-60-FF-Exterior-GeneralWalk(BC),3,1,False,False,mus_60_magnificentdesolation_a.mp3; mus_60_magnificentdesolation_b.mp3; mus_60_magnificentdesolation_h.mp3
-Zone-60-FF-Interior-Bladespire1(BC),3,2,False,False,mus_60_felwasteland_a.mp3; mus_60_felwasteland_b.mp3; mus_60_theclansjoin_b.mp3
-Zone-60-FF-Interior-Bladespire2(BC),3,1,False,False,mus_60_felwasteland_h.mp3; mus_60_theclansjoin_a.mp3; mus_60_theclansjoin_h.mp3
-Zone-60-FFR-DarkRock,5,0,False,False,mus_60_grinspiration_a.mp3; mus_60_grinspiration_c.mp3; mus_60_ogremines_a1.mp3
-Zone-60-FFR-Fel,12,7,False,False,mus_60_felwasteland_a.mp3; mus_60_felwasteland_c.mp3; mus_60_felwasteland_h.mp3
+Zone-60-Dungeon-Skyreach-Lower-GrandSpire,10,9,False,False,mus_60_traversingthespires_c.mp3; mus_60_vows_c2.mp3; mus_60_vows_d2.mp3
+Zone-60-Dungeon-Skyreach-Upper-GrandSpire,6,2,False,False,mus_60_malevolentmystique_b2.mp3; mus_60_nightspires_v1.mp3; mus_60_nightspires_v3.mp3
+Zone-60-Dungeon-Skyreach-Walk,5,1,False,False,mus_60_malevolentmystique_b2.mp3; mus_60_malevolentprescience_b.mp3; mus_60_malevolentprescience_h.mp3
+Zone-60-FF-BloodmaulSlagMines1(BC),4,4,False,False,mus_60_felwasteland_a.mp3; mus_60_felwasteland_b.mp3; mus_60_felwasteland_c.mp3
+Zone-60-FF-BloodmaulSlagMines2(BC),5,4,False,False,mus_60_felwasteland_b.mp3; mus_60_felwasteland_c.mp3; mus_60_felwasteland_h.mp3
+Zone-60-FF-Exterior-BladespireWalk(BC),4,4,False,False,mus_60_magnificentdesolation_b.mp3; mus_60_magnificentdesolation_h.mp3; mus_60_theclansjoin_a.mp3
+Zone-60-FF-Exterior-GeneralWalk(BC),3,2,False,False,mus_60_magnificentdesolation_a.mp3; mus_60_magnificentdesolation_b.mp3; mus_60_magnificentdesolation_h.mp3
+Zone-60-FF-Interior-Bladespire1(BC),3,3,False,False,mus_60_felwasteland_a.mp3; mus_60_felwasteland_b.mp3; mus_60_theclansjoin_b.mp3
+Zone-60-FF-Interior-Bladespire2(BC),3,2,False,False,mus_60_felwasteland_h.mp3; mus_60_theclansjoin_a.mp3; mus_60_theclansjoin_h.mp3
+Zone-60-FFR-DarkRock,5,5,False,False,mus_60_grinspiration_a.mp3; mus_60_grinspiration_c.mp3; mus_60_ogremines_a1.mp3
+Zone-60-FFR-Fel,12,8,False,False,mus_60_felwasteland_a.mp3; mus_60_felwasteland_c.mp3; mus_60_felwasteland_h.mp3
 Zone-60-FFR-Frostwolf-Inn,5,5,False,False,mus_60_magnificentdesolation2_h1.mp3; mus_60_magnificentdesolation_b.mp3; mus_60_mobilize_c1.mp3
 Zone-60-FFR-Frostwolf-Walk,5,5,False,False,mus_60_magnificentdesolation2_h1.mp3; mus_60_magnificentdesolation_b.mp3; mus_60_mobilize_c1.mp3
-Zone-60-FFR-GeneralWalk,10,0,False,False,mus_60_blackrock_b.mp3; mus_60_blackrock_e.mp3; mus_60_magnificentdesolation2_a1.mp3
-Zone-60-FFR-IronHorde-Walk,6,3,False,False,mus_60_blackrock_a.mp3; mus_60_irondawn_v1.mp3; mus_60_irondawn_v3a.mp3
+Zone-60-FFR-GeneralWalk,10,10,False,False,mus_60_blackrock_b.mp3; mus_60_blackrock_e.mp3; mus_60_magnificentdesolation2_a1.mp3
+Zone-60-FFR-IronHorde-Walk,6,5,False,False,mus_60_blackrock_a.mp3; mus_60_irondawn_v1.mp3; mus_60_irondawn_v3a.mp3
 Zone-60-FFR-Mushroom-Sea-Walk,5,0,False,False,mus_60_mandown_b.mp3; mus_60_mandown_d.mp3; mus_60_nagrand_v3a.mp3
-Zone-60-FFR-Ogre-Battle,8,0,True,False,mus_60_bfreedom_h2.mp3; mus_60_grinspiration_c.mp3; mus_60_grinspiration_h2.mp3
-Zone-60-FFR-Ogre-Walk,9,0,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
-Zone-60-FFR-Thunderlord-Walk,7,1,False,False,mus_60_etherealessence_h1.mp3; mus_60_grinspiration_b.mp3; mus_60_laboriousmisery_h.mp3
-Zone-60-Garrison-A-General-Walk,6,0,False,False,mus_60_callofthewarrior_a.mp3; mus_60_eagle_b.mp3; mus_60_eagleofdraenor_h.mp3
-Zone-60-Garrison-A-Mine-Walk,4,0,False,False,mus_60_eagle_c.mp3; mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3
-Zone-60-Garrison-A-TownHall-Walk,5,0,False,False,mus_60_vows_a1.mp3; mus_60_vows_a3.mp3; mus_60_warriorsjourney_a.mp3
-Zone-60-Garrison-H-General-Walk,6,2,False,False,mus_60_army_a.mp3; mus_60_mobilize_a.mp3; mus_60_mobilize_b2.mp3
-Zone-60-Garrison-H-Mine-Walk,5,2,False,False,mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3; mus_60_mobilize_c1.mp3
-Zone-60-Garrison-H-TownHall-Walk,4,0,False,False,mus_60_herdingclans_h.mp3; mus_60_vows_h3.mp3; mus_60_vows_h5.mp3
-Zone-60-Gorgrond-Blackrock,9,3,False,False,he_rampartswalkuni01.mp3; he_rampartswalkuni02.mp3; mus_60_armylife_h.mp3
-Zone-60-Gorgrond-CrimsonFen,5,3,False,False,mus_cursed_uu03.mp3; mus_cursed_uu12.mp3; ol_corrupt01.mp3
+Zone-60-FFR-Ogre-Battle,8,5,True,False,mus_60_bfreedom_h2.mp3; mus_60_grinspiration_c.mp3; mus_60_grinspiration_h2.mp3
+Zone-60-FFR-Ogre-Walk,9,9,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
+Zone-60-FFR-Thunderlord-Walk,7,6,False,False,mus_60_etherealessence_h1.mp3; mus_60_grinspiration_b.mp3; mus_60_laboriousmisery_h.mp3
+Zone-60-Garrison-A-General-Walk,6,6,False,False,mus_60_callofthewarrior_a.mp3; mus_60_eagle_b.mp3; mus_60_eagleofdraenor_h.mp3
+Zone-60-Garrison-A-Mine-Walk,4,4,False,False,mus_60_eagle_c.mp3; mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3
+Zone-60-Garrison-A-TownHall-Walk,5,4,False,False,mus_60_vows_a1.mp3; mus_60_vows_a3.mp3; mus_60_warriorsjourney_a.mp3
+Zone-60-Garrison-H-General-Walk,6,6,False,False,mus_60_army_a.mp3; mus_60_mobilize_a.mp3; mus_60_mobilize_b2.mp3
+Zone-60-Garrison-H-Mine-Walk,5,5,False,False,mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3; mus_60_mobilize_c1.mp3
+Zone-60-Garrison-H-TownHall-Walk,4,4,False,False,mus_60_herdingclans_h.mp3; mus_60_vows_h3.mp3; mus_60_vows_h5.mp3
+Zone-60-Gorgrond-Blackrock,9,9,False,False,he_rampartswalkuni01.mp3; he_rampartswalkuni02.mp3; mus_60_armylife_h.mp3
+Zone-60-Gorgrond-CrimsonFen,5,5,False,False,mus_cursed_uu03.mp3; mus_cursed_uu12.mp3; ol_corrupt01.mp3
 Zone-60-Gorgrond-Jungle,7,7,False,False,mus_60_patiencepoint_a1.mp3; mus_60_patiencepoint_b2.mp3; mus_60_patiencepoint_h.mp3
-Zone-60-Gorgrond-LaughingSkull-Walk,4,1,False,False,mus_60_laboriousmisery_a.mp3; mus_60_laboriousmisery_h.mp3; mus_60_vows_c1.mp3
-Zone-60-Gorgrond-Mushroom-Sea-Walk,5,0,False,False,mus_60_nagrand_v3b.mp3; mus_60_nagrand_v4.mp3; mus_60_nagrand_v5.mp3
+Zone-60-Gorgrond-LaughingSkull-Walk,4,4,False,False,mus_60_laboriousmisery_a.mp3; mus_60_laboriousmisery_h.mp3; mus_60_vows_c1.mp3
+Zone-60-Gorgrond-Mushroom-Sea-Walk,5,1,False,False,mus_60_nagrand_v3b.mp3; mus_60_nagrand_v4.mp3; mus_60_nagrand_v5.mp3
 Zone-60-Gorgrond-Wasteland-General-Walk,6,6,False,False,he_generalwalkuni02.mp3; he_generalwalkuni03.mp3; he_generalwalkuni04.mp3
 Zone-60-NGD-BurningBlade-Walk,4,4,False,False,mus_60_laboriousmisery_h.mp3; mus_60_mobilize_b2.mp3; mus_60_mobilize_c1.mp3
 Zone-60-NGD-GeneralWalk,14,6,False,False,mus_60_mountains_ambient2.mp3; mus_60_mountains_ambient3.mp3; mus_60_mountainsintro_a1.mp3
-Zone-60-NGD-IronHorde-Walk,6,3,False,False,mus_60_blackrock_a.mp3; mus_60_irondawn_v1.mp3; mus_60_irondawn_v3a.mp3
-Zone-60-NGD-MushroomWalk,5,0,False,False,mus_60_nagrand_v1.mp3; mus_60_nagrand_v3a.mp3; mus_60_nagrand_v7.mp3
-Zone-60-NGD-Ogre-Walk,8,0,False,False,mus_60_ogremines_a1.mp3; mus_60_ogremines_b.mp3; mus_60_ogremines_h1.mp3
-Zone-60-NGD-OrcAncestors-Walk,5,1,False,False,mus_60_laboriousmisery_a.mp3; mus_60_vows_d2.mp3; mus_60_vows_h3.mp3
+Zone-60-NGD-IronHorde-Walk,6,5,False,False,mus_60_blackrock_a.mp3; mus_60_irondawn_v1.mp3; mus_60_irondawn_v3a.mp3
+Zone-60-NGD-MushroomWalk,5,1,False,False,mus_60_nagrand_v1.mp3; mus_60_nagrand_v3a.mp3; mus_60_nagrand_v7.mp3
+Zone-60-NGD-Ogre-Walk,8,8,False,False,mus_60_ogremines_a1.mp3; mus_60_ogremines_b.mp3; mus_60_ogremines_h1.mp3
+Zone-60-NGD-OrcAncestors-Walk,5,5,False,False,mus_60_laboriousmisery_a.mp3; mus_60_vows_d2.mp3; mus_60_vows_h3.mp3
 Zone-60-NGD-Oshu'gun-Walk,6,2,False,False,mus_60_worldexpo_a3.mp3; mus_60_worldexpo_c.mp3; mus_60_worldexpo_d.mp3
-Zone-60-NGD-RingofTrials-ArenaFloor-Battle,4,0,True,False,mus_60_ogremines_h2.mp3; mus_60_plightoftheogres_h2.mp3; mus_60_smackthegiant_h3.mp3
+Zone-60-NGD-RingofTrials-ArenaFloor-Battle,4,3,True,False,mus_60_ogremines_h2.mp3; mus_60_plightoftheogres_h2.mp3; mus_60_smackthegiant_h3.mp3
 Zone-60-NGD-Underpale-Walk,7,6,False,False,mus_60_mystic_a2.mp3; mus_60_mystic_b2.mp3; mus_chogall_e02.mp3
-Zone-60-NGD-Warsong-Walk,8,0,False,False,mus_60_grommashhellscream_v2b.mp3; mus_60_grommashhellscreamv_3.mp3; mus_60_vows_c1.mp3
-Zone-60-PVP-Ashran-AmphitheaterofAnnih-Walk,4,0,True,False,mus_60_malevolentprescience_b.mp3; mus_60_malevolentprescience_h.mp3; mus_60_shakedown_b.mp3
-Zone-60-PVP-Ashran-AshmaulBurial-Walk,4,0,True,False,mus_60_ogremines_b.mp3; mus_60_plightoftheogres_h1.mp3; mus_60_plightoftheogres_h2.mp3
-Zone-60-PVP-Ashran-GeneralWalk,10,2,True,False,mus_60_laboriousmisery_a.mp3; mus_60_laboriousmisery_h.mp3; mus_60_traversingthespires_a.mp3
-Zone-60-PVP-Ashran-MoltenQuarry-Walk,3,0,True,False,mus_60_grinspiration_b.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_h1.mp3
-Zone-60-PVP-Ashran-OgreMine-Walk,4,0,True,False,mus_60_grinspiration_a.mp3; mus_60_grinspiration_h2.mp3; mus_60_ogremines_a1.mp3
-Zone-60-PVP-Ashran-RingofConquest-Walk,4,0,True,False,mus_60_bfreedom_h1.mp3; mus_60_bfreedom_h2.mp3; mus_60_smackthegiant_h1.mp3
-Zone-60-PVP-Ashran-RoadOfGlory-Walk,8,3,True,False,mus_60_blackrock_c.mp3; mus_60_ogremines_h2.mp3; mus_60_protectthethrone_h1.mp3
-Zone-60-PVP-Ashran-Stormshield-Battle,7,0,True,False,mus_60_blackrock_b.mp3; mus_60_callofthewarrior_h.mp3; mus_60_stormlordsonthemarch_h1.mp3
-Zone-60-PVP-Ashran-Stormshield-Walk,10,0,True,False,mus_60_callofthewarrior_a.mp3; mus_60_callofthewarrior_c.mp3; mus_60_eagle_a.mp3
-Zone-60-PVP-Ashran-Warspear-Battle,6,1,True,False,mus_60_armylife_h.mp3; mus_60_blackrock_e.mp3; mus_60_mobilize_a.mp3
-Zone-60-PVP-Ashran-Warspear-Walk,9,5,True,False,mus_60_army_a.mp3; mus_60_mobilize_c1.mp3; mus_60_mobilize_c2.mp3
-Zone-60-Raid-Highmaul-Coliseum,8,0,False,False,mus_60_bfreedom_h2.mp3; mus_60_grinspiration_c.mp3; mus_60_grinspiration_h2.mp3
-Zone-60-Raid-Highmaul-General-Walk,10,0,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
-Zone-60-Raid-Highmaul-GladiatorsRest,9,0,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
-Zone-60-Raid-Highmaul-GorianStrand,9,0,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
-Zone-60-Raid-Highmaul-ImperatorsRise,10,0,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
-Zone-60-Raid-Highmaul-ImperatorsRise-battle,9,0,True,False,mus_60_bfreedom_h2.mp3; mus_60_grinspiration_c.mp3; mus_60_grinspiration_h2.mp3
-Zone-60-Raid-Highmaul-MarketDistrict,9,0,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
-Zone-60-Raid-Highmaul-PathOfVictors,8,0,False,False,mus_60_bfreedom_h2.mp3; mus_60_grinspiration_c.mp3; mus_60_grinspiration_h2.mp3
-Zone-60-Raid-Highmaul-TheGorthenon,9,0,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
-Zone-60-Raid-Highmaul-TheGorthenon-Battle,9,0,True,False,mus_60_bfreedom_h2.mp3; mus_60_grinspiration_c.mp3; mus_60_grinspiration_h2.mp3
-Zone-60-Raid-Highmaul-TheUnderbelly,6,1,False,False,mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3; mus_60_laboriousmisery_a.mp3
-Zone-60-SMV-Cultist-Walk,10,1,False,False,mus_60_elunesshadow_a.mp3; mus_60_elunesshadow_c.mp3; mus_60_mystic_a1.mp3
-Zone-60-SMV-DarkDraenei-Walk,8,2,False,False,mus_60_eternalnight_h.mp3; mus_60_felwasteland_a.mp3; mus_60_felwasteland_b.mp3
-Zone-60-SMV-Draenei-GeneralWalk,12,2,False,False,ai_draeneiwalkuni06.mp3; av_draeneiwalkuni01.mp3; av_draeneiwalkuni03.mp3
+Zone-60-NGD-Warsong-Walk,8,8,False,False,mus_60_grommashhellscream_v2b.mp3; mus_60_grommashhellscreamv_3.mp3; mus_60_vows_c1.mp3
+Zone-60-PVP-Ashran-AmphitheaterofAnnih-Walk,4,1,True,False,mus_60_malevolentprescience_b.mp3; mus_60_malevolentprescience_h.mp3; mus_60_shakedown_b.mp3
+Zone-60-PVP-Ashran-AshmaulBurial-Walk,4,4,True,False,mus_60_ogremines_b.mp3; mus_60_plightoftheogres_h1.mp3; mus_60_plightoftheogres_h2.mp3
+Zone-60-PVP-Ashran-GeneralWalk,10,10,True,False,mus_60_laboriousmisery_a.mp3; mus_60_laboriousmisery_h.mp3; mus_60_traversingthespires_a.mp3
+Zone-60-PVP-Ashran-MoltenQuarry-Walk,3,3,True,False,mus_60_grinspiration_b.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_h1.mp3
+Zone-60-PVP-Ashran-OgreMine-Walk,4,3,True,False,mus_60_grinspiration_a.mp3; mus_60_grinspiration_h2.mp3; mus_60_ogremines_a1.mp3
+Zone-60-PVP-Ashran-RingofConquest-Walk,4,3,True,False,mus_60_bfreedom_h1.mp3; mus_60_bfreedom_h2.mp3; mus_60_smackthegiant_h1.mp3
+Zone-60-PVP-Ashran-RoadOfGlory-Walk,8,7,True,False,mus_60_blackrock_c.mp3; mus_60_ogremines_h2.mp3; mus_60_protectthethrone_h1.mp3
+Zone-60-PVP-Ashran-Stormshield-Battle,7,7,True,False,mus_60_blackrock_b.mp3; mus_60_callofthewarrior_h.mp3; mus_60_stormlordsonthemarch_h1.mp3
+Zone-60-PVP-Ashran-Stormshield-Walk,10,10,True,False,mus_60_callofthewarrior_a.mp3; mus_60_callofthewarrior_c.mp3; mus_60_eagle_a.mp3
+Zone-60-PVP-Ashran-Warspear-Battle,6,6,True,False,mus_60_armylife_h.mp3; mus_60_blackrock_e.mp3; mus_60_mobilize_a.mp3
+Zone-60-PVP-Ashran-Warspear-Walk,9,9,True,False,mus_60_army_a.mp3; mus_60_mobilize_c1.mp3; mus_60_mobilize_c2.mp3
+Zone-60-Raid-Highmaul-Coliseum,8,5,False,False,mus_60_bfreedom_h2.mp3; mus_60_grinspiration_c.mp3; mus_60_grinspiration_h2.mp3
+Zone-60-Raid-Highmaul-General-Walk,10,10,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
+Zone-60-Raid-Highmaul-GladiatorsRest,9,9,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
+Zone-60-Raid-Highmaul-GorianStrand,9,9,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
+Zone-60-Raid-Highmaul-ImperatorsRise,10,10,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
+Zone-60-Raid-Highmaul-ImperatorsRise-battle,9,6,True,False,mus_60_bfreedom_h2.mp3; mus_60_grinspiration_c.mp3; mus_60_grinspiration_h2.mp3
+Zone-60-Raid-Highmaul-MarketDistrict,9,9,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
+Zone-60-Raid-Highmaul-PathOfVictors,8,5,False,False,mus_60_bfreedom_h2.mp3; mus_60_grinspiration_c.mp3; mus_60_grinspiration_h2.mp3
+Zone-60-Raid-Highmaul-TheGorthenon,9,9,False,False,mus_60_bfreedom_h1.mp3; mus_60_grinspiration_h1.mp3; mus_60_ogremines_a1.mp3
+Zone-60-Raid-Highmaul-TheGorthenon-Battle,9,6,True,False,mus_60_bfreedom_h2.mp3; mus_60_grinspiration_c.mp3; mus_60_grinspiration_h2.mp3
+Zone-60-Raid-Highmaul-TheUnderbelly,6,6,False,False,mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3; mus_60_laboriousmisery_a.mp3
+Zone-60-SMV-Cultist-Walk,10,4,False,False,mus_60_elunesshadow_a.mp3; mus_60_elunesshadow_c.mp3; mus_60_mystic_a1.mp3
+Zone-60-SMV-DarkDraenei-Walk,8,3,False,False,mus_60_eternalnight_h.mp3; mus_60_felwasteland_a.mp3; mus_60_felwasteland_b.mp3
+Zone-60-SMV-Draenei-GeneralWalk,12,4,False,False,ai_draeneiwalkuni06.mp3; av_draeneiwalkuni01.mp3; av_draeneiwalkuni03.mp3
 Zone-60-SMV-Draenei-Karabor-Battle,12,1,True,False,bt_illidariwalkuni01.mp3; bt_illidariwalkuni03.mp3; bt_illidariwalkuni06.mp3
-Zone-60-SMV-Draenei-Karabor-GeneralWalk,12,2,False,False,ai_draeneiwalkuni06.mp3; av_draeneiwalkuni01.mp3; av_draeneiwalkuni03.mp3
-Zone-60-SMV-Fel-Walk,13,7,False,False,cursedland01.mp3; cursedland04.mp3; mus_60_felwasteland_h.mp3
+Zone-60-SMV-Draenei-Karabor-GeneralWalk,12,4,False,False,ai_draeneiwalkuni06.mp3; av_draeneiwalkuni01.mp3; av_draeneiwalkuni03.mp3
+Zone-60-SMV-Fel-Walk,13,8,False,False,cursedland01.mp3; cursedland04.mp3; mus_60_felwasteland_h.mp3
 Zone-60-SMV-GeneralWalk,11,0,False,False,mus_60_elunesshadow_b.mp3; mus_60_elunesshadow_c.mp3; mus_60_elunesshadow_h.mp3
 Zone-60-SMV-GeneralWalk(BC),9,0,False,False,mus_60_elunesshadow_a.mp3; mus_60_elunesshadow_b.mp3; mus_60_elunesshadow_h.mp3
-Zone-60-SMV-IronHorde-Walk,6,3,False,False,mus_60_blackrock_a.mp3; mus_60_irondawn_v1.mp3; mus_60_irondawn_v3a.mp3
-Zone-60-SMV-IronMarch(BC),2,1,False,False,mus_60_theclansjoin_b.mp3; mus_60_theclansjoin_h.mp3
-Zone-60-SMV-Karabor-Walk(BC),7,2,False,False,mus_60_forsaken_h.mp3; mus_60_gardensofkarabor_a.mp3; mus_60_gardensofkarabor_b.mp3
-Zone-60-SMV-MoonMagic-Walk,10,4,False,False,ai_draeneiwalkuni05.mp3; ai_draeneiwalkuni07r.mp3; ai_draeneiwalkuni08r.mp3
-Zone-60-SMV-Mushroom-Walk,10,0,False,False,mus_60_mandown_a1.mp3; mus_60_mandown_a2.mp3; mus_60_mandown_a3.mp3
-Zone-60-SMV-Ner'zhulFinale-Cultist-Battle-Phase,4,0,True,False,bt_illidariwalkuni03.mp3; bt_illidariwalkuni06.mp3; mus_60_felwasteland_b.mp3
+Zone-60-SMV-IronHorde-Walk,6,5,False,False,mus_60_blackrock_a.mp3; mus_60_irondawn_v1.mp3; mus_60_irondawn_v3a.mp3
+Zone-60-SMV-IronMarch(BC),2,2,False,False,mus_60_theclansjoin_b.mp3; mus_60_theclansjoin_h.mp3
+Zone-60-SMV-Karabor-Walk(BC),7,3,False,False,mus_60_forsaken_h.mp3; mus_60_gardensofkarabor_a.mp3; mus_60_gardensofkarabor_b.mp3
+Zone-60-SMV-MoonMagic-Walk,10,10,False,False,ai_draeneiwalkuni05.mp3; ai_draeneiwalkuni07r.mp3; ai_draeneiwalkuni08r.mp3
+Zone-60-SMV-Mushroom-Walk,10,10,False,False,mus_60_mandown_a1.mp3; mus_60_mandown_a2.mp3; mus_60_mandown_a3.mp3
+Zone-60-SMV-Ner'zhulFinale-Cultist-Battle-Phase,4,1,True,False,bt_illidariwalkuni03.mp3; bt_illidariwalkuni06.mp3; mus_60_felwasteland_b.mp3
 Zone-60-SMV-PathofLight(BC),6,0,False,False,mus_60_elunesshadow_a.mp3; mus_60_elunesshadow_b.mp3; mus_60_elunesshadow_c.mp3
-Zone-60-SMV-Podling-Walk,9,2,False,False,mus_60_mandown_a1.mp3; mus_60_mandown_a3.mp3; mus_60_mandown_h1.mp3
-Zone-60-SMV-Primals-Walk,9,1,False,False,mus_60_keepersofthetemple_h.mp3; mus_60_malach_h1.mp3; mus_60_malach_h4.mp3
-Zone-60-SMV-YrelsCoronation-Battle,6,0,True,False,mus_60_malach_h1.mp3; mus_60_malach_h2.mp3; mus_60_malach_h3.mp3
+Zone-60-SMV-Podling-Walk,9,7,False,False,mus_60_mandown_a1.mp3; mus_60_mandown_a3.mp3; mus_60_mandown_h1.mp3
+Zone-60-SMV-Primals-Walk,9,4,False,False,mus_60_keepersofthetemple_h.mp3; mus_60_malach_h1.mp3; mus_60_malach_h4.mp3
+Zone-60-SMV-YrelsCoronation-Battle,6,3,True,False,mus_60_malach_h1.mp3; mus_60_malach_h2.mp3; mus_60_malach_h3.mp3
 Zone-60-SOA-AdmiralTaylorsGarrison-Inn,2,2,False,False,mus_cataclysm_uu01.mp3; mus_cataclysm_uu02.mp3
 Zone-60-SOA-AdmiralTaylorsGarrison-Walk,2,0,False,False,ol_alliancebasewalkuni01.mp3; ol_alliancebasewalkuni02.mp3
-Zone-60-SOA-Arakkoa-Exiles-Walk,14,1,False,False,mus_60_nightspires_v1.mp3; mus_60_nightspires_v2.mp3; mus_60_nightspires_v3.mp3
-Zone-60-SOA-Arakkoa-High-Walk,5,0,False,False,mus_60_arak2_h.mp3; mus_60_etherealembers_c.mp3; mus_60_etherealembers_f.mp3
+Zone-60-SOA-Arakkoa-Exiles-Walk,14,6,False,False,mus_60_nightspires_v1.mp3; mus_60_nightspires_v2.mp3; mus_60_nightspires_v3.mp3
+Zone-60-SOA-Arakkoa-High-Walk,5,2,False,False,mus_60_arak2_h.mp3; mus_60_etherealembers_c.mp3; mus_60_etherealembers_f.mp3
 Zone-60-SOA-AvatarofTerokk-Phase,2,2,False,False,mus_60_risetothedark_h1.mp3; mus_60_risetothedark_h2.mp3
-Zone-60-SOA-Axefall-Garrison-Walk,5,3,False,False,mus_60_army_a.mp3; mus_60_mobilize_b1.mp3; mus_60_mobilize_c1.mp3
-Zone-60-SOA-Bladefist-Walk,5,0,False,False,mus_60_vows_h3.mp3; mus_60_vows_h4.mp3; ol_corrupt03.mp3
-Zone-60-SOA-BombingRun-Walk,4,0,False,False,mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3; mus_60_traversingthespires_b.mp3
-Zone-60-SOA-GeneralWalk,8,1,False,False,mus_60_arak2_h.mp3; mus_60_malevolentprescience_b.mp3; mus_60_malevolentprescience_h.mp3
-Zone-60-SOA-Goblin-Walk,10,3,False,False,mus_goblin_uu08.mp3; mus_goblin_uu13.mp3; mus_goblin_uu15.mp3
-Zone-60-SOA-Mushroom-Walk,7,0,False,False,mus_60_malevolentmystique_a.mp3; mus_60_malevolentmystique_c.mp3; mus_60_malevolentmystique_h.mp3
-Zone-60-SOA-SethekkHollow-Walk,6,3,False,False,mus_cursed_uu06.mp3; mus_cursed_uu08.mp3; mus_cursed_uu09.mp3
-Zone-60-SOA-Southport-Garrison-Walk,4,0,False,False,mus_60_eagle_b.mp3; mus_60_eagle_c.mp3; mus_60_wolfatthegates_b.mp3
-Zone-60-TD-Arakkoa-Walk,6,0,False,False,mus_60_arak2_h.mp3; mus_60_nightspires_v1.mp3; mus_60_nightspires_v3.mp3
-Zone-60-TD-Auchindoun-Walk,7,2,False,False,av_draeneiwalkuni01.mp3; av_draeneiwalkuni03.mp3; av_draeneiwalkuni04.mp3
-Zone-60-TD-CrystalMine-Walk,5,2,False,False,mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3; mus_60_wonder_a.mp3
+Zone-60-SOA-Axefall-Garrison-Walk,5,5,False,False,mus_60_army_a.mp3; mus_60_mobilize_b1.mp3; mus_60_mobilize_c1.mp3
+Zone-60-SOA-Bladefist-Walk,5,2,False,False,mus_60_vows_h3.mp3; mus_60_vows_h4.mp3; ol_corrupt03.mp3
+Zone-60-SOA-BombingRun-Walk,4,2,False,False,mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3; mus_60_traversingthespires_b.mp3
+Zone-60-SOA-GeneralWalk,8,5,False,False,mus_60_arak2_h.mp3; mus_60_malevolentprescience_b.mp3; mus_60_malevolentprescience_h.mp3
+Zone-60-SOA-Goblin-Walk,10,8,False,False,mus_goblin_uu08.mp3; mus_goblin_uu13.mp3; mus_goblin_uu15.mp3
+Zone-60-SOA-Mushroom-Walk,7,4,False,False,mus_60_malevolentmystique_a.mp3; mus_60_malevolentmystique_c.mp3; mus_60_malevolentmystique_h.mp3
+Zone-60-SOA-SethekkHollow-Walk,6,5,False,False,mus_cursed_uu06.mp3; mus_cursed_uu08.mp3; mus_cursed_uu09.mp3
+Zone-60-SOA-Southport-Garrison-Walk,4,3,False,False,mus_60_eagle_b.mp3; mus_60_eagle_c.mp3; mus_60_wolfatthegates_b.mp3
+Zone-60-TD-Arakkoa-Walk,6,1,False,False,mus_60_arak2_h.mp3; mus_60_nightspires_v1.mp3; mus_60_nightspires_v3.mp3
+Zone-60-TD-Auchindoun-Walk,7,4,False,False,av_draeneiwalkuni01.mp3; av_draeneiwalkuni03.mp3; av_draeneiwalkuni04.mp3
+Zone-60-TD-CrystalMine-Walk,5,5,False,False,mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3; mus_60_wonder_a.mp3
 Zone-60-TD-DeathwebHollow-Walk,4,0,False,False,tf_bonewalkuni01.mp3; tf_bonewalkuni02.mp3; tf_bonewalkuni03.mp3
-Zone-60-TD-Draenei-Walk,10,0,False,False,mus_60_alightinthedarkness_v2.mp3; mus_60_alightinthedarkness_v3.mp3; mus_60_sacrifice_2a.mp3
-Zone-60-TD-DraeneiHoly-Walk,6,0,False,False,av_draeneiwalkuni01.mp3; av_draeneiwalkuni03r.mp3; mus_60_aherossacrifice_v4.mp3
-Zone-60-TD-DraeneiWartorn-Walk,7,0,False,False,mus_60_aherossacrifice_v5.mp3; mus_60_khadgarsplan_v1.mp3; mus_60_khadgarsplan_v3.mp3
-Zone-60-TD-Fel-Walk,13,7,False,False,cursedland01.mp3; cursedland04.mp3; mus_60_felwasteland_h.mp3
-Zone-60-TD-Ogre-Walk,7,0,False,False,mus_60_ogremines_a1.mp3; mus_60_ogremines_b.mp3; mus_60_ogremines_h1.mp3
-Zone-60-TD-Talador-GeneralWalk,9,1,False,False,mus_60_blackrock_a.mp3; mus_60_shadowmoonpt1_a.mp3; mus_60_shadowmoonpt1_h.mp3
-Zone-60-TD-Zangarra-Walk,5,0,False,False,mus_60_callofthewarrior_c.mp3; mus_60_khadgarsplan_v1.mp3; mus_60_mandown_b.mp3
-Zone-60-TJ-BlackrockQuarry-GeneralWalk,4,2,False,False,mus_60_army_a.mp3; mus_60_blackrock_a.mp3; mus_60_protectthethrone_h2.mp3
-Zone-60-TJ-Guldan-GeneralWalk,3,0,False,False,mus_60_mystic_c2.mp3; mus_60_mystic_d1.mp3; mus_60_mystic_d2.mp3
-Zone-60-TJ-HeartBlood-GeneralWalk,5,0,False,False,mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3; mus_60_vows_c1.mp3
-Zone-60-TJ-KargathProvingGrounds-GeneralWalk,2,0,False,False,mus_60_grinspiration_h1.mp3; mus_60_grinspiration_h2.mp3
-Zone-60-TJ-PathofGlory-GeneralWalk,4,1,False,False,mus_60_grommashhellscream_v2a.mp3; mus_60_warsong_v2.mp3; mus_60_warsong_v3b.mp3
-Zone-60-TJ-TanaanIntro-GeneralWalk,7,2,False,False,mus_60_grinspiration_a.mp3; mus_60_grinspiration_b.mp3; mus_60_herdingclans_h.mp3
-Zone-60-TJ-UmbralHalls-GeneralWalk,6,2,False,False,mus_60_felwasteland_a.mp3; mus_60_felwasteland_b.mp3; mus_60_forsaken_a.mp3
-Zone-62-Alliance-Shipyard-Walk,5,0,False,False,mus_60_callofthewarrior_c.mp3; mus_60_grinspiration_a.mp3; mus_60_khadgarsplan_v1.mp3
+Zone-60-TD-Draenei-Walk,10,5,False,False,mus_60_alightinthedarkness_v2.mp3; mus_60_alightinthedarkness_v3.mp3; mus_60_sacrifice_2a.mp3
+Zone-60-TD-DraeneiHoly-Walk,6,6,False,False,av_draeneiwalkuni01.mp3; av_draeneiwalkuni03r.mp3; mus_60_aherossacrifice_v4.mp3
+Zone-60-TD-DraeneiWartorn-Walk,7,3,False,False,mus_60_aherossacrifice_v5.mp3; mus_60_khadgarsplan_v1.mp3; mus_60_khadgarsplan_v3.mp3
+Zone-60-TD-Fel-Walk,13,8,False,False,cursedland01.mp3; cursedland04.mp3; mus_60_felwasteland_h.mp3
+Zone-60-TD-Ogre-Walk,7,7,False,False,mus_60_ogremines_a1.mp3; mus_60_ogremines_b.mp3; mus_60_ogremines_h1.mp3
+Zone-60-TD-Talador-GeneralWalk,9,9,False,False,mus_60_blackrock_a.mp3; mus_60_shadowmoonpt1_a.mp3; mus_60_shadowmoonpt1_h.mp3
+Zone-60-TD-Zangarra-Walk,5,2,False,False,mus_60_callofthewarrior_c.mp3; mus_60_khadgarsplan_v1.mp3; mus_60_mandown_b.mp3
+Zone-60-TJ-BlackrockQuarry-GeneralWalk,4,3,False,False,mus_60_army_a.mp3; mus_60_blackrock_a.mp3; mus_60_protectthethrone_h2.mp3
+Zone-60-TJ-Guldan-GeneralWalk,3,3,False,False,mus_60_mystic_c2.mp3; mus_60_mystic_d1.mp3; mus_60_mystic_d2.mp3
+Zone-60-TJ-HeartBlood-GeneralWalk,5,5,False,False,mus_60_etherealessence_h1.mp3; mus_60_etherealessence_h2.mp3; mus_60_vows_c1.mp3
+Zone-60-TJ-KargathProvingGrounds-GeneralWalk,2,2,False,False,mus_60_grinspiration_h1.mp3; mus_60_grinspiration_h2.mp3
+Zone-60-TJ-PathofGlory-GeneralWalk,4,3,False,False,mus_60_grommashhellscream_v2a.mp3; mus_60_warsong_v2.mp3; mus_60_warsong_v3b.mp3
+Zone-60-TJ-TanaanIntro-GeneralWalk,7,7,False,False,mus_60_grinspiration_a.mp3; mus_60_grinspiration_b.mp3; mus_60_herdingclans_h.mp3
+Zone-60-TJ-UmbralHalls-GeneralWalk,6,4,False,False,mus_60_felwasteland_a.mp3; mus_60_felwasteland_b.mp3; mus_60_forsaken_a.mp3
+Zone-62-Alliance-Shipyard-Walk,5,5,False,False,mus_60_callofthewarrior_c.mp3; mus_60_grinspiration_a.mp3; mus_60_khadgarsplan_v1.mp3
 Zone-62-HFC-Archimonde-TwistingNether-Walk,2,0,False,False,ol_burninglegionintrouni01.mp3; ol_burninglegionintrouni02.mp3
-Zone-62-HFC-Archimonde-Walk,6,2,False,False,mus_60_grinspiration_a.mp3; mus_60_grinspiration_b.mp3; mus_60_grinspiration_c.mp3
+Zone-62-HFC-Archimonde-Walk,6,6,False,False,mus_60_grinspiration_a.mp3; mus_60_grinspiration_b.mp3; mus_60_grinspiration_c.mp3
 Zone-62-HFC-Boss-Battle,7,3,True,False,he_generalwalkuni02.mp3; he_generalwalkuni03.mp3; mus_60_felwasteland_c.mp3
-Zone-62-HFC-Eredar-Battle,7,1,True,False,mus_60_eternalnight_h.mp3; mus_62_felessence_h.mp3; mus_62_undaunted_a.mp3
-Zone-62-HFC-Fel-Walk,9,6,False,False,he_citadeldemonwalkuni01.mp3; he_citadeldemonwalkuni02.mp3; he_generalwalkuni02.mp3
-Zone-62-HFC-Grommash-Walk,3,0,False,False,mus_60_grommashhellscream_v1.mp3; mus_60_warsong_v3b.mp3; mus_60_warsong_v4.mp3
-Zone-62-HFC-IronHorde-Cathedral-Walk,5,0,False,False,he_rampartswalkuni01.mp3; he_rampartswalkuni02.mp3; mus_62_feudelenfer_a.mp3
-Zone-62-HFC-IronHorde-Fel-Walk,7,1,False,False,he_citadeldemonwalkuni01.mp3; he_citadeldemonwalkuni02.mp3; mus_60_grinspiration_b.mp3
+Zone-62-HFC-Eredar-Battle,7,3,True,False,mus_60_eternalnight_h.mp3; mus_62_felessence_h.mp3; mus_62_undaunted_a.mp3
+Zone-62-HFC-Fel-Walk,9,9,False,False,he_citadeldemonwalkuni01.mp3; he_citadeldemonwalkuni02.mp3; he_generalwalkuni02.mp3
+Zone-62-HFC-Grommash-Walk,3,3,False,False,mus_60_grommashhellscream_v1.mp3; mus_60_warsong_v3b.mp3; mus_60_warsong_v4.mp3
+Zone-62-HFC-IronHorde-Cathedral-Walk,5,2,False,False,he_rampartswalkuni01.mp3; he_rampartswalkuni02.mp3; mus_62_feudelenfer_a.mp3
+Zone-62-HFC-IronHorde-Fel-Walk,7,5,False,False,he_citadeldemonwalkuni01.mp3; he_citadeldemonwalkuni02.mp3; mus_60_grinspiration_b.mp3
 Zone-62-HFC-Iskar-Battle,5,0,True,False,mus_60_arak2_h.mp3; mus_60_nightspires_v1.mp3; mus_60_nightspires_v4.mp3
-Zone-62-HFC-Khadgar-Walk,4,0,False,False,mus_60_callofthewarrior_c.mp3; mus_60_eagle_b.mp3; mus_60_khadgarsplan_v2.mp3
+Zone-62-HFC-Khadgar-Walk,4,2,False,False,mus_60_callofthewarrior_c.mp3; mus_60_eagle_b.mp3; mus_60_khadgarsplan_v2.mp3
 Zone-62-HFC-Kilrogg-Battle,4,1,True,False,mus_62_tanaander_a.mp3; mus_62_tanaander_h.mp3; mus_62_undaunted_h.mp3
 Zone-62-HFC-Mannoroth-Battle,3,0,True,False,mus_soundtest_music01.mp3; mus_soundtest_music02.mp3; mus_soundtest_music03.mp3
 Zone-62-HFC-Outdoor-Walk,2,1,False,False,mus_62_tanaander_c.mp3; mus_62_tanaangloom_c.mp3
-Zone-62-Horde-Shipyard-Walk,5,0,False,False,mus_60_callofthewarrior_c.mp3; mus_60_grinspiration_a.mp3; mus_60_khadgarsplan_v1.mp3
-Zone-62-Tanaan-AllianceOutpost-Walkb,7,0,False,False,mus_60_callofthewarrior_a.mp3; mus_60_eagle_b.mp3; mus_60_stormlordsonthemarch_h2.mp3
-Zone-62-Tanaan-BleedingHollow-Walk,6,2,False,False,mus_60_vows_c1.mp3; mus_60_vows_c2.mp3; mus_60_vows_c3.mp3
+Zone-62-Horde-Shipyard-Walk,5,5,False,False,mus_60_callofthewarrior_c.mp3; mus_60_grinspiration_a.mp3; mus_60_khadgarsplan_v1.mp3
+Zone-62-Tanaan-AllianceOutpost-Walkb,7,5,False,False,mus_60_callofthewarrior_a.mp3; mus_60_eagle_b.mp3; mus_60_stormlordsonthemarch_h2.mp3
+Zone-62-Tanaan-BleedingHollow-Walk,6,5,False,False,mus_60_vows_c1.mp3; mus_60_vows_c2.mp3; mus_60_vows_c3.mp3
 Zone-62-Tanaan-BleedingHollowCave-Walk,4,3,False,False,he_generalwalkuni03.mp3; he_generalwalkuni05.mp3; mus_60_vows_d1.mp3
-Zone-62-Tanaan-Coast-Walk,6,0,False,False,mus_60_vows_a1.mp3; mus_60_vows_a3.mp3; mus_62_falling_1a.mp3
-Zone-62-Tanaan-Darker-Walk,7,2,False,False,mus_60_vows_c1.mp3; mus_60_vows_c3.mp3; mus_60_vows_d1.mp3
+Zone-62-Tanaan-Coast-Walk,6,2,False,False,mus_60_vows_a1.mp3; mus_60_vows_a3.mp3; mus_62_falling_1a.mp3
+Zone-62-Tanaan-Darker-Walk,7,4,False,False,mus_60_vows_c1.mp3; mus_60_vows_c3.mp3; mus_60_vows_d1.mp3
 Zone-62-Tanaan-Fel-Arakkoa-Walk,5,0,False,False,mus_60_arak2_h.mp3; mus_60_nightspires_v1.mp3; mus_60_nightspires_v4.mp3
-Zone-62-Tanaan-Fel-Draenei-Walk,7,1,False,False,mus_60_elunesshadow_a.mp3; mus_60_eternalnight_h.mp3; mus_60_mystic_a1.mp3
+Zone-62-Tanaan-Fel-Draenei-Walk,7,3,False,False,mus_60_elunesshadow_a.mp3; mus_60_eternalnight_h.mp3; mus_60_mystic_a1.mp3
 Zone-62-Tanaan-Fel-Walk,11,11,False,False,cursedland04.mp3; mus_60_felwasteland_a.mp3; mus_60_felwasteland_c.mp3
 Zone-62-Tanaan-General-Walk,10,9,False,False,mus_60_vows_d1.mp3; mus_60_vows_d2.mp3; mus_62_falling_1b.mp3
-Zone-62-Tanaan-HordeOutpost-Walk,8,2,False,False,mus_60_army_a.mp3; mus_60_mobilize_a.mp3; mus_60_mobilize_b2.mp3
-Zone-62-Tanaan-IronHorde-Cathedral-Walk,5,0,False,False,he_rampartswalkuni01.mp3; he_rampartswalkuni02.mp3; mus_62_feudelenfer_a.mp3
-Zone-62-Tanaan-IronHorde-Fel-Walk,7,1,False,False,he_citadeldemonwalkuni01.mp3; he_citadeldemonwalkuni02.mp3; mus_60_grinspiration_b.mp3
-Zone-62-Tanaan-IronHorde-Walk,6,2,False,False,mus_60_blackrock_a.mp3; mus_60_irondawn_v1.mp3; mus_60_irondawn_v4.mp3
+Zone-62-Tanaan-HordeOutpost-Walk,8,6,False,False,mus_60_army_a.mp3; mus_60_mobilize_a.mp3; mus_60_mobilize_b2.mp3
+Zone-62-Tanaan-IronHorde-Cathedral-Walk,5,2,False,False,he_rampartswalkuni01.mp3; he_rampartswalkuni02.mp3; mus_62_feudelenfer_a.mp3
+Zone-62-Tanaan-IronHorde-Fel-Walk,7,5,False,False,he_citadeldemonwalkuni01.mp3; he_citadeldemonwalkuni02.mp3; mus_60_grinspiration_b.mp3
+Zone-62-Tanaan-IronHorde-Walk,6,4,False,False,mus_60_blackrock_a.mp3; mus_60_irondawn_v1.mp3; mus_60_irondawn_v4.mp3
 Zone-62-Tanaan-Zorammarsh-Walk,5,0,False,False,mus_62_felessence_b.mp3; mus_62_mortalnight_a.mp3; mus_62_mortalnight_c.mp3
 Zone-70-Alliance-General-Walk,11,0,False,False,mus_70_anduinpt1_a1.mp3; mus_70_anduinpt1_a2.mp3; mus_70_anduinpt1_b.mp3
 Zone-70-Artf-OrderHall-DemonHunter-Lower,8,0,False,False,bt_sanctuarywalkuni07.mp3; bt_sanctuarywalkuni08.mp3; mus_70_demonhunterpt1_c.mp3
@@ -2255,7 +2255,7 @@ Zone-Alterac Valley_PVP,6,3,True,False,cursedland01.mp3; cursedland02.mp3; curse
 Zone-AlteracMountains,5,5,False,False,mus_winterspring_gu01.mp3; mus_winterspring_gu02.mp3; mus_winterspring_gu03.mp3
 Zone-AlteracMountainsCold,5,5,False,False,mus_winterspring_gu01.mp3; mus_winterspring_gu02.mp3; mus_winterspring_gu03.mp3
 Zone-AlteracMountainsTroll,8,8,False,False,za_zulaman_amb10.mp3; za_zulaman_amb11.mp3; za_zulaman_amb12.mp3
-Zone-AmmenvaleDraeneiWalkingUni,4,1,False,False,av_draeneiwalkuni01.mp3; av_draeneiwalkuni02.mp3; av_draeneiwalkuni03r.mp3
+Zone-AmmenvaleDraeneiWalkingUni,4,3,False,False,av_draeneiwalkuni01.mp3; av_draeneiwalkuni02.mp3; av_draeneiwalkuni03r.mp3
 Zone-ArathiHighlands,9,9,False,False,mus_arathihighlandsa_gd01.mp3; mus_arathihighlandsa_gn01.mp3; mus_arathihighlandsa_gn02.mp3
 Zone-ArgentColiseumWalkUni,6,0,False,False,cr_tourneybattle01uniwalk.mp3; cr_tourneybattle02uniwalk.mp3; cr_tourneybattle03uniwalk.mp3
 Zone-ArgentTournament,9,3,False,False,at_tourney01nightwalk.mp3; at_tourney02daywalk.mp3; at_tourney03nightwalkuniwalk.mp3
@@ -2303,7 +2303,7 @@ Zone-BlackrockCaverns,13,13,False,False,mus_fire_uu01.mp3; mus_fire_uu02.mp3; mu
 Zone-BlackwingDescent,13,13,False,False,mus_darkironforge_gu06.mp3; mus_darkironforge_gu07.mp3; mus_fire_uu01.mp3
 Zone-BladesEdge,5,0,False,False,bl_generalwalkuni01.mp3; bl_generalwalkuni02.mp3; bl_generalwalkuni03.mp3
 Zone-BladesEdgeDryForest,3,0,False,False,bl_dryforestwalkuni01.mp3; bl_dryforestwalkuni02.mp3; bl_dryforestwalkuni03.mp3
-Zone-BladesEdgeGruulsLairWalk,4,0,False,False,bl_he_ogrewalkuni01.mp3; bl_he_ogrewalkuni02.mp3; he_citadeldemonwalkuni01.mp3
+Zone-BladesEdgeGruulsLairWalk,4,2,False,False,bl_he_ogrewalkuni01.mp3; bl_he_ogrewalkuni02.mp3; he_citadeldemonwalkuni01.mp3
 Zone-BlastedLandsGilnean,4,4,False,False,mus_scarred_uu01.mp3; mus_scarred_uu02.mp3; mus_scarred_uu03.mp3
 Zone-BlastedLandsHuman,4,4,False,False,mus_stormwind_gu01.mp3; mus_stormwind_gu03.mp3; stormwind04-zone.mp3
 Zone-BlastedLandsOgre,3,3,False,False,mus_chogall_e01.mp3; mus_chogall_e02.mp3; mus_chogall_e04.mp3
@@ -2509,11 +2509,11 @@ Zone-GundrakTombofAncients,2,0,False,False,nr_troll_general02.mp3; nr_troll_gene
 Zone-HallsOfOrigination,7,1,False,False,mus_lostcity_gu01.mp3; mus_lostcity_gu02.mp3; mus_lostcity_gu03.mp3
 Zone-HallsOfOriginationInt,8,2,False,False,mus_lostcity_gu01.mp3; mus_lostcity_gu02.mp3; mus_lostcity_gu03.mp3
 Zone-Haunted,1,1,False,False,haunted01.mp3
-Zone-HellfireCitadelRampartsWalk,2,0,False,False,he_rampartswalkuni01.mp3; he_rampartswalkuni02.mp3
-Zone-HellfireCitadelWalk,4,0,False,False,bl_he_ogrewalkuni01.mp3; bl_he_ogrewalkuni02.mp3; he_citadeldemonwalkuni01.mp3
-Zone-HellfireDemonWing,2,0,False,False,he_citadeldemonwalkuni01.mp3; he_citadeldemonwalkuni02.mp3
+Zone-HellfireCitadelRampartsWalk,2,2,False,False,he_rampartswalkuni01.mp3; he_rampartswalkuni02.mp3
+Zone-HellfireCitadelWalk,4,2,False,False,bl_he_ogrewalkuni01.mp3; bl_he_ogrewalkuni02.mp3; he_citadeldemonwalkuni01.mp3
+Zone-HellfireDemonWing,2,2,False,False,he_citadeldemonwalkuni01.mp3; he_citadeldemonwalkuni02.mp3
 Zone-HellfirePeninsula,5,5,False,False,he_generalwalkuni01.mp3; he_generalwalkuni02.mp3; he_generalwalkuni03.mp3
-Zone-HellfireRamparts,2,0,False,False,he_rampartswalkuni01.mp3; he_rampartswalkuni02.mp3
+Zone-HellfireRamparts,2,2,False,False,he_rampartswalkuni01.mp3; he_rampartswalkuni02.mp3
 Zone-Highmountain-Riverbend-Spirit-Journey,12,9,False,False,mus_cursed_uu01.mp3; mus_cursed_uu02.mp3; mus_cursed_uu03.mp3
 Zone-HillsbradCursed,3,3,False,True,mus_cursed_uu03.mp3; mus_cursed_uu07.mp3; mus_cursed_uu12.mp3
 Zone-HillsbradFoothills,10,10,False,False,mus_westplaguea_gd01.mp3; mus_westplaguea_gn01.mp3; mus_westplaguea_gn02.mp3
@@ -2561,7 +2561,7 @@ Zone-IronforgeForge,10,10,False,False,ironforge walking 01.mp3; ironforge walkin
 Zone-IronforgeHighSeat,6,5,False,False,ironforge walking 02.mp3; mus_darkironforge_gu01.mp3; mus_darkironforge_gu02.mp3
 Zone-Jungle,6,0,False,False,dayjungle01.mp3; dayjungle02.mp3; dayjungle03.mp3
 Zone-KTCOilPlatform,5,5,False,False,mus_goblin_uu08.mp3; mus_goblin_uu14.mp3; mus_goblin_uu15.mp3
-Zone-KajaMine,4,3,False,False,mus_goblin_uu08.mp3; mus_goblin_uu13.mp3; mus_goblin_uu14.mp3
+Zone-KajaMine,4,4,False,False,mus_goblin_uu08.mp3; mus_goblin_uu13.mp3; mus_goblin_uu14.mp3
 Zone-KajamiteCavern,4,4,False,False,mus_tanaris_gu05.mp3; mus_tanaris_gu09.mp3; naxxramashubbase1.mp3
 Zone-KajaroField,3,1,False,False,mus_goblin_uu10.mp3; mus_goblin_uu11.mp3; mus_goblin_uu12.mp3
 Zone-KarazhanBackstageWalk,2,0,False,False,ka_backstagewalkuni01.mp3; ka_backstagewalkuni02.mp3
@@ -2595,11 +2595,11 @@ Zone-LochModanOgre,3,3,False,False,mus_chogall_e01.mp3; mus_chogall_e02.mp3; mus
 Zone-LochModanTwilight,4,4,False,False,mus_twilighthighlands_gu05.mp3; mus_twilightshammer_uu02.mp3; mus_twilightvale_gu02.mp3
 Zone-LostCityOfTheTolvir,8,2,False,False,mus_lostcity_gu01.mp3; mus_lostcity_gu02.mp3; mus_lostcity_gu03.mp3
 Zone-LostCityofTolvir,7,1,False,False,mus_lostcity_gu01.mp3; mus_lostcity_gu02.mp3; mus_lostcity_gu03.mp3
-Zone-LostIsles,10,5,False,False,mus_goblin_uu08.mp3; mus_goblin_uu09.mp3; mus_goblin_uu10.mp3
+Zone-LostIsles,10,6,False,False,mus_goblin_uu08.mp3; mus_goblin_uu09.mp3; mus_goblin_uu10.mp3
 Zone-LostIslesMining,8,4,False,False,mus_goblin_uu05.mp3; mus_goblin_uu08.mp3; mus_goblin_uu12.mp3
 Zone-LostIslesNaga,4,4,False,False,mus_vashjirnaga_gu02.mp3; mus_vashjirnaga_gu06.mp3; mus_vashjirnagathrone_gu01.mp3
 Zone-LostIslesPygmy,9,5,False,False,zfquiet1.mp3; zfquiet2.mp3; zfquiet7.mp3
-Zone-LostIslesVolcano,6,3,False,False,mus_goblin_uu06.mp3; mus_goblin_uu34.mp3; mus_goblin_uu35.mp3
+Zone-LostIslesVolcano,6,4,False,False,mus_goblin_uu06.mp3; mus_goblin_uu34.mp3; mus_goblin_uu35.mp3
 Zone-MaestrasPost,2,2,False,False,mus_nightelves_gu04.mp3; mus_nightelves_gu05.mp3
 Zone-Magic,2,0,False,False,magic01-zone1.mp3; magic01-zone2.mp3
 Zone-MagistersTerraceIntWalking,10,3,False,False,es_buildingwalknight01.mp3; es_buildingwalknight02.mp3; gl_forest2walkday01.mp3
@@ -2658,7 +2658,7 @@ Zone-Orgrimmar_ValleyOfSpirits,8,8,False,False,daybarrendry01.mp3; daybarrendry0
 Zone-Orgrmmar02,1,0,False,False,orgrimmar02-zone.mp3
 Zone-OutlandBloodElfBase,2,0,False,False,ol_bloodelfbasewalkuni01.mp3; ol_bloodelfbasewalkuni02.mp3
 Zone-OutlandBloodElfHostile,3,0,False,False,gl_forest3walknight01.mp3; gl_forest3walknight02.mp3; gl_forest3walknight03.mp3
-Zone-OutlandCorruptWalk,7,1,False,False,ol_corrupt01.mp3; ol_corrupt02.mp3; ol_corrupt03.mp3
+Zone-OutlandCorruptWalk,7,3,False,False,ol_corrupt01.mp3; ol_corrupt02.mp3; ol_corrupt03.mp3
 Zone-OutlandDraeneiBase,2,2,False,False,ol_draeneibasewalkuni01.mp3; ol_draeneibasewalkuni02r.mp3
 Zone-OutlandsAllianceBase,2,0,False,False,ol_alliancebasewalkuni01.mp3; ol_alliancebasewalkuni02.mp3
 Zone-OutlandsHordeBase,2,0,False,False,ol_hordebasewalkuni03.mp3; ol_hordebasewalkuni04.mp3
@@ -2755,7 +2755,7 @@ Zone-TarrenMill,5,5,False,False,mus_ghosts_uu01.mp3; mus_haunted_uu02.mp3; mus_u
 Zone-Taunka,11,0,False,False,nr_taunka_generalwalka_day01.mp3; nr_taunka_generalwalka_night01.mp3; nr_taunka_generalwalka_uni01.mp3
 Zone-TavernAlliance,6,0,False,False,ra_humantavern1a.mp3; ra_humantavern1b.mp3; ra_humantavern2a.mp3
 Zone-TavernDwarf,5,5,False,False,ra_dwarftavern1a.mp3; ra_dwarftavern1b.mp3; ra_dwarftavern2a.mp3
-Zone-TavernGoblin,10,5,False,False,mus_goblin_uu07.mp3; mus_goblin_uu20.mp3; mus_goblin_uu21.mp3
+Zone-TavernGoblin,10,6,False,False,mus_goblin_uu07.mp3; mus_goblin_uu20.mp3; mus_goblin_uu21.mp3
 Zone-TavernHorde,2,0,False,False,tavernhorde01.mp3; tavernhorde02.mp3
 Zone-TavernHorde01,1,0,False,False,tavernhorde03.mp3
 Zone-TavernNightelf02,4,2,False,False,ra_orcrestarea3a.mp3; ra_orcrestarea3b.mp3; ra_templeofthemoona.mp3
@@ -2769,7 +2769,7 @@ Zone-TempestKeepWalkingUni,10,0,False,False,tk_tempestkeep_amb_11.mp3; tk_tempes
 Zone-TempleOfTheMoon,3,3,False,False,mus_nightelves_gu01.mp3; ra_templeofthemoona.mp3; ra_templeofthemoonb.mp3
 Zone-TempleofAtalHakkar,6,6,False,False,za_zulaman_amb10.mp3; za_zulaman_amb11.mp3; za_zulaman_amb12.mp3
 Zone-TerokkarAchinounWalk,5,0,False,False,tf_auchindounwalkuni01.mp3; tf_auchindounwalkuni02.mp3; tf_auchindounwalkuni03.mp3
-Zone-TerokkarForest,3,0,False,False,tf_forestwalkuni01.mp3; tf_forestwalkuni02.mp3; tf_forestwalkuni03.mp3
+Zone-TerokkarForest,3,3,False,False,tf_forestwalkuni01.mp3; tf_forestwalkuni02.mp3; tf_forestwalkuni03.mp3
 Zone-TerokkarShattrathWalking,6,0,False,False,tf_shattrathwalkuni01.mp3; tf_shattrathwalkuni02.mp3; tf_shattrathwalkuni03.mp3
 Zone-TerrorWingPath,2,2,False,False,mus_fire_uu01.mp3; mus_fire_uu02.mp3
 Zone-TheBlackwald,7,6,False,False,mus_haunted_uu01.mp3; mus_haunted_uu02.mp3; mus_haunted_uu03.mp3
@@ -2778,7 +2778,7 @@ Zone-TheHarborage,2,2,False,False,ol_draeneibasewalkuni01.mp3; ol_draeneibasewal
 Zone-TheHinterlands,3,3,False,False,soggyplace-zone1.mp3; soggyplace-zone3.mp3; soggyplace-zone4.mp3
 Zone-ThePipe,2,0,False,False,mus_goblin_uu22.mp3; mus_goblin_uu28.mp3
 Zone-TheSlagPit,3,3,False,False,mus_darkironforge_gu02.mp3; mus_darkironforge_gu05.mp3; mus_darkironforge_gu07.mp3
-Zone-TheSlick,2,0,False,False,mus_goblin_uu41.mp3; mus_goblin_uu42.mp3
+Zone-TheSlick,2,2,False,False,mus_goblin_uu41.mp3; mus_goblin_uu42.mp3
 Zone-TheSludgeFen,5,5,False,False,mus_goblin_uu08.mp3; mus_goblin_uu14.mp3; mus_goblin_uu15.mp3
 Zone-TheSludgeworks,3,3,False,False,mus_goblin_uu08.mp3; mus_goblin_uu14.mp3; mus_goblin_uu15.mp3
 Zone-TheTalonDen,5,5,False,False,mus_barrowdens_gu01.mp3; mus_barrowdens_gu02.mp3; mus_barrowdens_gu03.mp3
@@ -2872,8 +2872,8 @@ Zone-WetlandsHuman,4,4,False,False,mus_stormwind_gu01.mp3; mus_stormwind_gu03.mp
 Zone-WetlandsNightElf,4,4,False,False,mus_groveoftheancients_gu03.mp3; mus_groveoftheancients_gu04.mp3; mus_nightelves_gu02.mp3
 Zone-WetlandsOrcs,6,6,False,False,ct_hyjalextwalkuni03.mp3; ct_hyjalextwalkuni04.mp3; ct_hyjalextwalkuni06.mp3
 Zone-WindshearHold,2,2,False,False,mus_shadowglen_gu01.mp3; mus_shadowglen_gu02.mp3
-Zone-WintergraspCombat,3,0,True,False,wg_contested_01.mp3; wg_contested_02.mp3; wg_contested_03.mp3
-Zone-WintergraspContested,5,0,False,False,wg_generalwalk_01.mp3; wg_generalwalk_02.mp3; wg_generalwalk_03.mp3
+Zone-WintergraspCombat,3,3,True,False,wg_contested_01.mp3; wg_contested_02.mp3; wg_contested_03.mp3
+Zone-WintergraspContested,5,5,False,False,wg_generalwalk_01.mp3; wg_generalwalk_02.mp3; wg_generalwalk_03.mp3
 Zone-Winterspring,5,5,False,False,mus_winterspring_gu01.mp3; mus_winterspring_gu02.mp3; mus_winterspring_gu03.mp3
 Zone-WinterspringGoblin,2,2,False,False,mus_goblin_uu11.mp3; mus_goblin_uu15.mp3
 Zone-WinterspringHaunted,2,2,False,False,mus_ghosts_uu03.mp3; mus_haunted_uu02.mp3
@@ -2898,7 +2898,7 @@ Zone_72_BrokenShore_SpiderWalk,5,0,False,False,mus_70_tempest_b.mp3; mus_72_kilj
 Zone_72_BrokenShore_TombWalk,4,0,False,False,mus_70_laststand_e.mp3; mus_70_tempest_h1.mp3; mus_72_tombofsargerase.mp3
 Zone_72_BrokenShore_WrynnfallWalk,4,0,False,False,mus_72_feltitanb.mp3; mus_72_feltitanc.mp3; mus_72_tombofsargerasb.mp3
 Zone_735_AlliedRace_EmbassyAlliance,6,2,False,False,mus_70_anduinpt1_d.mp3; mus_70_anduinpt2_c.mp3; mus_stormwind_gu04.mp3
-Zone_735_AlliedRace_EmbassyHorde,4,2,False,False,mus_60_vows_c1.mp3; mus_60_vows_d1.mp3; orgrimmar01-zone.mp3
+Zone_735_AlliedRace_EmbassyHorde,4,3,False,False,mus_60_vows_c1.mp3; mus_60_vows_d1.mp3; orgrimmar01-zone.mp3
 Zone_735_AlliedRace_HighmountainTauren_01,1,0,False,False,mus_soundtest_music01.mp3
 Zone_735_AlliedRace_HighmountainTauren_02,1,0,False,False,mus_soundtest_music01.mp3
 Zone_735_AlliedRace_HighmountainTauren_03,1,0,False,False,mus_soundtest_music01.mp3
@@ -2914,14 +2914,14 @@ Zone_735_AlliedRace_VoidElf_03,1,0,False,False,mus_soundtest_music01.mp3
 Zone_735_AlliedRace_VoidElf_Scenario01,4,0,True,False,mus_735_voidelf_b.mp3; mus_735_voidelf_d.mp3; mus_735_voidelf_f.mp3
 Zone_735_AlliedRace_VoidElf_Scenario02,4,0,True,False,mus_735_voidelf_a.mp3; mus_735_voidelf_c.mp3; mus_735_voidelf_e.mp3
 Zone_735_AlliedRace_VoidElf_Scenario03,4,0,True,False,mus_735_voidelf_a.mp3; mus_735_voidelf_b.mp3; mus_735_voidelf_d.mp3
-Zone_735_PVP_SeethingShoreWalk,8,4,True,False,battle05.mp3; mus_52_trollbattle_a_03.mp3; mus_735_pointofimpact_b.mp3
+Zone_735_PVP_SeethingShoreWalk,8,7,True,False,battle05.mp3; mus_52_trollbattle_a_03.mp3; mus_735_pointofimpact_b.mp3
 Zone_735_PostmasterWalk,5,0,False,False,mus_adventurea_uu01.mp3; mus_adventurea_uu03.mp3; mus_adventurea_uu04.mp3
-Zone_735_Silithus_PointofImpact,8,3,False,False,mus_735_pointofimpact_a.mp3; mus_735_pointofimpact_b.mp3; mus_735_pointofimpact_c.mp3
+Zone_735_Silithus_PointofImpact,8,6,False,False,mus_735_pointofimpact_a.mp3; mus_735_pointofimpact_b.mp3; mus_735_pointofimpact_c.mp3
 Zone_73_AntoranWastes_FullLegionWalk,3,0,False,False,mus_73_arguscore1_b.mp3; mus_73_arguscore1_h.mp3; mus_73_arguscore2_h.mp3
 Zone_73_AntoranWastes_GeneralWalk,3,0,False,False,mus_73_arguscore1_a.mp3; mus_73_arguscore1_c.mp3; mus_73_arguscore2_c.mp3
 Zone_73_AntoranWastes_HoldoutWalk,6,0,False,False,mus_73_argus1pt3_a.mp3; mus_73_argus1pt3_c.mp3; mus_73_argus1pt3_h.mp3
 Zone_73_InvasionPoints_Blood_GeneralWalk,7,0,False,False,an_generalwalk_02.mp3; an_generalwalk_13.mp3; bl_generalwalkuni01.mp3
-Zone_73_InvasionPoints_Fire_GeneralWalk,10,5,False,False,he_citadeldemonwalkuni01.mp3; he_citadeldemonwalkuni02.mp3; he_generalwalkuni01.mp3
+Zone_73_InvasionPoints_Fire_GeneralWalk,10,7,False,False,he_citadeldemonwalkuni01.mp3; he_citadeldemonwalkuni02.mp3; he_generalwalkuni01.mp3
 Zone_73_InvasionPoints_Forest_GeneralWalk,7,3,False,False,mus_43_nightwalk_uu01.mp3; mus_43_nightwalk_uu02.mp3; mus_43_nightwalk_uu03.mp3
 Zone_73_InvasionPoints_Ice_GeneralWalk,7,0,False,False,bo_generalwalk_day05.mp3; bo_generalwalk_day08.mp3; bo_generalwalk_night04.mp3
 Zone_73_InvasionPoints_Island_GeneralWalk,5,3,False,False,mus_cursed_uu03.mp3; mus_cursed_uu05.mp3; mus_cursed_uu09.mp3
@@ -2939,63 +2939,63 @@ Zone_73_VindicaarWalk_OverAntoranWastes,3,0,False,False,mus_73_ancienteredar_d.m
 Zone_73_VindicaarWalk_OverAntoranWastes_Gold,6,0,False,False,mus_73_ancienteredar_d.mp3; mus_73_xenedar_h.mp3; mus_73_xera_a.mp3
 Zone_73_VindicaarWalk_OverKrokuun,5,0,False,False,ai_exodarwalkuni01.mp3; ai_exodarwalkuni02.mp3; ai_exodarwalkuni03.mp3
 Zone_73_VindicaarWalk_OverKrokuun_Gold,8,0,False,False,ai_exodarwalkuni01.mp3; ai_exodarwalkuni02.mp3; ai_exodarwalkuni03.mp3
-Zone_73_VindicaarWalk_OverMacAree,4,2,False,False,av_draeneiwalkuni01.mp3; av_draeneiwalkuni02r.mp3; av_draeneiwalkuni03.mp3
-Zone_73_VindicaarWalk_OverMacAree_Gold,7,2,False,False,av_draeneiwalkuni01.mp3; av_draeneiwalkuni02r.mp3; av_draeneiwalkuni03.mp3
+Zone_73_VindicaarWalk_OverMacAree,4,3,False,False,av_draeneiwalkuni01.mp3; av_draeneiwalkuni02r.mp3; av_draeneiwalkuni03.mp3
+Zone_73_VindicaarWalk_OverMacAree_Gold,7,3,False,False,av_draeneiwalkuni01.mp3; av_draeneiwalkuni02r.mp3; av_draeneiwalkuni03.mp3
 Zone_80_AlliedRace_DarkIronDwarf01_Starting,4,0,False,False,mus_80_darkirondwarves_3_a.mp3; mus_80_darkirondwarves_3_h.mp3; mus_80_darkirondwarves_4_a.mp3
 Zone_80_AlliedRace_DarkIronDwarf02_Starting,2,0,False,False,mus_80_darkirondwarves_1_a.mp3; mus_80_darkirondwarves_2_a.mp3
 Zone_80_AlliedRace_DarkIronDwarf_Scenario_Firelands,2,0,True,False,mus_80_darkirondwarves_3_a.mp3; mus_80_darkirondwarves_4_h.mp3
 Zone_80_AlliedRace_DarkIronDwarf_Scenario_SFC,2,0,True,False,mus_80_darkirondwarves_3_h.mp3; mus_80_darkirondwarves_4_a.mp3
-Zone_80_AlliedRace_Mag'harOrc01,2,0,False,False,mus_60_irondawn_v4.mp3; mus_80_maghar_d.mp3
-Zone_80_AlliedRace_Mag'harOrc02,4,1,False,False,mus_60_irondawn_v1.mp3; mus_60_risetothedark_h1.mp3; mus_80_maghar_b.mp3
+Zone_80_AlliedRace_Mag'harOrc01,2,2,False,False,mus_60_irondawn_v4.mp3; mus_80_maghar_d.mp3
+Zone_80_AlliedRace_Mag'harOrc02,4,4,False,False,mus_60_irondawn_v1.mp3; mus_60_risetothedark_h1.mp3; mus_80_maghar_b.mp3
 Zone_80_AlliedRace_Mag'harOrc_Light,1,0,False,False,mus_73_balefulnight_a.mp3
-Zone_80_ArathiHighlands_AfterWarfront,9,3,False,False,mus_80_classicbattle_d.mp3; mus_80_classicbattle_e.mp3; mus_80_classicbattle_f.mp3
+Zone_80_ArathiHighlands_AfterWarfront,9,9,False,False,mus_80_classicbattle_d.mp3; mus_80_classicbattle_e.mp3; mus_80_classicbattle_f.mp3
 Zone_80_TheGreatSea,6,1,False,False,mus_80_thetortollan_a.mp3; mus_80_thetortollan_b.mp3; mus_80_thetortollan_c.mp3
-Zone_815_AlliedRace_KulTiran_Atwater,2,0,False,False,mus_815_kultiranhuman_1_c.mp3; mus_815_kultiranhuman_2_c.mp3
-Zone_815_AlliedRace_KulTiran_Boat,2,1,False,False,mus_815_kultiranhuman_1_h.mp3; mus_815_kultiranhuman_2_c.mp3
+Zone_815_AlliedRace_KulTiran_Atwater,2,2,False,False,mus_815_kultiranhuman_1_c.mp3; mus_815_kultiranhuman_2_c.mp3
+Zone_815_AlliedRace_KulTiran_Boat,2,2,False,False,mus_815_kultiranhuman_1_h.mp3; mus_815_kultiranhuman_2_c.mp3
 Zone_815_AlliedRace_KulTiran_Brennadam,2,2,False,False,mus_815_kultiranhuman_1_b.mp3; mus_815_kultiranhuman_1_d.mp3
 Zone_815_AlliedRace_KulTiran_EvergreenGrove,2,0,False,False,mus_815_kultiranhuman_1_a.mp3; mus_815_kultiranhuman_2_b.mp3
-Zone_815_AlliedRace_KulTiran_FogtideComplete,2,0,False,False,mus_815_kultiranhuman_1_c.mp3; mus_815_kultiranhuman_2_h.mp3
+Zone_815_AlliedRace_KulTiran_FogtideComplete,2,1,False,False,mus_815_kultiranhuman_1_c.mp3; mus_815_kultiranhuman_2_h.mp3
 Zone_815_AlliedRace_KulTiran_FogtideProgress,2,0,False,False,mus_815_kultiranhuman_2_d.mp3; mus_815_kultiranhuman_2_e.mp3
 Zone_815_AlliedRace_KulTiran_Harbormaster,2,0,False,False,mus_815_kultiranhuman_2_d.mp3; mus_815_kultiranhuman_2_e.mp3
 Zone_815_AlliedRace_KulTiran_Start,2,1,False,False,mus_815_kultiranhuman_1_b.mp3; mus_815_kultiranhuman_2_h.mp3
 Zone_815_AlliedRace_KulTiran_UlfarRitual,1,1,False,False,mus_815_kultiranhuman_1_h.mp3
-Zone_815_AlliedRace_Zandalari_Council,6,1,False,False,mus_80_zuldazar_1_h.mp3; mus_80_zuldazar_2_h.mp3; mus_815_zandalaritroll_1_b.mp3
-Zone_815_AlliedRace_Zandalari_Instigators,6,0,False,False,mus_80_zuldazar_1_a.mp3; mus_80_zuldazar_2_a.mp3; mus_815_zandalaritroll_2_a.mp3
-Zone_815_AlliedRace_Zandalari_LoaBwonsamdi,2,0,False,False,mus_80_loa_bwonsamdi_c.mp3; mus_80_loa_bwonsamdi_d.mp3
-Zone_815_AlliedRace_Zandalari_LoaFly,2,0,False,False,mus_80_loa_akunda_b.mp3; mus_80_loa_akunda_c.mp3
+Zone_815_AlliedRace_Zandalari_Council,6,2,False,False,mus_80_zuldazar_1_h.mp3; mus_80_zuldazar_2_h.mp3; mus_815_zandalaritroll_1_b.mp3
+Zone_815_AlliedRace_Zandalari_Instigators,6,3,False,False,mus_80_zuldazar_1_a.mp3; mus_80_zuldazar_2_a.mp3; mus_815_zandalaritroll_2_a.mp3
+Zone_815_AlliedRace_Zandalari_LoaBwonsamdi,2,1,False,False,mus_80_loa_bwonsamdi_c.mp3; mus_80_loa_bwonsamdi_d.mp3
+Zone_815_AlliedRace_Zandalari_LoaFly,2,1,False,False,mus_80_loa_akunda_b.mp3; mus_80_loa_akunda_c.mp3
 Zone_815_AlliedRace_Zandalari_LoaGonk,2,0,False,False,mus_80_loa_maintheme_a.mp3; mus_80_loa_maintheme_d.mp3
 Zone_815_AlliedRace_Zandalari_LoaKragwa,2,0,False,False,mus_80_loa_maintheme_a.mp3; mus_80_loa_maintheme_d.mp3
 Zone_815_AlliedRace_Zandalari_LoaPaku,2,0,False,False,mus_80_loa_paku_a.mp3; mus_80_loa_paku_d.mp3
-Zone_815_AlliedRace_Zandalari_PreSpeech,1,0,False,False,mus_815_zandalaritroll_1_a.mp3
-Zone_815_AlliedRace_Zandalari_Start,3,0,False,False,mus_815_zandalaritroll_1_a.mp3; mus_815_zandalaritroll_3_a.mp3; mus_815_zandalaritroll_4_a.mp3
-Zone_815_AlliedRace_Zandalari_ZanchulRide,2,0,False,False,mus_815_zandalaritroll_3_a.mp3; mus_815_zandalaritroll_4_a.mp3
+Zone_815_AlliedRace_Zandalari_PreSpeech,1,1,False,False,mus_815_zandalaritroll_1_a.mp3
+Zone_815_AlliedRace_Zandalari_Start,3,3,False,False,mus_815_zandalaritroll_1_a.mp3; mus_815_zandalaritroll_3_a.mp3; mus_815_zandalaritroll_4_a.mp3
+Zone_815_AlliedRace_Zandalari_ZanchulRide,2,2,False,False,mus_815_zandalaritroll_3_a.mp3; mus_815_zandalaritroll_4_a.mp3
 Zone_815_CrucibleofStorms,2,0,False,False,mus_815_crucibleofstorms_1_a.mp3; mus_815_crucibleofstorms_1_d.mp3
 Zone_815_PortalRoom_Alliance,6,3,False,False,mus_51_forthealliance_02.mp3; mus_51_forthealliance_05.mp3; mus_stormwind_gu02.mp3
-Zone_81_Darkshore_Scenario_Walk_Alliance,8,0,True,False,mus_80_windrunner_b.mp3; mus_80_windrunner_c.mp3; mus_81_nightwarrior_a.mp3
-Zone_81_Darkshore_Scenario_Walk_Horde,7,4,True,False,mus_80_windrunner_b.mp3; mus_80_windrunner_e.mp3; mus_81_forsakenflame_a.mp3
-Zone_81_KulTiras_WarCamp_H_NorwingtonBattle,7,2,True,False,mus_80_lordaeronhorde_1_a.mp3; mus_80_lordaeronhorde_1_c.mp3; mus_80_lordaeronhorde_2_c.mp3
+Zone_81_Darkshore_Scenario_Walk_Alliance,8,6,True,False,mus_80_windrunner_b.mp3; mus_80_windrunner_c.mp3; mus_81_nightwarrior_a.mp3
+Zone_81_Darkshore_Scenario_Walk_Horde,7,5,True,False,mus_80_windrunner_b.mp3; mus_80_windrunner_e.mp3; mus_81_forsakenflame_a.mp3
+Zone_81_KulTiras_WarCamp_H_NorwingtonBattle,7,5,True,False,mus_80_lordaeronhorde_1_a.mp3; mus_80_lordaeronhorde_1_c.mp3; mus_80_lordaeronhorde_2_c.mp3
 Zone_82_ChamberofHeart_Walk,6,0,False,False,mus_73_seatofthepantheon_a.mp3; mus_73_seatofthepantheon_b.mp3; nr_dwarf_generalwalka_night01.mp3
 Zone_82_HoA_EmeraldDreamway,3,3,False,False,mus_70_nossharah_b.mp3; mus_70_nossharah_h.mp3; mus_groveoftheancients_gu02.mp3
 Zone_82_HoA_ThEmeraldDream,5,0,False,False,enchantedforest02.mp3; enchantedforest03.mp3; enchantedforest05.mp3
 Zone_82_HoA_TheMaelstrom,6,0,False,False,mus_43_deathwingsfall_uu01.mp3; mus_43_deathwingsfall_uu02.mp3; mus_43_thrallearthwarder_uu02.mp3
-Zone_82_Mechagon_BondosYard,4,0,False,False,mus_82_mechagonjunkergnomes_b.mp3; mus_82_mechagonjunkergnomes_h.mp3; mus_82_mechagonworkshop_a.mp3
-Zone_82_Mechagon_Forest,6,2,False,False,mus_80_classicbattle_e.mp3; mus_80_kultiras_sky_night_01.mp3; mus_80_kultiras_stone_night_09.mp3
-Zone_82_Mechagon_Future,4,0,False,False,mus_82_mechagonjunkergnomes_e.mp3; mus_82_mechagontinkmaster_e.mp3; mus_82_mechagonworkshop_d.mp3
-Zone_82_Mechagon_GeneralWalk,8,0,False,False,mus_82_mechagonjunkergnomes_a.mp3; mus_82_mechagonjunkergnomes_b.mp3; mus_82_mechagonjunkergnomes_c.mp3
-Zone_82_Mechagon_Rustbolt,5,0,False,False,mus_82_mechagonjunkergnomes_a.mp3; mus_82_mechagonjunkergnomes_b.mp3; mus_82_mechagonjunkergnomes_d.mp3
-Zone_82_Mechagon_ScrapboneDen,6,4,False,False,mus_60_vows_c1.mp3; mus_60_vows_c2.mp3; mus_60_vows_d2.mp3
-Zone_82_Mechagon_WesternSpray,6,2,False,False,mus_80_freehold_b.mp3; mus_80_outlawharbor_a.mp3; mus_80_outlawharbor_b.mp3
+Zone_82_Mechagon_BondosYard,4,4,False,False,mus_82_mechagonjunkergnomes_b.mp3; mus_82_mechagonjunkergnomes_h.mp3; mus_82_mechagonworkshop_a.mp3
+Zone_82_Mechagon_Forest,6,4,False,False,mus_80_classicbattle_e.mp3; mus_80_kultiras_sky_night_01.mp3; mus_80_kultiras_stone_night_09.mp3
+Zone_82_Mechagon_Future,4,3,False,False,mus_82_mechagonjunkergnomes_e.mp3; mus_82_mechagontinkmaster_e.mp3; mus_82_mechagonworkshop_d.mp3
+Zone_82_Mechagon_GeneralWalk,8,8,False,False,mus_82_mechagonjunkergnomes_a.mp3; mus_82_mechagonjunkergnomes_b.mp3; mus_82_mechagonjunkergnomes_c.mp3
+Zone_82_Mechagon_Rustbolt,5,5,False,False,mus_82_mechagonjunkergnomes_a.mp3; mus_82_mechagonjunkergnomes_b.mp3; mus_82_mechagonjunkergnomes_d.mp3
+Zone_82_Mechagon_ScrapboneDen,6,6,False,False,mus_60_vows_c1.mp3; mus_60_vows_c2.mp3; mus_60_vows_d2.mp3
+Zone_82_Mechagon_WesternSpray,6,3,False,False,mus_80_freehold_b.mp3; mus_80_outlawharbor_a.mp3; mus_80_outlawharbor_b.mp3
 Zone_82_Nazjatar_AzsharaWalk_01,6,0,False,False,mus_82_nagaambush_a.mp3; mus_82_nagaambush_c.mp3; mus_82_nagaambush_d.mp3
 Zone_82_Nazjatar_CaveWalk_01,7,2,False,False,mus_82_fromthedepths_1_a.mp3; mus_82_fromthedepths_1_b.mp3; mus_82_fromthedepths_1_c.mp3
-Zone_82_Nazjatar_GeneralWalk,7,0,False,False,mus_82_nagaambient_a.mp3; mus_82_nagaambient_c.mp3; mus_82_nagapride_a.mp3
+Zone_82_Nazjatar_GeneralWalk,7,3,False,False,mus_82_nagaambient_a.mp3; mus_82_nagaambient_c.mp3; mus_82_nagapride_a.mp3
 Zone_82_Nazjatar_HubWalk_01,2,0,False,False,mus_82_nagapride_b.mp3; mus_82_nagapride_c.mp3
 Zone_82_Nazjatar_LandingWalk,4,0,False,False,mus_82_nagaambient_b.mp3; mus_82_nagaambush_d.mp3; mus_82_nazjatarrise_g.mp3
 Zone_82_Nazjatar_SeaweedWalk_01,6,0,False,False,mus_82_nazjatarrise_b.mp3; mus_82_nazjatarrise_e.mp3; mus_82_nazjatarrise_f.mp3
-Zone_82_Nazjatar_ZinAzshariWalk_01,5,0,False,False,mus_82_nagaambient_h.mp3; mus_82_nagapride_d.mp3; mus_82_ruinsofzinazshari_a.mp3
-Zone_83_AR_Mechagon_Home_GeneralWalk,4,0,False,False,mus_82_mechagonjunkergnomes_a.mp3; mus_82_mechagonjunkergnomes_c.mp3; mus_83_mechagnome_alliedrace_b.mp3
+Zone_82_Nazjatar_ZinAzshariWalk_01,5,5,False,False,mus_82_nagaambient_h.mp3; mus_82_nagapride_d.mp3; mus_82_ruinsofzinazshari_a.mp3
+Zone_83_AR_Mechagon_Home_GeneralWalk,4,2,False,False,mus_82_mechagonjunkergnomes_a.mp3; mus_82_mechagonjunkergnomes_c.mp3; mus_83_mechagnome_alliedrace_b.mp3
 Zone_83_AR_Vulpera_Orgrimmar_ValleyofHonor,7,7,False,False,daybarrendry01.mp3; daybarrendry02.mp3; daybarrendry03.mp3
-Zone_83_GoblinHeritage_Crapopolis_Gallywix_GeneralWalk,8,0,False,False,mus_80_motherlode_a.mp3; mus_80_motherlode_a1.mp3; mus_80_motherlode_a2.mp3
-Zone_83_GoblinHeritage_Crapopolis_Hobbart_GeneralWalk,6,0,False,False,mus_80_goblingreed_a.mp3; mus_80_goblingreed_b.mp3; mus_80_goblingreed_c.mp3
+Zone_83_GoblinHeritage_Crapopolis_Gallywix_GeneralWalk,8,2,False,False,mus_80_motherlode_a.mp3; mus_80_motherlode_a1.mp3; mus_80_motherlode_a2.mp3
+Zone_83_GoblinHeritage_Crapopolis_Hobbart_GeneralWalk,6,4,False,False,mus_80_goblingreed_a.mp3; mus_80_goblingreed_b.mp3; mus_80_goblingreed_c.mp3
 Zone_83_Icecrown_DK_Bolvar_GeneralWalk,4,0,False,False,mus_83_unbroken_a.mp3; mus_83_unbroken_b.mp3; mus_83_unbroken_c.mp3
 Zone_83_PVP_DeepwindGorge_Alliance,4,0,True,False,mus_51_forthealliance_04.mp3; mus_51_forthealliance_hero_01.mp3; mus_54_forthepandarenalliance_a_01.mp3
 Zone_83_PVP_DeepwindGorge_Farm,4,0,True,False,mus_50_monk_windwalker_a_walk_01.mp3; mus_50_monk_windwalker_a_walk_02.mp3; mus_50_theheartland_hero_01.mp3
@@ -3007,25 +3007,25 @@ Zone_83_PVP_DeepwindGorge_Shrine,4,0,True,False,mus_50_kunlaisummit_c_hero_01.mp
 Zone_83_Threat_Madness_3,5,0,False,False,mus_83_forgingnyalotha_b.mp3; mus_83_forgingnyalotha_g.mp3; mus_83_oldmadeye_f.mp3
 Zone_83_Uldum_Amathet_Madness_1,12,12,False,False,ahnqirajinterior1.mp3; ahnqirajinterior3.mp3; mus_82_fromthedepths_1_a.mp3
 Zone_83_Uldum_Aquir_Madness_1,12,12,False,False,ahnqirajinterior1.mp3; ahnqirajinterior3.mp3; mus_82_fromthedepths_1_a.mp3
-Zone_83_Uldum_Madness_2,6,0,False,False,mus_83_forgingnyalotha_g.mp3; mus_83_oldmadeye_a.mp3; mus_83_oldmadeye_c.mp3
-Zone_83_Uldum_Nzoth_Madness_1,6,0,False,False,mus_82_fromthedepths_2_a.mp3; mus_82_fromthedepths_2_b.mp3; mus_83_forgingnyalotha_e.mp3
+Zone_83_Uldum_Madness_2,6,3,False,False,mus_83_forgingnyalotha_g.mp3; mus_83_oldmadeye_a.mp3; mus_83_oldmadeye_c.mp3
+Zone_83_Uldum_Nzoth_Madness_1,6,1,False,False,mus_82_fromthedepths_2_a.mp3; mus_82_fromthedepths_2_b.mp3; mus_83_forgingnyalotha_e.mp3
 Zone_83_Vale_Madness_2,7,0,False,False,mus_83_forgingnyalotha_g.mp3; mus_83_oldmadeye_b.mp3; mus_83_oldmadeye_f.mp3
 Zone_83_Vale_Mantid_Madness_1,10,4,False,False,mus_50_gateofthesettingsun_a_hero_03.mp3; mus_50_gateofthesettingsun_a_hero_04.mp3; mus_50_mantid_a_02.mp3
-Zone_83_Vale_Mogu_Madness_1,10,1,False,False,mus_50_mogu_b_02.mp3; mus_50_mogu_b_05.mp3; mus_50_mogu_b_06.mp3
-Zone_83_Vale_Nzoth_Madness_1,6,0,False,False,mus_52_ancientmogu_a_04.mp3; mus_52_ancientmogu_d_01.mp3; mus_83_forgingnyalotha_e.mp3
+Zone_83_Vale_Mogu_Madness_1,10,3,False,False,mus_50_mogu_b_02.mp3; mus_50_mogu_b_05.mp3; mus_50_mogu_b_06.mp3
+Zone_83_Vale_Nzoth_Madness_1,6,1,False,False,mus_52_ancientmogu_a_04.mp3; mus_52_ancientmogu_d_01.mp3; mus_83_forgingnyalotha_e.mp3
 Zone_83_Vision_HeartChamber_Wrathion_Walk,2,0,False,False,mus_83_whispererintheshadows_i.mp3; mus_83_wrathioncorrupted_a.mp3
 Zone_83_Vision_Orgrimmar_BossFight,3,0,True,False,mus_83_forgingnyalotha_d.mp3; mus_83_forgingnyalotha_h.mp3; mus_83_scaredofthedark_h.mp3
-Zone_83_Vision_Orgrimmar_Madness0,3,0,False,False,mus_83_forgingnyalotha_m.mp3; mus_83_oldmadeye_m.mp3; mus_83_scaredofthedark_u.mp3
+Zone_83_Vision_Orgrimmar_Madness0,3,2,False,False,mus_83_forgingnyalotha_m.mp3; mus_83_oldmadeye_m.mp3; mus_83_scaredofthedark_u.mp3
 Zone_83_Vision_Orgrimmar_Madness2,3,0,False,False,mus_83_forgingnyalotha_g.mp3; mus_83_oldmadeye_h.mp3; mus_83_whispererintheshadows_h.mp3
 Zone_83_Vision_Orgrimmar_Madness3,4,0,False,False,mus_83_forgingnyalotha_a.mp3; mus_83_oldmadeye_f.mp3; mus_83_scaredofthedark_a.mp3
 Zone_83_Vision_Stormwind_BossFight,3,0,True,False,mus_83_forgingnyalotha_a.mp3; mus_83_forgingnyalotha_d.mp3; mus_83_scaredofthedark_h.mp3
-Zone_83_Vision_Stormwind_Madness0,3,0,False,False,mus_83_forgingnyalotha_l.mp3; mus_83_oldmadeye_m.mp3; mus_83_scaredofthedark_t.mp3
-Zone_83_Vision_Stormwind_Madness2,3,0,False,False,mus_83_oldmadeye_c.mp3; mus_83_scaredofthedark_c.mp3; mus_83_whispererintheshadows_a.mp3
+Zone_83_Vision_Stormwind_Madness0,3,1,False,False,mus_83_forgingnyalotha_l.mp3; mus_83_oldmadeye_m.mp3; mus_83_scaredofthedark_t.mp3
+Zone_83_Vision_Stormwind_Madness2,3,2,False,False,mus_83_oldmadeye_c.mp3; mus_83_scaredofthedark_c.mp3; mus_83_whispererintheshadows_a.mp3
 Zone_83_Vision_Stormwind_Madness3,4,0,False,False,mus_83_forgingnyalotha_b.mp3; mus_83_oldmadeye_f.mp3; mus_83_scaredofthedark_b.mp3
-Zone_83_Vision_Uldum_Madness_2,7,0,False,False,mus_83_forgingnyalotha_g.mp3; mus_83_oldmadeye_a.mp3; mus_83_oldmadeye_c.mp3
+Zone_83_Vision_Uldum_Madness_2,7,3,False,False,mus_83_forgingnyalotha_g.mp3; mus_83_oldmadeye_a.mp3; mus_83_oldmadeye_c.mp3
 Zone_83_Vision_Vale_Madness_2,7,0,False,False,mus_83_forgingnyalotha_g.mp3; mus_83_oldmadeye_b.mp3; mus_83_oldmadeye_f.mp3
 Zone_90_Prologue_IcecrownSummit_Bolvar,6,0,False,False,mus_83_unbroken_a.mp3; mus_83_unbroken_b.mp3; mus_83_unbroken_c.mp3
-Zone_925_Tirisfal_LordaeronExterior_Walk,8,7,False,False,dayevilforest02.mp3; mus_80_lordaeronhorde_1_b.mp3; mus_81_forsakenflame_b.mp3
+Zone_925_Tirisfal_LordaeronExterior_Walk,8,8,False,False,dayevilforest02.mp3; mus_80_lordaeronhorde_1_b.mp3; mus_81_forsakenflame_b.mp3
 Zone_925_Tirisfal_LordaeronInterior_Walk,4,4,False,False,mus_81_forsakenflame_b.mp3; mus_81_forsakenflame_d.mp3; mus_cursed_uu03.mp3
 Zone_DesolationHold,2,0,False,False,mus_orgrimmar_gu01.mp3; mus_orgrimmarlegacy_gu01.mp3
 Zone_Evil Forest Night,3,3,False,False,nightevilforest01.mp3; nightevilforest02.mp3; nightevilforest03.mp3

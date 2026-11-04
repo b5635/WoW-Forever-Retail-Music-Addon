@@ -1,18 +1,18 @@
 ﻿category,forever_sets,subzones,zones,tracks,minutes,retail_sets
 Barren,Zone-BarrenDry,25,8,23,34,Zone 11.2 - K'aresh - Wastelanders - General - Walk; Zone-60-Gorgrond-Wasteland-General-Walk; Zone-Badlands; Zone-NorthBarrens; Zone-SouthBarrens; Zone-Stonetalon
 Cursed Land,Zone-CursedLand Felwood,20,11,19,24,Zone-70-Suramar-Corrupted-Walk; Zone-70-Val'sharah-Dark-Walk; Zone-AshenvaleDemon; Zone-EPlaguelandsCursed; Zone-Felwood; Zone-WestPlaguelandsCursed
-Dark Forest,Zone-DarkForest,10,4,26,35,Zone-70-Suramar-Sombre-Walk; Zone-Darkshore; Zone-DustwallowHuman; Zone-Moonglade; Zone-WetlandsHuman
+Dark Forest,Zone-DarkForest,10,4,29,41,Zone-70-Suramar-Sombre-Walk; Zone-Darkshore; Zone-DustwallowHuman; Zone-Moonglade; Zone-WetlandsHuman
 Desert,Zone-Desert,19,9,33,54,ZONE_80_Vol'dun_GeneralWalk; Zone 11.2 - K'aresh - Sand - General - Walk; Zone-Silithus; Zone-Tanaris; Zone-UldumAlt
 Desert Night,Zone-Desert Cave,6,5,15,27,ZONE_92_ZM_Interiors_Desert; Zone 11.2 - K'aresh - Sand - Cave - Walk; Zone-50-Cave-GenericWalk; Zone-LifeBloodCave
 Enchanted Forest,Zone-EnchantedForest,19,5,33,57,ZONE_90_AW_Serene; Zone 102 - Emerald Dream - Forest - General - Walk; Zone-70-Val'sharah-GeneralWalk; Zone-AzureMystWalkingUni; Zone-StonetalonNightElf
 Evil Forest,Zone-EvilForest,40,8,26,41,ZONE_80_Drustvar_Walk; ZONE_90_RD_Forest_GeneralWalk; Zone-DuskwoodHaunted; Zone-DuskwoodHuman; Zone-DuskwoodWorgen; Zone-SilverpineHuman
 Forest,Zone-Forest,60,7,40,77,ZONE_80_StormsongValley_Walk; Zone 11.0 - Hallowfall - Base - Light - Walk; Zone 11.0 - Isle Of Dorn - Forest - General - Walk; Zone-AlteracMountains; Zone-LochModanAlt; Zone-RedridgeMountains
 Haunted,Zone-Haunted,27,13,18,23,ZONE_80_Drustvar_BarrowknollCemetery; Zone-DuskwoodUndead; Zone-Ghostlands; Zone-SilverpineHaunted; Zone-TirisfalHaunted
-Horde Outpost,Zone-Crossroads,7,5,15,23,Zone-60-FFR-Frostwolf-Walk; Zone-FeralasHorde; Zone-NorthBarrensOrcs; Zone-NorthBarrensTauren; Zone-StonetalonOrcs
+Horde Outpost,Zone-Crossroads,7,5,17,27,Zone-60-FFR-Frostwolf-Walk; Zone-FeralasHorde; Zone-NorthBarrensOrcs; Zone-NorthBarrensTauren; Zone-StonetalonOrcs
 Jungle,Zone-Jungle,55,15,34,52,Zone-50-KW-Jungle-GeneralWalk; Zone-60-Gorgrond-Jungle; Zone-CapeOfStranglethorn; Zone-Feralas; Zone-Nstranglethorn; Zone-SholazarBasin
 Mountain,Zone-Mountain,13,4,41,57,Zone 11.0 - Isle Of Dorn - Country - Mountains - Walk; Zone-50-KLS-Mountains-GeneralWalk; Zone-70-Stormheim-Mountain-Walk; Zone-ArathiHighlands; Zone-DunMorogh; Zone-StormpeaksGeneralWalk
 Mystery,Zone-Mystery,26,19,22,36,Zone 100 Thaldraszus - Ruins; Zone 101 - Zaralek - Crystal - Mysterious - Walk; Zone-50-Cave-GenericWalk; Zone-50-VeiledStair-AncientPassageWalk; zone-deadmines
-Night Elf,Zone-Darnassus,10,7,20,35,Zone 102 - Emerald Dream - Hub - Amirdrassil - Walk; Zone-51-Darnassus-Alliance-Walk; Zone-FeralasNightElf; Zone-HinterlandsNightElf; Zone-WinterspringNightElf
+Night Elf,Zone-Darnassus,10,7,22,38,Zone 102 - Emerald Dream - Hub - Amirdrassil - Walk; Zone-51-Darnassus-Alliance-Walk; Zone-FeralasNightElf; Zone-HinterlandsNightElf; Zone-WinterspringNightElf
 Night Forest,Zone_Evil Forest Night,8,7,14,19,ZONE_92_ZM_Caves_Base; Zone 102 - Emerald Dream - Forest - Gloomy - Walk; Zone-70-Val'sharah-NElf-BarrowDens; Zone-AshenvaleBarrowDen
 Orc Barren,Moment-Orc Barren,1,1,11,16,Zone-60-NGD-BurningBlade-Walk; Zone-BurningBladeCoven; Zone-DesolaceBurningBlade
 Plaguelands,Zone-Plaguelands,21,15,26,35,ZONE_90_MX_Maldraxxus_GeneralWalk; Zone-EasternPlaguelands; Zone-Wplaguelands

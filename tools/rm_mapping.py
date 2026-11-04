@@ -494,6 +494,15 @@ class Mapping:
                         rel = self.usable(f)
                         if rel:
                             add_reason(group["why"], rel, (n, note))
+            elif kind == "file":
+                found = self._local_files(value)
+                if not found:
+                    self.warnings.append(f"categories.csv: {value!r} found no tracks in music/")
+                note = (row.get("note") or "").strip()
+                for folder, rels in found.items():
+                    group["tracks"] |= rels
+                    for rel in rels:
+                        add_reason(group["why"], rel, (folder, note))
             else:
                 self.warnings.append(f"categories.csv: unknown type {kind!r}")
 

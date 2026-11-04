@@ -184,14 +184,14 @@ def seq(table):
 # -----------------------------------------------------------------------------
 # Pools: the same rules as Resolve, BuildPool and Choose in Core.lua
 # -----------------------------------------------------------------------------
-def resolve(data, zone, sub, suggestions=True, categories=True, zone_music=False):
+def resolve(data, zone, sub, suggestions=True, categories=True, zone_music=False, uncategorized=True):
     z = data["Zones"].get(zone)
     if not z:
         return 0, 0, 0, 0
     o, s, n, c = z.get("o", 0), z.get("s", 0), z.get("n", 0), 0
     here = z.get("subs", {}).get(sub)
     if here:
-        if zone_music:
+        if zone_music or (uncategorized and "c" not in here):
             # It replaces only the lists it has, and official music of its own still
             # doesn't take its zone's suggestions.
             if "o" in here:
@@ -210,7 +210,7 @@ def resolve(data, zone, sub, suggestions=True, categories=True, zone_music=False
     return o, s, n, c
 
 
-def list_owners(data, zone, sub, zone_music=False):
+def list_owners(data, zone, sub, zone_music=False, uncategorized=True):
     """Whose list each group comes from, as resolve picks them: a subzone without music of
     its own shows its zone's tracks, and unticking one of those is for the whole zone."""
     z = data["Zones"].get(zone) or {}
@@ -218,7 +218,7 @@ def list_owners(data, zone, sub, zone_music=False):
     own = rm.place_where(zone, sub)
     if not here:
         return {"official": zone, "suggested": zone, "native": zone}
-    if zone_music:
+    if zone_music or (uncategorized and "c" not in here):
         return {
             "official": own if "o" in here else zone,
             "suggested": own if "s" in here else (None if "o" in here else zone),
@@ -647,6 +647,11 @@ class App:
         ttk.Checkbutton(
             sources, text="Subzones also play zone music", variable=self.zone_music, command=self.place_changed
         ).pack(side="left", padx=(14, 0))
+        self.uncategorized = tk.BooleanVar(value=True)
+        ttk.Checkbutton(
+            sources, text="Subzones without a category play zone music", variable=self.uncategorized,
+            command=self.place_changed
+        ).pack(side="left", padx=(14, 0))
 
         # Log
         log_frame = ttk.Frame(root)
@@ -830,9 +835,10 @@ class App:
             return
         sub = "" if self.sub == WHOLE_ZONE else self.sub
         o, s, n, c = resolve(
-            self.data, self.zone, sub, self.suggestions.get(), self.categories.get(), self.zone_music.get()
+            self.data, self.zone, sub, self.suggestions.get(), self.categories.get(), self.zone_music.get(),
+            self.uncategorized.get()
         )
-        owners = list_owners(self.data, self.zone, sub, self.zone_music.get())
+        owners = list_owners(self.data, self.zone, sub, self.zone_music.get(), self.uncategorized.get())
         if not self.suggestions.get():
             owners["suggested"] = None
         self.pool = build_pool(self.data, self.native_paths, o, s, n, c, owners)

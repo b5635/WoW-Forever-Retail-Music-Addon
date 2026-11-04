@@ -13,9 +13,10 @@ music rather than replacing it. See `README.md` for the player-facing guide.
 | `mapping/*.csv` | The hand-edited source of the mapping: `suggestions`, `categories`, `overrides`, `unchecked` |
 | `tools/rm_mapping.py` | Mapping logic, used by `build_data.py` and `mapping_report.py`. Offline only |
 | `tools/music_tester.py` | Tkinter GUI to preview music outside the game. It also writes `unchecked.csv` |
+| `tools/walkthrough.py`, `mapping/walkthrough.csv` | Steps through an expansion's music and records decisions. Writes listening pages to `.walkthrough/`, gitignored. Reads `reports/retail_set_files.csv` |
 | `tools/fetch_*.py` | The only tools that touch the network |
 | `mappings/` | Cached Blizzard tables and track lengths (not `mapping/`, the hand-edited CSVs). Don't re-download them |
-| `reports/` | Generated. Use these to answer questions: `areas.csv`, `tracks.csv`, `retail_sets.csv`, `categories.csv`, `summary.txt` |
+| `reports/` | Generated. Use these to answer questions: `areas.csv`, `tracks.csv`, `retail_sets.csv`, `retail_set_files.csv`, `categories.csv`, `summary.txt` |
 | `.env` | Machine paths, gitignored: `RM_MUSIC_DIR`, `RM_ADDON_DIR`. Template in `.env.example` |
 | `RM_MUSIC_DIR` (`music/` below) | The game's `_forever_\sound\music`, outside this repo. 12 GB, about 6,900 files. Don't list or scan it casually |
 | `tools/copy_addon.bat` | The one list of files that ship, used by `deploy.bat` and `package.bat` |
@@ -60,9 +61,10 @@ Set `PYTHONDONTWRITEBYTECODE=1` when importing the tools from a script.
 
 ## Behaviour to preserve
 
-- **Subzones:** a subzone with its own music plays only that, as the base game does (a Barrens cave plays
-  only its cave music). One with none plays its zone's. The "Subzones also play zone music" setting
-  (`/rm zonemusic`, off by default) relaxes this.
+- **Subzones:** a subzone in a category with its own music plays only that, as the base game does. One with
+  none plays its zone's. "Subzones without a category play zone music" (`/rm uncategorized`, on by default)
+  fills in the zone's lists for uncategorized subzones; "Subzones also play zone music" (`/rm zonemusic`, off
+  by default) does so for every subzone. With both off, every subzone with its own music plays only that.
 - **Categories:** groups of subzones that play exactly the same Forever tracks. Only subzones with their
   own Forever set belong. Zones never have a category. Group by shared tracks, not by mood or place type.
 - **Keep in sync:** `Resolve` in `Core.lua` and `resolve` in `tools/music_tester.py` must implement the
@@ -92,4 +94,5 @@ Set `PYTHONDONTWRITEBYTECODE=1` when importing the tools from a script.
 ## Skills
 
 `map-music` (change what plays where), `trace-music` (answer why something plays or doesn't),
-`download-music` (add audio to `music/`), `verify-addon` (check a change without the game).
+`download-music` (add audio to `music/`), `verify-addon` (check a change without the game),
+`walk-expansion` (go through an expansion's music stop by stop).

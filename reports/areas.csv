@@ -1,12 +1,12 @@
 ﻿zone,subzone,map,status,mapped,forever_set,forever_tracks,retail_set,official_added,suggested_added,suggested_sets,category,unchecked,found_in,note
-Ahn'Qiraj,,531,same as Forever,,AhnQirajExteriorWalking,4,AhnQirajExteriorWalking,0,0,,,0,area,
+Ahn'Qiraj,,531,suggested,AI,AhnQirajExteriorWalking,4,AhnQirajExteriorWalking,0,4,battleforazeroth,,0,area,
 Alterac Mountains,,0,official+suggested,Retail; AI,Zone-Forest,3,Zone-AlteracMountains,5,4,warcraft3,,0,area,
 Alterac Mountains,Alterac Valley,0,same as Forever,,Zone-Alterac Valley_PVP,6,Zone-Alterac Valley_PVP,0,0,,,0,interior,
 Alterac Mountains,Cantrips & Crows,0,Forever only,,1.60 Dungeon - Dalaran City Sewer,4,,0,0,,,0,interior,
 Alterac Mountains,Chillwind Point,0,official,Retail,,0,Zone-AlteracMountainsTroll,8,0,,,0,area,
 Alterac Mountains,City of Dalaran,0,Forever only,,1.60 Dungeon - Dalaran City,4,,0,0,,,0,interior,
 Alterac Mountains,Corrahn's Dagger,0,inherits,,,0,,0,0,,,0,,
-Alterac Mountains,Crushridge Hold,0,official,Retail,Zone-Volcanic,4,Zone-AlteracMountainsCold,5,0,,,0,area,
+Alterac Mountains,Crushridge Hold,0,official+suggested,Retail; AI,Zone-Volcanic,4,Zone-AlteracMountainsCold,5,2,draenor,,0,area,
 Alterac Mountains,Dalaran,0,excluded,,1.60 Dungeon - Dalaran City,4,Zone-DalaranCrater,0,0,,,0,area,
 Alterac Mountains,Dandred's Fold,0,inherits,,,0,,0,0,,,0,,
 Alterac Mountains,Gallows' Corner,0,official,Retail,Zone-Volcanic,4,Zone-AlteracMountainsCold,5,0,,,0,area,
@@ -32,24 +32,24 @@ Alterac Mountains,The Threads of Fate,0,Forever only,,1.60 Dungeon - Dalaran Cit
 Alterac Mountains,The Underbelly,0,Forever only,,1.60 Dungeon - Dalaran City Sewer,4,,0,0,,,0,interior,
 Alterac Mountains,The Uplands,0,same as Forever,AI,Zone-Forest,3,Zone-Forest,0,0,,Forest,0,area,
 Alterac Mountains,The Violet Citadel,0,Forever only,,1.60 Dungeon - Dalaran City Spire,1,,0,0,,,0,interior,
-Alterac Valley,,30,same as Forever,,Zone-Alterac Valley_PVP,6,Zone-Alterac Valley_PVP,0,0,,,0,area,
-Alterac Valley,Coldtooth Mine,30,inherits,,,0,,0,0,,,0,,
+Alterac Valley,,30,suggested,AI,Zone-Alterac Valley_PVP,6,Zone-Alterac Valley_PVP,0,10,Zone-60-FFR-GeneralWalk,,0,area,
+Alterac Valley,Coldtooth Mine,30,suggested,AI,Zone-Alterac Valley_PVP,6,Zone-Alterac Valley_PVP,0,12,Zone-60-FFR-GeneralWalk; draenor,,0,,adds to its zone's music
 Alterac Valley,Dun Baldar,30,inherits,,,0,,0,0,,,0,,
 Alterac Valley,Dun Baldar Pass,30,inherits,,,0,,0,0,,,0,,
 Alterac Valley,Dun Baldar Tunnel,30,same as Forever,,Zone-Alterac Valley_PVP,6,Zone-Alterac Valley_PVP,0,0,,,0,interior,
 Alterac Valley,Field of Strife,30,inherits,,,0,,0,0,,,0,,
 Alterac Valley,Frost Dagger Pass,30,inherits,,,0,,0,0,,,0,,
-Alterac Valley,Frostwolf Graveyard,30,inherits,,,0,,0,0,,,0,,
-Alterac Valley,Frostwolf Keep,30,inherits,,,0,,0,0,,,0,,
-Alterac Valley,Frostwolf Pass,30,inherits,,,0,,0,0,,,0,,
-Alterac Valley,Frostwolf Village,30,inherits,,,0,,0,0,,,0,,
-Alterac Valley,Iceblood Garrison,30,inherits,,,0,,0,0,,,0,,
+Alterac Valley,Frostwolf Graveyard,30,suggested,AI,Zone-Alterac Valley_PVP,6,Zone-Alterac Valley_PVP,0,11,Zone-60-FFR-GeneralWalk; draenor,,0,,adds to its zone's music
+Alterac Valley,Frostwolf Keep,30,suggested,AI,Zone-Alterac Valley_PVP,6,Zone-Alterac Valley_PVP,0,13,Zone-60-FFR-GeneralWalk; draenor,,0,,adds to its zone's music
+Alterac Valley,Frostwolf Pass,30,suggested,AI,Zone-Alterac Valley_PVP,6,Zone-Alterac Valley_PVP,0,11,Zone-60-FFR-GeneralWalk; draenor,,0,,adds to its zone's music
+Alterac Valley,Frostwolf Village,30,suggested,AI,Zone-Alterac Valley_PVP,6,Zone-Alterac Valley_PVP,0,12,Zone-60-FFR-GeneralWalk; draenor,,0,,adds to its zone's music
+Alterac Valley,Iceblood Garrison,30,suggested,AI,Zone-Alterac Valley_PVP,6,Zone-Alterac Valley_PVP,0,11,Zone-60-FFR-GeneralWalk; draenor,,0,,adds to its zone's music
 Alterac Valley,Iceblood Graveyard,30,inherits,,,0,,0,0,,,0,,
 Alterac Valley,Icewing Bunker,30,inherits,,,0,,0,0,,,0,,
 Alterac Valley,Icewing Cavern,30,inherits,,,0,,0,0,,,0,,
 Alterac Valley,Icewing Pass,30,inherits,,,0,,0,0,,,0,,
 Alterac Valley,Irondeep Mine,30,inherits,,,0,,0,0,,,0,,
-Alterac Valley,Rock of Durotan,30,inherits,,,0,,0,0,,,0,,
+Alterac Valley,Rock of Durotan,30,suggested,AI,Zone-Alterac Valley_PVP,6,Zone-Alterac Valley_PVP,0,11,Zone-60-FFR-GeneralWalk; draenor,,0,,adds to its zone's music
 Alterac Valley,Snowfall Graveyard,30,inherits,,,0,,0,0,,,0,,
 Alterac Valley,Stonehearth Bunker,30,inherits,,,0,,0,0,,,0,,
 Alterac Valley,Stonehearth Graveyard,30,inherits,,,0,,0,0,,,0,,
@@ -58,21 +58,21 @@ Alterac Valley,Stormpike Graveyard,30,inherits,,,0,,0,0,,,0,,
 Alterac Valley,The Veiled Cleft,30,inherits,,,0,,0,0,,,0,,
 Alterac Valley,Tower Point,30,inherits,,,0,,0,0,,,0,,
 Alterac Valley,Wildpaw Cavern,30,inherits,,,0,,0,0,,,0,,
-Alterac Valley,Wildpaw Ridge,30,inherits,,,0,,0,0,,,0,,
+Alterac Valley,Wildpaw Ridge,30,suggested,AI,Zone-Alterac Valley_PVP,6,Zone-Alterac Valley_PVP,0,11,Zone-60-FFR-GeneralWalk; draenor,,0,,adds to its zone's music
 Alterac Valley,Winterax Hold,30,inherits,,,0,,0,0,,,0,,
-Arathi Basin,,529,official,Retail,Moment-Battle06,1,PVP_BattleGrounds,10,0,,,0,area,
+Arathi Basin,,529,official+suggested,Retail; AI,Moment-Battle06,1,PVP_BattleGrounds,10,30,battleforazeroth,,0,area,
 Arathi Basin,Blacksmith,529,inherits,,,0,,0,0,,,0,,
-Arathi Basin,Defiler's Den,529,inherits,,,0,,0,0,,,0,,
+Arathi Basin,Defiler's Den,529,official+suggested,Retail; AI,Moment-Battle06,1,PVP_BattleGrounds,10,40,battleforazeroth,,0,,adds to its zone's music
 Arathi Basin,Farm,529,inherits,,,0,,0,0,,,0,,
 Arathi Basin,Gold Mine,529,inherits,,,0,,0,0,,,0,,
 Arathi Basin,Lumber Mill,529,inherits,,,0,,0,0,,,0,,
 Arathi Basin,Mine,529,same as Forever,,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,0,,,0,interior,
 Arathi Basin,Stables,529,inherits,,,0,,0,0,,,0,,
 Arathi Basin,Trollbane Hall,529,inherits,,,0,,0,0,,,0,,
-Arathi Highlands,,0,official,Retail,Zone-Mountain,7,Zone-ArathiHighlands,9,0,,,0,area,
+Arathi Highlands,,0,official+suggested,Retail; AI,Zone-Mountain,7,Zone-ArathiHighlands,9,4,battleforazeroth,,0,area,
 Arathi Highlands,Blackwater Shipwrecks,0,same as Forever,AI,Zone-Mountain,7,Zone-Mountain,0,0,,Mountain,0,area,
-Arathi Highlands,Boulder'gor,0,inherits,,,0,,0,0,,,0,,
-Arathi Highlands,Boulderfist Hall,0,same as Forever,AI,Zone-Volcanic,4,Zone-Volcanic,0,0,,Volcanic,0,interior,
+Arathi Highlands,Boulder'gor,0,official+suggested,Retail; AI,Zone-Mountain,7,Zone-ArathiHighlands,9,6,battleforazeroth; draenor,,0,,adds to its zone's music
+Arathi Highlands,Boulderfist Hall,0,suggested,AI,Zone-Volcanic,4,Zone-Volcanic,0,2,draenor,Volcanic,0,interior,
 Arathi Highlands,Boulderfist Outpost,0,same as Forever,AI,Zone-Volcanic,4,Zone-Volcanic,0,0,,Volcanic,0,interior,
 Arathi Highlands,Circle of East Binding,0,inherits,,,0,,0,0,,,0,,
 Arathi Highlands,Circle of Inner Binding,0,inherits,,,0,,0,0,,,0,,
@@ -83,11 +83,11 @@ Arathi Highlands,Dabyrie's Farmstead,0,inherits,,,0,,0,0,,,0,,
 Arathi Highlands,Drywhisker Gorge,0,same as Forever,AI,Zone-Plaguelands,3,Zone-Plaguelands,0,0,,Plaguelands,0,interior,
 Arathi Highlands,Faldir's Cove,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
 Arathi Highlands,Go'Shek Farm,0,inherits,,,0,,0,0,,,0,,
-Arathi Highlands,Hammerfall,0,official+suggested,Retail; AI,Zone-Orgrimmar,2,Zone-Orgrimmar,3,1,warcraft3,,0,area,
+Arathi Highlands,Hammerfall,0,official+suggested,Retail; AI,Zone-Orgrimmar,2,Zone-Orgrimmar,3,6,battleforazeroth; draenor; warcraft3,,0,area,
 Arathi Highlands,Northfold Manor,0,inherits,,,0,,0,0,,,0,,
 Arathi Highlands,O'Breen's Camp,0,inherits,,,0,,0,0,,,0,,
-Arathi Highlands,Refuge Pointe,0,official+suggested,Retail; AI,Zone-Mountain,7,Zone-ArathiHighlands,9,1,warcraft3,,0,,adds to its zone's music
-Arathi Highlands,Stromgarde Keep,0,suggested,AI,Moment-Stormwind08,1,Moment-Stormwind08,0,1,warcraft3,,0,area,
+Arathi Highlands,Refuge Pointe,0,official+suggested,Retail; AI,Zone-Mountain,7,Zone-ArathiHighlands,9,9,battleforazeroth; draenor; warcraft3,,0,,adds to its zone's music
+Arathi Highlands,Stromgarde Keep,0,suggested,AI,Moment-Stormwind08,1,Moment-Stormwind08,0,3,battleforazeroth; warcraft3,,0,area,
 Arathi Highlands,Thandol Span,0,inherits,,,0,,0,0,,,0,,
 Arathi Highlands,The Drowned Reef,0,same as Forever,AI,Zone-Desert Cave,3,Zone-Desert Cave,0,0,,Desert Night,0,area,
 Arathi Highlands,The Forbidding Sea,0,inherits,,,0,,0,0,,,0,,
@@ -102,7 +102,7 @@ Ashenvale,Bathran's Haunt,1,official,Retail; AI,Zone-Plaguelands,3,Zone-Ashenval
 Ashenvale,Blackfathom Deeps,1,same as Forever,,Zone-Desert,6,Zone-Desert,0,0,,,0,area,
 Ashenvale,Bloodtooth Camp,1,official,Retail,,0,Zone-AshenvaleFurbolg,4,0,,,0,area,
 Ashenvale,Bough Shadow,1,official,Retail,Moment-WarriorTerrace,1,Zone-BoughShadow,7,0,,,0,area,no retail area
-Ashenvale,Demon Fall Canyon,1,official,Retail; AI,Zone-CursedLand Felwood,2,Zone-AshenvaleDemon,3,0,,Cursed Land,0,area,
+Ashenvale,Demon Fall Canyon,1,official+suggested,Retail; AI,Zone-CursedLand Felwood,2,Zone-AshenvaleDemon,3,3,Zone-62-HFC-Grommash-Walk,Cursed Land,0,area,
 Ashenvale,Demon Fall Ridge,1,official,Retail; AI,Zone-CursedLand Felwood,2,Zone-AshenvaleDemon,3,0,,Cursed Land,0,area,
 Ashenvale,Falfarren River,1,inherits,,,0,,0,0,,,0,,
 Ashenvale,Fallen Sky Lake,1,inherits,,,0,,0,0,,,0,,
@@ -127,7 +127,7 @@ Ashenvale,Silverwing Grove,1,inherits,,,0,,0,0,,,0,,
 Ashenvale,Silverwing Outpost,1,inherits,,,0,,0,0,,,0,,
 Ashenvale,Solace Glade,1,same as Forever,AI,Zone-Darnassus,3,Zone-Darnassus,0,0,,Night Elf,0,interior,
 Ashenvale,Southfury River,1,inherits,,,0,,0,0,,,0,,no retail area
-Ashenvale,Splintertree Post,1,suggested,AI,Zone-Crossroads,5,Zone-Crossroads,0,1,warcraft3,Horde Outpost,0,area,
+Ashenvale,Splintertree Post,1,suggested,AI,Zone-Crossroads,5,Zone-Crossroads,0,2,draenor; warcraft3,Horde Outpost,0,area,
 Ashenvale,Talrendis Point,2832,inherits,,,0,,0,0,,,0,,no retail area
 Ashenvale,The Dor'Danil Barrow Den,1,official,Retail; AI,Zone-Plaguelands,3,Zone-AshenvaleBarrowDen,5,0,,Plaguelands,0,area,
 Ashenvale,The Howling Vale,1,same as Forever,AI,Zone-Mystery,10,Zone-Mystery,0,0,,Mystery,0,area,
@@ -139,12 +139,12 @@ Ashenvale,The Talondeep Path,1,inherits,,,0,,0,0,,,0,,
 Ashenvale,The Veiled Sea,1,inherits,,,0,,0,0,,,0,,
 Ashenvale,The Zoram Strand,1,official,Retail; AI,Zone-Desert,6,Zone-AshenvaleNaga,4,0,,Desert,0,area,
 Ashenvale,Thistlefur Village,1,official,Retail,Zone-CursedLandFelwoodFurbolg,2,Zone-AshenvaleFurbolg,4,0,,,0,area,
-Ashenvale,Warsong Labor Camp,1,suggested,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,45,Zone-70-Suramar-Forest-General-Walk; Zone-70-Val'sharah-Dark-Walk; Zone-70-Val'sharah-GeneralWalk; Zone-70-Val'sharah-Gilnean-Walk; Zone-70-Val'sharah-NElf-Druid-Walk; Zone-70-Val'sharah-NElf-Ruins-Walk; Zone-70-Val'sharah-NElf-Temple-Walk; warcraft3,,0,,adds to its zone's music
-Ashenvale,Warsong Lumber Camp,1,suggested,AI,Zone-Crossroads,5,Zone-Crossroads,0,1,warcraft3,Horde Outpost,0,area,no retail area
+Ashenvale,Warsong Labor Camp,1,suggested,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,47,Zone-70-Suramar-Forest-General-Walk; Zone-70-Val'sharah-Dark-Walk; Zone-70-Val'sharah-GeneralWalk; Zone-70-Val'sharah-Gilnean-Walk; Zone-70-Val'sharah-NElf-Druid-Walk; Zone-70-Val'sharah-NElf-Ruins-Walk; Zone-70-Val'sharah-NElf-Temple-Walk; draenor; warcraft3,,0,,adds to its zone's music
+Ashenvale,Warsong Lumber Camp,1,suggested,AI,Zone-Crossroads,5,Zone-Crossroads,0,3,draenor; warcraft3,Horde Outpost,0,area,no retail area
 Ashenvale,Xavian,1,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,no retail area
-Ashenvale,Zoram'gar Outpost,1,suggested,AI,Zone-TavernHorde,2,Zone-TavernHorde,0,1,warcraft3,,0,area,
-Azshara,,1,suggested,AI,Zone-Plaguelands,3,Zone-Azshara,0,30,Zone-70-Azsuna-GeneralWalk; Zone-70-Azsuna-Sombre-walk; Zone-70-Azsuna-Walk-B; Zone-70-Azsuna-Walk-C,,0,area,no retail area
-Azshara,Bay of Storms,1,official,Retail; AI,Zone-Desert,6,Zone-AzsharaCoast,6,0,,Desert,0,area,
+Ashenvale,Zoram'gar Outpost,1,suggested,AI,Zone-TavernHorde,2,Zone-TavernHorde,0,3,draenor; warcraft3,,0,area,
+Azshara,,1,suggested,AI,Zone-Plaguelands,3,Zone-Azshara,0,39,Zone-60-TD-Talador-GeneralWalk; Zone-70-Azsuna-GeneralWalk; Zone-70-Azsuna-Sombre-walk; Zone-70-Azsuna-Walk-B; Zone-70-Azsuna-Walk-C,,0,area,no retail area
+Azshara,Bay of Storms,1,official+suggested,Retail; AI,Zone-Desert,6,Zone-AzsharaCoast,6,2,battleforazeroth,Desert,0,area,
 Azshara,Bear's Head,1,inherits,,,0,,0,0,,,0,,
 Azshara,Bitter Reaches,1,official,Retail,,0,Zone-AzsharaCoast,6,0,,,0,area,
 Azshara,Blackmaw Hold,1,Forever only,AI,Zone-Desert,6,,0,0,,Desert,0,area,
@@ -157,15 +157,15 @@ Azshara,Legashi Encampment,1,inherits,,,0,,0,0,,,0,,
 Azshara,Legashi Stronghold,1,inherits,,,0,,0,0,,,0,,no retail area
 Azshara,Ravencrest Monument,1,official,Retail; AI,Zone-Desert,6,Zone-AzsharaNaga,4,0,,Desert,0,area,
 Azshara,Rethress Sanctum,1,inherits,,,0,,0,0,,,0,,
-Azshara,Ruins of Eldarath,1,official,Retail; AI,Zone-Desert,6,Zone-AzsharaNaga,4,0,,Desert,0,area,
+Azshara,Ruins of Eldarath,1,official+suggested,Retail; AI,Zone-Desert,6,Zone-AzsharaNaga,4,2,battleforazeroth,Desert,0,area,
 Azshara,Scalebeard's Cave,1,same as Forever,AI,Zone-Plaguelands,3,Zone-Plaguelands,0,0,,Plaguelands,0,interior,
 Azshara,Shadowsong Shrine,1,same as Forever,AI,Zone-Haunted,1,Zone-Haunted,0,0,,Haunted,0,area,
 Azshara,Southfury River,1,same as Forever,AI,Zone-Mountain,7,Zone-Mountain,0,0,,Mountain,0,area,no retail area
 Azshara,Southridge Beach,1,official,Retail; AI,Zone-Desert,6,Zone-AzsharaCoast,6,0,,Desert,0,area,
 Azshara,TESTAzshara,1,inherits,,,0,,0,0,,,0,,
-Azshara,Talrendis Point,1,suggested,AI,Zone-Plaguelands,3,Zone-Azshara,0,31,Zone-70-Azsuna-GeneralWalk; Zone-70-Azsuna-Sombre-walk; Zone-70-Azsuna-Walk-B; Zone-70-Azsuna-Walk-C; warcraft3,,0,,adds to its zone's music
+Azshara,Talrendis Point,1,suggested,AI,Zone-Plaguelands,3,Zone-Azshara,0,40,Zone-60-TD-Talador-GeneralWalk; Zone-70-Azsuna-GeneralWalk; Zone-70-Azsuna-Sombre-walk; Zone-70-Azsuna-Walk-B; Zone-70-Azsuna-Walk-C; warcraft3,,0,,adds to its zone's music
 Azshara,Temple of Arkkoran,1,Forever only,AI,Zone-Desert,6,,0,0,,Desert,0,area,area ID now means Ruins of Arkkoran in retail: not used
-Azshara,Temple of Zin-Malor,1,official,Retail; AI,Zone-Haunted,1,Zone-AzsharaNaga,4,0,,Haunted,0,area,
+Azshara,Temple of Zin-Malor,1,official+suggested,Retail; AI,Zone-Haunted,1,Zone-AzsharaNaga,4,1,battleforazeroth,Haunted,0,area,
 Azshara,Thalassian Base Camp,1,same as Forever,AI,Zone-Darnassus,3,Zone-Darnassus,0,0,,Night Elf,0,area,
 Azshara,Thalassian Vanguard Camp,1,inherits,,,0,,0,0,,,0,,no retail area
 Azshara,The Great Sea,1,inherits,,,0,,0,0,,,0,,
@@ -188,7 +188,7 @@ Badlands,Camp Wurg,0,inherits,,,0,,0,0,,,0,,
 Badlands,Dustbelch Grotto,0,same as Forever,AI,Zone-Volcanic,4,Zone-Volcanic,0,0,,Volcanic,0,interior,
 Badlands,Dustwind Gulch,0,inherits,,,0,,0,0,,,0,,
 Badlands,Hammertoe's Digsite,0,inherits,,,0,,0,0,,,0,,
-Badlands,Kargath,0,official+suggested,Retail; AI,Zone-BarrenDry,6,Zone-Badlands,4,1,warcraft3,,0,,adds to its zone's music
+Badlands,Kargath,0,official+suggested,Retail; AI,Zone-BarrenDry,6,Zone-Badlands,4,6,Zone-60-TJ-KargathProvingGrounds-GeneralWalk; battleforazeroth; draenor; warcraft3,,0,,adds to its zone's music
 Badlands,Lethlor Ravine,0,inherits,,,0,,0,0,,,0,,
 Badlands,Mirage Flats,0,inherits,,,0,,0,0,,,0,,
 Badlands,South Common Hall,0,same as Forever,,Moment-Battle02,1,Moment-Battle02,0,0,,,0,interior,
@@ -205,33 +205,33 @@ Battle for Gilneas,Lighthouse,3005,inherits,,,0,,0,0,,,0,,no retail area
 Battle for Gilneas,Mines,3005,inherits,,,0,,0,0,,,0,,no retail area
 Battle for Gilneas,The Overlook,3005,inherits,,,0,,0,0,,,0,,no retail area
 Battle for Gilneas,Waterworks,3005,inherits,,,0,,0,0,,,0,,no retail area
-Blackfathom Deeps,,48,same as Forever,,Zone-Desert,6,Zone-Desert,0,0,,,0,area,
-Blackrock Depths,,0,suggested,AI,,0,,0,12,RAID - 11.0.5 - Blackrock Depths - Fire - Walk; RAID - 11.0.5 - Blackrock Depths - Shadowforge - Walk; RAID - 11.0.5 - Blackrock Depths- GrimGuzzler - Keg Event,,0,,
+Blackfathom Deeps,,48,suggested,AI,Zone-Desert,6,Zone-Desert,0,3,battleforazeroth,,0,area,
+Blackrock Depths,,0,suggested,AI,,0,,0,19,RAID - 11.0.5 - Blackrock Depths - Fire - Walk; RAID - 11.0.5 - Blackrock Depths - Shadowforge - Walk; RAID - 11.0.5 - Blackrock Depths- GrimGuzzler - Keg Event; Zone-60-Dungeon-BlackRock-Foundry-IronAssembly; draenor,,2,,
 Blackrock Mountain,,0,same as Forever,,Zone-Volcanic,4,Zone-Volcanic,0,0,,,0,area,
-Blackrock Mountain,Blackrock Spire,0,same as Forever,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,0,,Cursed Land,0,interior,
-Blackrock Spire,,0,inherits,,,0,,0,0,,,0,,
+Blackrock Mountain,Blackrock Spire,0,suggested,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,6,Zone-60-Dungeon-BlackRock-Foundry-Crucible,Cursed Land,0,interior,
+Blackrock Spire,,0,suggested,AI,,0,,0,6,Zone-60-Dungeon-BlackRock-Foundry-Crucible,,0,,
 Blackwing Lair,,469,suggested,AI,Zone-Plaguelands,3,Zone-Plaguelands,0,13,Zone-BlackwingDescent,,0,interior,
 Blasted Lands,,0,suggested,AI,Zone-BarrenDry,6,Zone-BarrenDry,0,26,Zone-62-Tanaan-Fel-Walk; Zone-62-Tanaan-General-Walk; Zone-HellfirePeninsula; warcraft3,,0,area,no retail area
-Blasted Lands,Altar of Storms,0,official,Retail; AI,Zone-Volcanic,4,Zone-BlastedLandsShadowsworn,5,0,,Volcanic,0,area,no retail area
+Blasted Lands,Altar of Storms,0,official+suggested,Retail; AI,Zone-Volcanic,4,Zone-BlastedLandsShadowsworn,5,2,draenor,Volcanic,0,area,no retail area
 Blasted Lands,Dreadmaul Hold,0,official,Retail,,0,Zone-BlastedLandsOgre,3,0,,,0,area,no retail area
 Blasted Lands,Dreadmaul Post,0,official,Retail,,0,Zone-BlastedLandsOgre,3,0,,,0,area,
 Blasted Lands,Garrison Armory,0,same as Forever,AI,Zone-VolcanicCave,4,Zone-VolcanicCave,0,0,,Volcanic,0,interior,area ID now means Nethergarde Mines in retail: not used
-Blasted Lands,Nethergarde Keep,0,official+suggested,Retail; AI,Zone-Plaguelands,3,Zone-BlastedLandsHuman,4,1,warcraft3,Plaguelands,0,area,
+Blasted Lands,Nethergarde Keep,0,official+suggested,Retail; AI,Zone-Plaguelands,3,Zone-BlastedLandsHuman,4,2,draenor; warcraft3,Plaguelands,0,area,
 Blasted Lands,Nethergarde Mines,0,same as Forever,AI,Zone-VolcanicCave,4,Zone-VolcanicCave,0,0,,Volcanic,0,interior,
 Blasted Lands,Rise of the Defiler,0,official,Retail,,0,Zone-BlastedLandsOgre,3,0,,,0,area,
 Blasted Lands,Serpent's Coil,0,official,Retail,,0,Zone-BlastedLandsShadowsworn,5,0,,,0,area,
-Blasted Lands,The Dark Portal,0,suggested,AI,Zone-BarrenDry,6,Zone-BarrenDry,0,1,warcraft3,Barren,0,area,
+Blasted Lands,The Dark Portal,0,suggested,AI,Zone-BarrenDry,6,Zone-BarrenDry,0,8,Zone-60-TJ-TanaanIntro-GeneralWalk; warcraft3,Barren,0,area,
 Blasted Lands,The Tainted Scar,0,official,Retail; AI,Zone-BarrenDry,6,Zone-BlastedLandsShadowsworn,5,0,,Barren,0,area,no retail area
 Burning Steppes,,0,official+suggested,Retail; AI,Zone-Volcanic,4,Zone-BurningSteppes,6,12,Zone 100 Waking Shore - Volcanic,,0,area,no retail area
-Burning Steppes,Altar of Storms,0,same as Forever,AI,Zone-Volcanic,4,Zone-Volcanic,0,0,,Volcanic,0,area,
+Burning Steppes,Altar of Storms,0,suggested,AI,Zone-Volcanic,4,Zone-Volcanic,0,1,draenor,Volcanic,0,area,
 Burning Steppes,Blackrock Mountain,0,official,Retail; AI,Zone-Volcanic,4,Zone-BurningSteppesBlackrock,4,0,,Volcanic,0,area,no retail area
-Burning Steppes,Blackrock Pass,0,official,Retail,,0,Zone-BurningSteppesBlackrock,4,0,,,0,area,
-Burning Steppes,Blackrock Spire,0,same as Forever,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,0,,Cursed Land,0,interior,
-Burning Steppes,Blackrock Stronghold,0,official,Retail,,0,Zone-BurningSteppesBlackrock,4,0,,,0,area,
+Burning Steppes,Blackrock Pass,0,official+suggested,Retail; AI,,0,Zone-BurningSteppesBlackrock,4,4,draenor; zonemusic/hellfirepeninsula,,0,area,
+Burning Steppes,Blackrock Spire,0,suggested,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,6,Zone-60-Dungeon-BlackRock-Foundry-Crucible,Cursed Land,0,interior,
+Burning Steppes,Blackrock Stronghold,0,official+suggested,Retail; AI,,0,Zone-BurningSteppesBlackrock,4,5,draenor; zonemusic/hellfirepeninsula,,0,area,
 Burning Steppes,Draco'dar,0,inherits,,,0,,0,0,,,0,,no retail area
 Burning Steppes,Dreadmaul Rock,0,official,Retail; AI,Zone-Volcanic,4,Zone-DreadmaulRock,3,0,,Volcanic,0,area,
 Burning Steppes,Flame Crest,0,official,Retail,,0,Zone-FlameCrest,1,0,,,0,area,
-Burning Steppes,Morgan's Vigil,0,official+suggested,Retail; AI,,0,Zone-MorgansVigil,1,1,warcraft3,,0,area,
+Burning Steppes,Morgan's Vigil,0,official+suggested,Retail; AI,,0,Zone-MorgansVigil,1,2,draenor; warcraft3,,0,area,
 Burning Steppes,Poacher's Den,0,inherits,,,0,,0,0,,,0,,no retail area
 Burning Steppes,Ruins of Thaurissan,0,inherits,,,0,,0,0,,,0,,
 Burning Steppes,Slither Rock,0,same as Forever,AI,Zone-Plaguelands,3,Zone-Plaguelands,0,0,,Plaguelands,0,interior,
@@ -254,9 +254,9 @@ City of Dalaran,The Threads of Fate,2959,Forever only,,1.60 Dungeon - Dalaran Ci
 City of Dalaran,The Underbelly,2959,Forever only,,1.60 Dungeon - Dalaran City Sewer,4,,0,0,,,0,interior,
 City of Dalaran,The Violet Citadel,2959,Forever only,,1.60 Dungeon - Dalaran City Spire,1,,0,0,,,0,interior,
 Crafting,,0,inherits,,,0,,0,0,,,0,,no retail area
-Darkshore,,1,official,Retail,Zone-DarkForest,4,Zone-Darkshore,11,0,,,0,area,
+Darkshore,,1,official+suggested,Retail; AI,Zone-DarkForest,4,Zone-Darkshore,11,12,Zone-60-SMV-MoonMagic-Walk; battleforazeroth,,0,area,
 Darkshore,Ameth'Aran,1,official,Retail; AI,Zone-Haunted,1,Zone-Darkshore,11,0,,Haunted,0,area,
-Darkshore,Auberdine,1,official+suggested,Retail; AI,Zone-DarkForest,4,Zone-Darkshore,11,1,warcraft3,,0,,adds to its zone's music
+Darkshore,Auberdine,1,official+suggested,Retail; AI,Zone-DarkForest,4,Zone-Darkshore,11,13,Zone-60-SMV-MoonMagic-Walk; battleforazeroth; warcraft3,,0,,adds to its zone's music
 Darkshore,Bashal'Aran,1,official,Retail,,0,Zone-Darkshore,11,0,,,0,area,
 Darkshore,Blackwood Den,1,official,Retail,,0,Zone-Darkshore,11,0,,,0,area,
 Darkshore,Cliffspring Falls,1,official,Retail,,0,Zone-Darkshore,11,0,,,0,area,
@@ -300,7 +300,7 @@ Deeprun Tram,,369,inherits,,,0,,0,0,,,0,,
 Demon Fall Canyon,,2784,Forever only,,Zone-CursedLand Felwood,2,,0,0,,,0,area,no retail area
 Demon Fall Canyon,Demon Fall Barrow,2784,Forever only,AI,Zone-CursedLand Felwood,2,,0,0,,Cursed Land,0,area,no retail area
 Designer Island,,451,same as Forever,,Zone-Thunderbluff,3,Zone-Thunderbluff,0,0,,,0,area,
-Desolace,,1,official,Retail,Zone-Desert,6,Zone-Desolace,2,0,,,0,area,no retail area
+Desolace,,1,official+suggested,Retail; AI,Zone-Desert,6,Zone-Desolace,2,3,battleforazeroth,,0,area,no retail area
 Desolace,Bolgan's Hole,1,same as Forever,AI,Zone-BarrenDry,6,Zone-BarrenDry,0,0,,Barren,0,area,
 Desolace,Broken Spear Village,1,inherits,,,0,,0,0,,,0,,
 Desolace,Ethel Rethor,1,excluded,AI,Zone-Soggy,5,Zone-DesolaceGreen,0,0,,Swamp,0,area,
@@ -310,9 +310,9 @@ Desolace,Kodo Graveyard,1,excluded,AI,Zone-BarrenDry,6,Zone-DesolaceGreen,0,0,,B
 Desolace,Kolkar Village,1,same as Forever,AI,Zone-BarrenDry,6,Zone-BarrenDry,0,0,,Barren,0,area,
 Desolace,Kormek's Hut,1,excluded,,,0,Zone-DesolaceGreen,0,0,,,0,area,
 Desolace,Magram Village,1,Forever only,AI,Zone-BarrenDry,6,,0,0,,Barren,0,area,area ID now means Shok'Thokar in retail: not used
-Desolace,Mannoroc Coven,1,same as Forever,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,0,,Cursed Land,0,area,
+Desolace,Mannoroc Coven,1,suggested,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,3,draenor; zonemusic/hellfirepeninsula; zonemusic/outlandgeneral,Cursed Land,0,area,
 Desolace,Nijel's Point,1,official+suggested,Retail; AI,Moment-Gloomy01,1,Zone-DesolaceNightElf,6,1,warcraft3,,0,area,
-Desolace,Ranazjar Isle,1,official,Retail,,0,Zone-RanazjarIsle,2,0,,,0,area,
+Desolace,Ranazjar Isle,1,official+suggested,Retail; AI,,0,Zone-RanazjarIsle,2,2,battleforazeroth,,0,area,
 Desolace,Sar'theris Strand,1,official,Retail; AI,Zone-Soggy,5,Zone-DesolaceCoast,5,0,,Swamp,0,area,
 Desolace,Sargeron,1,excluded,AI,Zone-Darnassus,3,Zone-DesolaceGreen,0,0,,Night Elf,0,area,
 Desolace,Scrabblescrew's Camp,1,same as Forever,AI,Zone-Thunderbluff,3,Zone-Thunderbluff,0,0,,Tauren,0,area,
@@ -322,7 +322,7 @@ Desolace,Tethris Aran,1,inherits,,,0,,0,0,,,0,,
 Desolace,The Veiled Sea,1,inherits,,,0,,0,0,,,0,,
 Desolace,Thunder Axe Fortress,1,official,Retail; AI,Zone-CursedLand Felwood,2,Zone-ThunderAxeFortress,1,0,,Cursed Land,0,area,
 Desolace,Valley of Spears,1,same as Forever,AI,Zone-BarrenDry,6,Zone-BarrenDry,0,0,,Barren,0,area,
-Dire Maul,,429,same as Forever,,Zone-EnchantedForest,5,Zone-EnchantedForest,0,0,,,0,area,
+Dire Maul,,429,suggested,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,12,Zone-60-Raid-Highmaul-General-Walk; battleforazeroth,,0,area,
 Dreambound Pinnacle,,2981,Forever only,,1.60 Dungeon - General - Alpine,4,,0,0,,,0,area,no retail area
 Dun Algaz,,0,inherits,,,0,,0,0,,,0,,
 Dun Morogh,,0,official+suggested,Retail; AI,Zone-Mountain,7,Zone-DunMorogh,7,15,Zone-StormpeaksGeneralWalk,,0,area,
@@ -352,13 +352,13 @@ Dun Morogh,Steelgrill's Depot,0,same as Forever,AI,Zone-Mountain,7,Zone-Mountain
 Dun Morogh,The Grizzled Den,0,same as Forever,AI,Zone_Evil Forest Night,3,Zone_Evil Forest Night,0,0,,Night Forest,0,interior,
 Dun Morogh,The Tundrid Hills,0,inherits,,,0,,0,0,,,0,,
 Dun Morogh,Thunderbrew Distillery,0,official,Retail,,0,Zone-TavernDwarf,5,0,,,0,interior,
-Durotar,,1,official+suggested,Retail; AI,Zone-Plains,4,Zone-Durotar,8,2,warcraft3,,0,area,
+Durotar,,1,official+suggested,Retail; AI,Zone-Plains,4,Zone-Durotar,8,3,battleforazeroth; warcraft3,,0,area,
 Durotar,Bladefist Bay,1,same as Forever,AI,Zone-Plains,4,Zone-Plains,0,0,,Plains,0,area,
 Durotar,Burning Blade Coven,1,official,Retail; AI,Zone-Plains,4,Zone-BurningBladeCoven,4,0,,Plains,0,area,
 Durotar,Darkspear Strand,1,official,Retail; AI,Zone-Plains,4,Zone-DurotarCoast,5,0,,Plains,0,area,
 Durotar,Deadeye Shore,1,official,Retail; AI,Zone-Plains,4,Zone-DurotarCoast,5,0,,Plains,0,area,
 Durotar,Drygulch Ravine,1,same as Forever,AI,Zone-Plains,4,Zone-Plains,0,0,,Plains,0,area,
-Durotar,Dustwind Cave,1,same as Forever,AI,Zone-Plains,4,Zone-Plains,0,0,,Plains,0,area,
+Durotar,Dustwind Cave,1,suggested,AI,Zone-Plains,4,Zone-Plains,0,2,draenor,Plains,0,area,
 Durotar,Echo Isles,1,official,Retail; AI,Zone-Jungle,6,Zone-DurotarTroll,10,0,,Jungle,0,area,
 Durotar,Hidden Path,1,inherits,,,0,,0,0,,,0,,
 Durotar,Jaggedswine Farm,1,inherits,,,0,,0,0,,,0,,
@@ -369,14 +369,14 @@ Durotar,Razormane Grounds,1,inherits,,,0,,0,0,,,0,,
 Durotar,Razorwind Canyon,1,same as Forever,AI,Zone-Plains,4,Zone-Plains,0,0,,Plains,0,area,
 Durotar,Rocktusk Farm,1,inherits,,,0,,0,0,,,0,,
 Durotar,Scuttle Coast,1,official,Retail; AI,Zone-Plains,4,Zone-DurotarCoast,5,0,,Plains,0,area,
-Durotar,Sen'jin Village,1,official,Retail,Zone-TavernHorde,2,Zone-DurotarTroll,10,0,,,0,area,
+Durotar,Sen'jin Village,1,official+suggested,Retail; AI,Zone-TavernHorde,2,Zone-DurotarTroll,10,2,battleforazeroth,,0,area,
 Durotar,Shrine of the Dormant Flame,1,inherits,,,0,,0,0,,,0,,
 Durotar,Skull Rock,1,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,interior,
 Durotar,Southfury River,1,inherits,,,0,,0,0,,,0,,
 Durotar,Spirit Rock,1,inherits,,,0,,0,0,,,0,,
 Durotar,The Den,1,same as Forever,AI,Zone-Plains,4,Zone-Plains,0,0,,Plains,0,area,
 Durotar,The Great Sea,1,inherits,,,0,,0,0,,,0,,
-Durotar,Thunder Ridge,1,same as Forever,AI,Zone-Plains,4,Zone-Plains,0,0,,Plains,0,area,
+Durotar,Thunder Ridge,1,suggested,AI,Zone-Plains,4,Zone-Plains,0,1,draenor,Plains,0,area,
 Durotar,Tiragarde Keep,1,official+suggested,Retail; AI,Moment-Stormwind08,1,Zone-TiragardeKeep,2,1,warcraft3,,0,area,
 Durotar,Tor'kren Farm,1,inherits,,,0,,0,0,,,0,,
 Durotar,Valley of Trials,1,suggested,AI,Zone-Plains,4,Zone-Plains,0,1,warcraft3,Plains,0,area,
@@ -407,8 +407,8 @@ Duskwood,The Yorgen Farmstead,0,official,Retail; AI,Zone-EvilForest,6,Zone-Duskw
 Duskwood,Tower of Azora,2832,Forever only,AI,Zone-Forest,3,,0,0,,Forest,0,area,no retail area
 Duskwood,Tranquil Gardens Cemetery,0,official,Retail; AI,Zone-Haunted,1,Zone-DuskwoodUndead,5,0,,Haunted,0,area,no retail area
 Duskwood,Twilight Grove,0,official,Retail; AI,Zone-EvilForest,6,Zone-TwilightGrove,6,0,,Evil Forest,0,area,no retail area
-Duskwood,Vul'Gol Ogre Mound,0,official,Retail,Zone-Orgrmmar02,1,Zone-DustwallowOgre,3,0,,,0,area,no retail area
-Dustwallow Marsh,,1,official,Retail,Zone-Soggy,5,Zone-Dustwallow,8,0,,,0,area,
+Duskwood,Vul'Gol Ogre Mound,0,official+suggested,Retail; AI,Zone-Orgrmmar02,1,Zone-DustwallowOgre,3,1,draenor,,0,area,no retail area
+Dustwallow Marsh,,1,official+suggested,Retail; AI,Zone-Soggy,5,Zone-Dustwallow,8,10,Zone-60-SMV-Mushroom-Walk,,0,area,
 Dustwallow Marsh,Alcaz Island,1,official,Retail; AI,Zone-Jungle,6,Zone-DustwallowJungle,3,0,,Jungle,0,area,
 Dustwallow Marsh,Beezil's Wreck,1,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
 Dustwallow Marsh,Bloodfen Burrow,1,inherits,,,0,,0,0,,,0,,
@@ -431,7 +431,7 @@ Dustwallow Marsh,The Den of Flame,1,same as Forever,AI,Zone-VolcanicCave,4,Zone-
 Dustwallow Marsh,The Dragonmurk,1,inherits,,,0,,0,0,,,0,,
 Dustwallow Marsh,The Great Sea,1,inherits,,,0,,0,0,,,0,,
 Dustwallow Marsh,The Quagmire,1,inherits,,,0,,0,0,,,0,,
-Dustwallow Marsh,Theramore Isle,1,official+suggested,Retail; AI,Zone-Stormwind,8,Zone-DustwallowHuman,4,1,warcraft3,,0,area,
+Dustwallow Marsh,Theramore Isle,1,official+suggested,Retail; AI,Zone-Stormwind,8,Zone-DustwallowHuman,4,5,battleforazeroth; warcraft3,,0,area,
 Dustwallow Marsh,Tidefury Cove,1,inherits,,,0,,0,0,,,0,,
 Dustwallow Marsh,West Point Tower,1,inherits,,,0,,0,0,,,0,,
 Dustwallow Marsh,Witch Hill,1,official,Retail,,0,Zone-DustwallowHaunted,2,0,,,0,area,
@@ -446,7 +446,7 @@ Eastern Plaguelands,Darrowshire,0,official,Retail,,0,Zone-EPlaguelandsHaunted,2,
 Eastern Plaguelands,Eastwall Gate,0,inherits,,,0,,0,0,,,0,,
 Eastern Plaguelands,Eastwall Tower,0,official,Retail,,0,Zone-EplaguelandsArgent,3,0,,,0,area,
 Eastern Plaguelands,Lake Mereldar,0,inherits,,,0,,0,0,,,0,,
-Eastern Plaguelands,Light's Hope Chapel,0,official,Retail,,0,Zone-LightsHopeChapel,3,0,,,0,area,
+Eastern Plaguelands,Light's Hope Chapel,0,official+suggested,Retail; AI,,0,Zone-LightsHopeChapel,3,6,Zone-60-TD-DraeneiHoly-Walk,,0,area,
 Eastern Plaguelands,Mazra'Alor,0,inherits,,,0,,0,0,,,0,,
 Eastern Plaguelands,New Avalon,0,Forever only,,1.15.7 - Raid - Scarlet Enclave - New Avalon - Walk,6,,0,0,,,0,area,no retail area
 Eastern Plaguelands,Northdale,0,official,Retail,,0,Zone-EPlaguelandsHaunted,2,0,,,0,area,
@@ -477,7 +477,7 @@ Elwynn Forest,Brackwell Pumpkin Patch,0,same as Forever,AI,Zone-Forest,3,Zone-Fo
 Elwynn Forest,Crystal Lake,0,same as Forever,AI,Zone-Forest,3,Zone-Forest,0,0,,Forest,0,area,no retail area
 Elwynn Forest,Eastvale Logging Camp,0,same as Forever,AI,Zone-Forest,3,Zone-Forest,0,0,,Forest,0,area,no retail area
 Elwynn Forest,Echo Ridge Mine,0,same as Forever,AI,Zone-Forest,3,Zone-Forest,0,0,,Forest,0,area,no retail area
-Elwynn Forest,Fargodeep Mine,0,same as Forever,AI,Zone-Forest,3,Zone-Forest,0,0,,Forest,0,area,
+Elwynn Forest,Fargodeep Mine,0,suggested,AI,Zone-Forest,3,Zone-Forest,0,2,draenor,Forest,0,area,
 Elwynn Forest,Forest's Edge,0,same as Forever,AI,Zone-Forest,3,Zone-Forest,0,0,,Forest,0,area,
 Elwynn Forest,Goldshire,0,suggested,AI,Zone-Forest,3,Zone-Forest,0,1,warcraft3,Forest,0,area,no retail area
 Elwynn Forest,Heroes' Vigil,0,same as Forever,AI,Zone-Forest,3,Zone-Forest,0,0,,Forest,0,area,no retail area
@@ -506,7 +506,7 @@ Excavation Site: Wetlands,Lost Dig Site,2998,Forever only,AI,1.60 Dungeon - Gene
 Excavation Site: Wetlands,Lost Marsh,2998,Forever only,,1.60 Dungeon - General - Wetlands,4,,0,0,,,0,area,no retail area
 Excavation Site: Wetlands,Site of the Guardian,2998,Forever only,,1.60 Dungeon - General - Spiders,5,,0,0,,,0,area,no retail area
 Excavation Site: Wetlands,Stalker's Thicket,2998,Forever only,AI,1.60 Dungeon - General - Soggy,5,,0,0,,Swamp,0,area,no retail area
-Felwood,,1,official+suggested,Retail; AI,Zone-CursedLand Felwood,2,Zone-Felwood,4,6,Zone-70-Suramar-Corrupted-Walk,,0,area,no retail area
+Felwood,,1,official+suggested,Retail; AI,Zone-CursedLand Felwood,2,Zone-Felwood,4,8,Zone-70-Suramar-Corrupted-Walk; battleforazeroth,,0,area,no retail area
 Felwood,Bloodvenom Falls,1,same as Forever,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,0,,Cursed Land,0,area,no retail area
 Felwood,Bloodvenom Post ,1,official,Retail,,0,Zone-FelwoodHorde,3,0,,,0,area,no retail area
 Felwood,Bloodvenom River,1,same as Forever,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,0,,Cursed Land,0,area,no retail area
@@ -517,10 +517,10 @@ Felwood,Irontree Cavern,1,same as Forever,AI,Zone_Evil Forest Night,3,Zone_Evil 
 Felwood,Irontree Woods,1,inherits,,,0,,0,0,,,0,,
 Felwood,Jadefire Glen,1,inherits,,,0,,0,0,,,0,,
 Felwood,Jadefire Run,1,inherits,,,0,,0,0,,,0,,
-Felwood,Jaedenar,1,same as Forever,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,0,,Cursed Land,0,area,no retail area
+Felwood,Jaedenar,1,suggested,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,3,draenor; zonemusic/hellfirepeninsula; zonemusic/shadowmoonvalley,Cursed Land,0,area,no retail area
 Felwood,Morlos'Aran,1,inherits,,,0,,0,0,,,0,,
 Felwood,Ruins of Constellas,1,inherits,,,0,,0,0,,,0,,no retail area
-Felwood,Shadow Hold,1,official,Retail,,0,Zone-CursedLand Felwood,2,0,,,0,area,
+Felwood,Shadow Hold,1,official+suggested,Retail; AI,,0,Zone-CursedLand Felwood,2,3,zonemusic/hellfirepeninsula; zonemusic/shadowmoonvalley,,0,area,
 Felwood,Shatter Scar Vale,1,inherits,,,0,,0,0,,,0,,no retail area
 Felwood,Shrine of the Deceiver,1,same as Forever,AI,Zone-EvilForest,6,Zone-EvilForest,0,0,,Evil Forest,0,interior,
 Felwood,Talonbranch Glade ,1,official,Retail,,0,Zone-FelwoodNightElf,4,0,,,0,area,
@@ -528,7 +528,7 @@ Felwood,Timbermaw Hold,1,same as Forever,AI,Zone-Soggy,5,Zone-Soggy,0,0,,Swamp,0
 Feralas,,1,official+suggested,Retail; AI,Zone-Jungle,6,Zone-Feralas,8,8,Zone-50-KW-Jungle-GeneralWalk,,0,area,no retail area
 Feralas,Broken Commons,1,same as Forever,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,0,,Enchanted Forest,0,interior,
 Feralas,Camp Mojache,1,official,Retail; AI,Zone-Thunderbluff,3,Zone-FeralasTauren,2,0,,Tauren,0,area,
-Feralas,Dire Maul,1,same as Forever,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,0,,Enchanted Forest,0,area,
+Feralas,Dire Maul,1,suggested,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,10,Zone-60-Raid-Highmaul-General-Walk,Enchanted Forest,0,area,
 Feralas,Dream Bough,1,official,Retail,,0,Zone-DreamBough,3,0,,,0,area,no retail area
 Feralas,East Pillar,1,inherits,,,0,,0,0,,,0,,
 Feralas,Eldreth Row,1,same as Forever,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,0,,Enchanted Forest,0,interior,
@@ -536,7 +536,7 @@ Feralas,Feathermoon Stronghold,1,official+suggested,Retail; AI,,0,Zone-FeralasNi
 Feralas,Feral Scar Vale,1,same as Forever,AI,Zone-Mystery,10,Zone-Mystery,0,0,,Mystery,0,interior,
 Feralas,Frayfeather Highlands,1,inherits,,,0,,0,0,,,0,,
 Feralas,Gelkis Village,2832,Forever only,AI,Zone-BarrenDry,6,,0,0,,Barren,0,area,no retail area
-Feralas,Gordunni Outpost,1,inherits,,,0,,0,0,,,0,,
+Feralas,Gordunni Outpost,1,official+suggested,Retail; AI,Zone-Jungle,6,Zone-Feralas,8,9,Zone-50-KW-Jungle-GeneralWalk; draenor,,0,,adds to its zone's music
 Feralas,Grimtotem Compound,1,official,Retail,,0,Zone-FeralasGrimtotem,4,0,,,0,area,
 Feralas,High Wilderness,1,same as Forever,AI,Zone-Volcanic,4,Zone-Volcanic,0,0,,Volcanic,0,interior,
 Feralas,Idlewind Lake,1,inherits,,,0,,0,0,,,0,,
@@ -565,10 +565,10 @@ Feralas,West Pillar,1,inherits,,,0,,0,0,,,0,,
 Feralas,Wildwind Lake,1,inherits,,,0,,0,0,,,0,,
 Feralas,Woodpaw Den,1,same as Forever,AI,Zone-Plaguelands,3,Zone-Plaguelands,0,0,,Plaguelands,0,interior,
 Feralas,Woodpaw Hills,1,inherits,,,0,,0,0,,,0,,
-Gates of Ahn'Qiraj,,1,same as Forever,,Zone-Desert,6,Zone-Desert,0,0,,,0,area,
+Gates of Ahn'Qiraj,,1,suggested,AI,Zone-Desert,6,Zone-Desert,0,3,battleforazeroth,,0,area,
 Gillijim's Isle,,0,inherits,,,0,,0,0,,,0,,
 Gilneas,,0,inherits,,,0,,0,0,,,0,,no retail area
-Gnomeregan,,90,suggested,AI,Zone-Gnomeragon,2,Zone-Gnomeragon,0,8,Zone 11.0 - Ringing Deeps - Industrial - General - Walk,,0,interior,
+Gnomeregan,,90,suggested,AI,Zone-Gnomeragon,2,Zone-Gnomeragon,0,25,Zone 11.0 - Ringing Deeps - Industrial - General - Walk; battleforazeroth,,0,interior,
 Half-Pint Tavern,,3002,inherits,,,0,,0,0,,,0,,no retail area
 Hall of Legends,,450,inherits,,,0,,0,0,,,0,,
 Hillsbrad Foothills,,0,suggested,AI,Zone-Forest,3,Zone-Forest,0,15,ZONE_80_StormsongValley_Walk; warcraft3,,0,area,no retail area
@@ -582,7 +582,7 @@ Hillsbrad Foothills,Hillsbrad Fields,0,Forever only,AI,Zone-Forest,3,,0,0,,Fores
 Hillsbrad Foothills,Nethander Stead,0,same as Forever,AI,Zone-Forest,3,Zone-Forest,0,0,,Forest,0,area,
 Hillsbrad Foothills,Purgation Isle,0,excluded,AI,Zone-CursedLand Felwood,2,Zone-HillsbradCursed,0,0,,Cursed Land,0,area,
 Hillsbrad Foothills,Southpoint Tower,0,same as Forever,AI,Zone-EvilForest,6,Zone-EvilForest,0,0,,Evil Forest,0,area,
-Hillsbrad Foothills,Southshore,0,suggested,AI,Zone-Forest,3,Zone-HillsbradCursed,0,1,warcraft3,Forest,0,area,
+Hillsbrad Foothills,Southshore,0,suggested,AI,Zone-Forest,3,Zone-HillsbradCursed,0,6,Zone-62-Alliance-Shipyard-Walk; warcraft3,Forest,0,area,
 Hillsbrad Foothills,Tarren Mill,0,official,Retail; AI,Zone-Undercity,3,Zone-TarrenMill,5,0,,Undercity,0,area,
 Hillsbrad Foothills,The Great Sea,0,inherits,,,0,,0,0,,,0,,
 Hillsbrad Foothills,Thoradin's Wall,0,inherits,,,0,,0,0,,,0,,
@@ -598,9 +598,9 @@ Ironforge,The Great Forge,0,official+suggested,Retail; AI,,0,Zone-IronforgeForge
 Ironforge,The High Seat,0,same as Forever,,Moment-KingsTheme,1,Moment-KingsTheme,0,0,,,0,interior,
 Ironforge,The Military Ward,0,official,Retail,,0,Zone-IronforgeDark,5,0,,,0,interior,
 Ironforge,The Stonefire Tavern,0,official,Retail,Zone-TavernAlliance,2,Zone-TavernDwarf,5,0,,,0,interior,
-Ironforge,Tinker Town,0,same as Forever,,Zone-TinkerTown Intro,1,Zone-TinkerTown Intro,0,0,,,0,interior,
+Ironforge,Tinker Town,0,suggested,AI,Zone-TinkerTown Intro,1,Zone-TinkerTown Intro,0,3,battleforazeroth,,0,interior,
 Island of Doctor Lapidis,,0,inherits,,,0,,0,0,,,0,,
-Karazhan Crypts,,2875,suggested,AI,,0,,0,7,Zone-70-Artif-KarazhanCatacomb-Walk,,0,,no retail area
+Karazhan Crypts,,2875,suggested,AI,,0,,0,11,Zone-60-Dungeon-SMBurialGrounds-CryptsoftheAncients; Zone-70-Artif-KarazhanCatacomb-Walk,,0,,no retail area
 Kul Tiras,,0,same as Forever,,Zone-Mountain,7,Zone-Mountain,0,0,,,0,area,
 Loch Modan,,0,official,Retail,Zone-Forest,3,Zone-LochModanAlt,10,0,,,0,area,
 Loch Modan,Algaz Gate,0,same as Forever,AI,Zone-Forest,3,Zone-Forest,0,0,,Forest,0,area,
@@ -619,9 +619,9 @@ Loch Modan,The Farstrider Lodge,0,same as Forever,AI,Zone-Forest,3,Zone-Forest,0
 Loch Modan,The Loch,0,official,Retail; AI,Zone-Forest,3,Zone-LochModanAlt,10,0,,Forest,0,area,
 Loch Modan,Thelsamar,0,same as Forever,AI,Zone-Forest,3,Zone-Forest,0,0,,Forest,0,area,
 Loch Modan,Valley of Kings,0,inherits,,,0,,0,0,,,0,,
-Lordamere Lake,,0,same as Forever,,Zone-EvilForest,6,Zone-EvilForest,0,0,,,0,area,
+Lordamere Lake,,0,suggested,AI,Zone-EvilForest,6,Zone-EvilForest,0,2,battleforazeroth,,0,area,
 Manor Mistmantle,,3109,inherits,,,0,,0,0,,,0,,no retail area
-Maraudon,,349,same as Forever,,Zone-BarrenDry,6,Zone-BarrenDry,0,0,,,0,area,
+Maraudon,,349,suggested,AI,Zone-BarrenDry,6,Zone-BarrenDry,0,4,draenor,,0,area,
 Molten Core,,409,suggested,AI,,0,,0,15,Zone-60-Dungeon-BlackRock-Foundry-BlackForge; Zone-60-Dungeon-BlackRock-Foundry-SlagWorks; Zone-FL-FirelandsGeneralWalk,,0,,
 Moonglade,,1,official+suggested,Retail; AI,Zone-DarkForest,4,Zone-Moonglade,4,12,ZONE_90_AW_Serene; Zone-70-Suramar-Forest-General-Walk; warcraft3,,0,area,
 Moonglade,Lake Elune'ara,1,inherits,,,0,,0,0,,,0,,
@@ -693,15 +693,15 @@ Old Hillsbrad Foothills,Tarren Mill,269,official,Retail,,0,Zone-TarrenMill,5,0,,
 Old Hillsbrad Foothills,Thoradin's Wall,269,inherits,,,0,,0,0,,,0,,
 Old Hillsbrad Foothills,Western Strand,269,inherits,,,0,,0,0,,,0,,
 Onyxia's Lair,,1,same as Forever,,Moment-Orc Barren,1,Moment-Orc Barren,0,0,,,0,area,
-Orgrimmar,,1,official+suggested,Retail; AI,Zone-BarrenDry,6,Zone-Orgrimmar,8,5,warcraft3,,0,area,
-Orgrimmar,Cleft of Shadow,1,suggested,AI,,0,,0,11,Zone-Orgrimmar_CleftofShadow; warcraft3,,0,,subzone added by suggestions.csv
-Orgrimmar,Grommash Hold,1,suggested,AI,,0,,0,13,Zone-Orgrimmar_GrommashHold; warcraft3,,0,,subzone added by suggestions.csv
+Orgrimmar,,1,official+suggested,Retail; AI,Zone-BarrenDry,6,Zone-Orgrimmar,8,8,draenor; warcraft3,,0,area,
+Orgrimmar,Cleft of Shadow,1,suggested,AI,,0,,0,12,Zone-Orgrimmar_CleftofShadow; draenor; warcraft3,,0,,subzone added by suggestions.csv
+Orgrimmar,Grommash Hold,1,suggested,AI,,0,,0,18,Zone-Orgrimmar_GrommashHold; draenor; warcraft3,,0,,subzone added by suggestions.csv
 Orgrimmar,Miwana's Longhouse,1,suggested,AI,Zone-BarrenDry,6,Zone-BarrenDry,0,1,warcraft3,Barren,0,interior,
-Orgrimmar,The Drag,1,suggested,AI,,0,,0,9,Zone-Orgrimmar_GoblinSlums; warcraft3,,0,,subzone added by suggestions.csv
-Orgrimmar,Valley of Honor,1,suggested,AI,,0,,0,8,Zone_83_AR_Vulpera_Orgrimmar_ValleyofHonor; warcraft3,,0,,subzone added by suggestions.csv
-Orgrimmar,Valley of Spirits,1,suggested,AI,,0,,0,9,Zone-Orgrimmar_ValleyOfSpirits; warcraft3,,0,,subzone added by suggestions.csv
-Orgrimmar,Valley of Strength,1,suggested,AI,,0,,0,12,Zone-Orgrimmar; warcraft3,,0,,subzone added by suggestions.csv
-Orgrimmar,Valley of Wisdom,1,suggested,AI,,0,,0,9,Zone-Orgrimmar_GrommashHold; warcraft3,,0,,subzone added by suggestions.csv
+Orgrimmar,The Drag,1,suggested,AI,,0,,0,11,Zone-Orgrimmar_GoblinSlums; draenor; warcraft3,,0,,subzone added by suggestions.csv
+Orgrimmar,Valley of Honor,1,suggested,AI,,0,,0,11,Zone_83_AR_Vulpera_Orgrimmar_ValleyofHonor; draenor; warcraft3,,0,,subzone added by suggestions.csv
+Orgrimmar,Valley of Spirits,1,suggested,AI,,0,,0,11,Zone-Orgrimmar_ValleyOfSpirits; draenor; warcraft3,,0,,subzone added by suggestions.csv
+Orgrimmar,Valley of Strength,1,suggested,AI,,0,,0,14,Zone-Orgrimmar; draenor; warcraft3,,0,,subzone added by suggestions.csv
+Orgrimmar,Valley of Wisdom,1,suggested,AI,,0,,0,12,Zone-Orgrimmar_GrommashHold; draenor; warcraft3,,0,,subzone added by suggestions.csv
 Outland,,150,inherits,,,0,,0,0,,,0,,
 Programmer Isle,,451,same as Forever,,Zone-EvilForest,6,Zone-EvilForest,0,0,,,0,area,
 Programmer Isle,Chunk Test,451,inherits,,,0,,0,0,,,0,,
@@ -711,10 +711,10 @@ Programmer Isle,Jeff NW Quadrant,451,inherits,,,0,,0,0,,,0,,
 Programmer Isle,Jeff SE Quadrant,451,inherits,,,0,,0,0,,,0,,
 Programmer Isle,Jeff SW Quadrant,451,inherits,,,0,,0,0,,,0,,
 Ragefire Chasm,,389,inherits,,,0,,0,0,,,0,,
-Razorfen Downs,,129,Forever only,,Zone-Desert,6,,0,0,,,0,interior,
+Razorfen Downs,,129,suggested,AI,Zone-Desert,6,,0,1,battleforazeroth,,0,interior,
 Razorfen Downs,The Bone Pile,129,same as Forever,,Zone-Bone Party,1,Zone-Bone Party,0,0,,,0,interior,
-Razorfen Kraul,,47,inherits,,,0,,0,0,,,0,,
-Redridge Mountains,,0,official+suggested,Retail; AI,Zone-Forest,3,Zone-RedridgeMountains,10,4,warcraft3,,0,area,no retail area
+Razorfen Kraul,,47,suggested,AI,,0,,0,1,battleforazeroth,,0,,
+Redridge Mountains,,0,official+suggested,Retail; AI,Zone-Forest,3,Zone-RedridgeMountains,10,7,battleforazeroth; warcraft3,,0,area,no retail area
 Redridge Mountains,Alther's Mill,0,official,Retail; AI,Zone-Forest,3,Zone-RedrigeBlackrock,4,0,,Forest,0,area,
 Redridge Mountains,Galardell Valley,0,same as Forever,AI,Zone-Plaguelands,3,Zone-Plaguelands,0,0,,Plaguelands,0,interior,
 Redridge Mountains,Lake Everstill,0,same as Forever,AI,Zone-Forest,3,Zone-Forest,0,0,,Forest,0,area,
@@ -774,7 +774,7 @@ Ruins of Gilneas,Northern Headlands,0,official,Retail,,0,Zone-GilneasAlt,8,0,,,0
 Ruins of Gilneas,Rutsak's Guard,0,inherits,,,0,,0,0,,,0,,
 Ruins of Gilneas,Tempest's Reach,0,official,Retail,,0,Zone-GilneasAlt,8,0,,,0,area,
 Ruins of Gilneas,The Blackwald,0,inherits,,,0,,0,0,,,0,,
-Ruins of Lordaeron,,2999,Forever only,,1.60 Dungeon - General - Undead,6,,0,0,,,0,area,no retail area
+Ruins of Lordaeron,,2999,suggested,AI,1.60 Dungeon - General - Undead,6,,0,3,battleforazeroth,,0,area,no retail area
 Ruins of Lordaeron,Canals,2999,same as Forever,AI,Zone-Undercity,3,Zone-Undercity,0,0,,Undercity,0,interior,
 Ruins of Lordaeron,King's Alley,2999,Forever only,,1.60 Dungeon - General - Undead,6,,0,0,,,0,area,no retail area
 Ruins of Lordaeron,Lordaeron Graveyard,2999,Forever only,,1.60 Dungeon - General - Undead,6,,0,0,,,0,area,no retail area
@@ -817,7 +817,7 @@ Shadow Hold,The Master's Glaive,2806,inherits,,,0,,0,0,,,0,,no retail area
 Shadow Hold,Twilight Shore,2806,inherits,,,0,,0,0,,,0,,no retail area
 Shadow Hold,Twilight Vale,2806,inherits,,,0,,0,0,,,0,,no retail area
 Shadow Hold,Wildbend River,2806,inherits,,,0,,0,0,,,0,,no retail area
-Shadowfang Keep,,33,same as Forever,,Zone-EvilForest,6,Zone-EvilForest,0,0,,,0,area,
+Shadowfang Keep,,33,suggested,AI,Zone-EvilForest,6,Zone-EvilForest,0,4,battleforazeroth,,0,area,
 Shark-Infested Waters,,0,inherits,,,0,,0,0,,,0,,no retail area
 Shen'dralas,,1,Forever only,,Zone-BoneWastesUni,4,,0,0,,,0,area,no retail area
 Shen'dralas,Bristleback Retreat,1,Forever only,,Zone-BoneWastesUni,4,,0,0,,,0,area,no retail area
@@ -898,35 +898,35 @@ Stonetalon Mountains,Windshear Mine,1,same as Forever,AI,Zone-Plaguelands,3,Zone
 Storm Cliffs,,2791,Forever only,,Moment-Orc Barren,1,,0,0,,,0,area,no retail area
 Stormr's Test Map,,3006,inherits,,,0,,0,0,,,0,,no retail area
 Stormwind City,,0,official+suggested,Retail; AI,Zone-Stormwind,8,Zone-Stormwind,2,4,warcraft3,,0,area,no retail area
-Stormwind City,Stormwind Harbor,0,official,Retail,,0,Zone-StormwindHarbor,2,0,,,0,area,
+Stormwind City,Stormwind Harbor,0,official+suggested,Retail; AI,,0,Zone-StormwindHarbor,2,7,Zone-62-Alliance-Shipyard-Walk; battleforazeroth,,0,area,
 Stormwind City,The Slaughtered Lamb,0,Forever only,AI,Zone-Haunted,1,,0,0,,Haunted,0,interior,
 Stormwind City,Valley of Heroes,0,official,Retail,Zone-Stormwind,8,Zone-Stormwind,2,0,,,0,area,no retail area
 Stormwind City,Wizard's Sanctum,0,same as Forever,,Zone-Magic,2,Zone-Magic,0,0,,,0,interior,
-Stranglethorn Vale,,0,suggested,AI,Zone-Jungle,6,,0,7,ZONE_80_Zuldazar_GeneralWalk,,0,area,no retail area
-Stranglethorn Vale,Bal'lal Ruins,0,official,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollA,5,0,,Jungle,0,area,
-Stranglethorn Vale,Balia'mah Ruins,0,official,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollB,6,0,,Jungle,0,area,
+Stranglethorn Vale,,0,suggested,AI,Zone-Jungle,6,,0,14,ZONE_80_Zuldazar_GeneralWalk; battleforazeroth,,0,area,no retail area
+Stranglethorn Vale,Bal'lal Ruins,0,official+suggested,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollA,5,11,battleforazeroth,Jungle,0,area,
+Stranglethorn Vale,Balia'mah Ruins,0,official+suggested,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollB,6,11,battleforazeroth,Jungle,0,area,
 Stranglethorn Vale,Battle Ring,0,inherits,,,0,,0,0,,,0,,
 Stranglethorn Vale,Blackwater Cove,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
 Stranglethorn Vale,Bloodsail Compound,0,inherits,,,0,,0,0,,,0,,area ID now means Hardwrench Hideaway in retail: not used
-Stranglethorn Vale,Booty Bay,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
+Stranglethorn Vale,Booty Bay,0,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,20,battleforazeroth; cataclysm,Jungle,0,area,
 Stranglethorn Vale,Crystalvein Mine,0,same as Forever,AI,Zone-Soggy,5,Zone-Soggy,0,0,,Swamp,0,interior,
-Stranglethorn Vale,Grom'gol Base Camp,0,official+suggested,Retail; AI,Zone-Crossroads,5,Zone-NorthStranglethornA,4,1,warcraft3,Horde Outpost,0,area,
+Stranglethorn Vale,Grom'gol Base Camp,0,official+suggested,Retail; AI,Zone-Crossroads,5,Zone-NorthStranglethornA,4,4,draenor; warcraft3,Horde Outpost,0,area,
 Stranglethorn Vale,Gurubashi Arena,0,official,Retail,,0,Zone-CapeStranglethornA,4,0,,,0,area,
 Stranglethorn Vale,Jaguero Isle,0,inherits,,,0,,0,0,,,0,,
 Stranglethorn Vale,Janeiro's Point,0,inherits,,,0,,0,0,,,0,,
-Stranglethorn Vale,Kal'ai Ruins,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
-Stranglethorn Vale,Kurzen's Compound,0,official,Retail; AI,Zone-Jungle,6,Zone-NorthStranglethornA,4,0,,Jungle,0,area,
-Stranglethorn Vale,Lake Nazferiti,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
+Stranglethorn Vale,Kal'ai Ruins,0,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,11,battleforazeroth,Jungle,0,area,
+Stranglethorn Vale,Kurzen's Compound,0,official+suggested,Retail; AI,Zone-Jungle,6,Zone-NorthStranglethornA,4,11,battleforazeroth,Jungle,0,area,
+Stranglethorn Vale,Lake Nazferiti,0,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,11,battleforazeroth,Jungle,0,area,
 Stranglethorn Vale,Mistvale Valley,0,official,Retail,,0,Zone-CapeStranglethornA,4,0,,,0,area,
-Stranglethorn Vale,Mizjah Ruins,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
+Stranglethorn Vale,Mizjah Ruins,0,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,11,battleforazeroth,Jungle,0,area,
 Stranglethorn Vale,Mosh'Ogg Ogre Mound,0,official,Retail; AI,Zone-Jungle,6,Zone-StranglethornOgre,3,0,,Jungle,0,area,
 Stranglethorn Vale,Nek'mani Wellspring,0,inherits,,,0,,0,0,,,0,,
-Stranglethorn Vale,Nesingwary's Expedition,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
-Stranglethorn Vale,Rebel Camp,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
+Stranglethorn Vale,Nesingwary's Expedition,0,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,11,battleforazeroth,Jungle,0,area,
+Stranglethorn Vale,Rebel Camp,0,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,11,battleforazeroth,Jungle,0,area,
 Stranglethorn Vale,Ruins of Aboraz,0,official,Retail,,0,Zone-StranglethornTrollA,5,0,,,0,area,
-Stranglethorn Vale,Ruins of Jubuwal,0,official,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollB,6,0,,Jungle,0,area,
-Stranglethorn Vale,Ruins of Zul'Kunda,0,official,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollB,6,0,,Jungle,0,area,
-Stranglethorn Vale,Ruins of Zul'Mamwe,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
+Stranglethorn Vale,Ruins of Jubuwal,0,official+suggested,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollB,6,11,battleforazeroth,Jungle,0,area,
+Stranglethorn Vale,Ruins of Zul'Kunda,0,official+suggested,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollB,6,11,battleforazeroth,Jungle,0,area,
+Stranglethorn Vale,Ruins of Zul'Mamwe,0,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,11,battleforazeroth,Jungle,0,area,
 Stranglethorn Vale,Shell Beach,0,inherits,,,0,,0,0,,,0,,
 Stranglethorn Vale,South Seas,0,inherits,,,0,,0,0,,,0,,
 Stranglethorn Vale,Southern Savage Coast,0,inherits,,,0,,0,0,,,0,,
@@ -938,20 +938,20 @@ Stranglethorn Vale,The Crystal Shore,0,inherits,,,0,,0,0,,,0,,
 Stranglethorn Vale,The Damsel's Luck,0,inherits,,,0,,0,0,,,0,,
 Stranglethorn Vale,The Great Sea,0,inherits,,,0,,0,0,,,0,,
 Stranglethorn Vale,The Riptide,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,interior,
-Stranglethorn Vale,The Savage Coast,0,official,Retail; AI,Zone-Jungle,6,Zone-CapeStranglethornA,4,0,,Jungle,0,area,
-Stranglethorn Vale,The Stockpile,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
+Stranglethorn Vale,The Savage Coast,0,official+suggested,Retail; AI,Zone-Jungle,6,Zone-CapeStranglethornA,4,11,battleforazeroth,Jungle,0,area,
+Stranglethorn Vale,The Stockpile,0,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,11,battleforazeroth,Jungle,0,area,
 Stranglethorn Vale,The Vile Reef,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
-Stranglethorn Vale,Tkashi Ruins,0,official,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollA,5,0,,Jungle,0,area,
+Stranglethorn Vale,Tkashi Ruins,0,official+suggested,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollA,5,11,battleforazeroth,Jungle,0,area,
 Stranglethorn Vale,Venture Co. Base Camp,0,inherits,,,0,,0,0,,,0,,
-Stranglethorn Vale,Venture Co. Operations Center,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,interior,
-Stranglethorn Vale,Wild Shore,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
-Stranglethorn Vale,Yojamba Isle,0,same as Forever,,Moment - ZulGurub,1,Moment - ZulGurub,0,0,,,0,area,
-Stranglethorn Vale,Ziata'jai Ruins,0,official,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollA,5,0,,Jungle,0,area,
-Stranglethorn Vale,Zul'Gurub,0,official+suggested,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollB,6,6,ZONE_80_Zuldazar_Atal'Dazar,Jungle,0,area,no retail area
-Stranglethorn Vale,Zuuldaia Ruins,0,official,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollB,6,0,,Jungle,0,area,
+Stranglethorn Vale,Venture Co. Operations Center,0,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,2,battleforazeroth,Jungle,0,interior,
+Stranglethorn Vale,Wild Shore,0,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,1,battleforazeroth,Jungle,0,area,
+Stranglethorn Vale,Yojamba Isle,0,suggested,AI,Moment - ZulGurub,1,Moment - ZulGurub,0,4,battleforazeroth,,0,area,
+Stranglethorn Vale,Ziata'jai Ruins,0,official+suggested,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollA,5,11,battleforazeroth,Jungle,0,area,
+Stranglethorn Vale,Zul'Gurub,0,official+suggested,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollB,6,28,ZONE_80_Zuldazar_Atal'Dazar; battleforazeroth,Jungle,0,area,no retail area
+Stranglethorn Vale,Zuuldaia Ruins,0,official+suggested,Retail; AI,Zone-Jungle,6,Zone-StranglethornTrollB,6,11,battleforazeroth,Jungle,0,area,
 Stratholme,,329,suggested,AI,Zone-Undercity,3,Zone-Undercity,0,19,Zone-Stratholme; Zone-StratholmePastGeneralWalk; Zone-StratholmePastIndoorsWalk; Zone-StratholmePastOutdoorsWalk; Zone-StratholmePastPortal; warcraft3,,0,interior,
 Sunken Temple,,109,inherits,,,0,,0,0,,,0,,
-Swamp of Sorrows,,0,suggested,AI,Zone-Soggy Swamp,3,Zone-Soggy Swamp,0,4,ZONE_80_Nazmir_GeneralWalk,,0,area,no retail area
+Swamp of Sorrows,,0,suggested,AI,Zone-Soggy Swamp,3,Zone-Soggy Swamp,0,9,ZONE_80_Nazmir_GeneralWalk; Zone-60-Gorgrond-CrimsonFen,,0,area,no retail area
 Swamp of Sorrows,Draenil'dur Village,0,inherits,,,0,,0,0,,,0,,
 Swamp of Sorrows,Fallow Sanctuary,0,inherits,,,0,,0,0,,,0,,
 Swamp of Sorrows,Itharius's Cave,0,same as Forever,AI,Zone-Plaguelands,3,Zone-Plaguelands,0,0,,Plaguelands,0,interior,area ID now means Purespring Cavern in retail: not used
@@ -963,7 +963,7 @@ Swamp of Sorrows,Sorrowmurk,0,inherits,,,0,,0,0,,,0,,
 Swamp of Sorrows,Splinterspear Junction,0,inherits,,,0,,0,0,,,0,,no retail area
 Swamp of Sorrows,Stagalbog,0,inherits,,,0,,0,0,,,0,,
 Swamp of Sorrows,Stagalbog Cave,0,same as Forever,AI,Zone_Evil Forest Night,3,Zone_Evil Forest Night,0,0,,Night Forest,0,interior,
-Swamp of Sorrows,Stonard,0,suggested,AI,Zone-Soggy Swamp,3,Zone-Soggy Swamp,0,5,ZONE_80_Nazmir_GeneralWalk; warcraft3,,0,,adds to its zone's music
+Swamp of Sorrows,Stonard,0,suggested,AI,Zone-Soggy Swamp,3,Zone-Soggy Swamp,0,11,ZONE_80_Nazmir_GeneralWalk; Zone-60-Gorgrond-CrimsonFen; draenor; warcraft3,,0,,adds to its zone's music
 Swamp of Sorrows,The Forbidding Sea,0,inherits,,,0,,0,0,,,0,,
 Swamp of Sorrows,The Harborage,0,official,Retail,,0,Zone-TheHarborage,2,0,,,0,area,
 Swamp of Sorrows,The Shifting Mire,0,inherits,,,0,,0,0,,,0,,
@@ -973,7 +973,7 @@ Tanaris,Broken Pillar,1,inherits,,,0,,0,0,,,0,,
 Tanaris,Caverns of Time,1,official,Retail,,0,Zone-CavernsofTimeWalk,9,0,,,0,interior,
 Tanaris,Dunemaul Compound,1,official,Retail,,0,Zone-TanarisOgre,3,0,,,0,area,
 Tanaris,Eastmoon Ruins,1,inherits,,,0,,0,0,,,0,,
-Tanaris,Gadgetzan,1,official,Retail,,0,Zone-Gadgetzan,8,0,,,0,area,
+Tanaris,Gadgetzan,1,official+suggested,Retail; AI,,0,Zone-Gadgetzan,8,2,cataclysm,,0,area,
 Tanaris,Gunstan's Post,1,inherits,,,0,,0,0,,,0,,
 Tanaris,Land's End Beach,1,inherits,,,0,,0,0,,,0,,
 Tanaris,Lost Rigger Cove,1,inherits,,,0,,0,0,,,0,,
@@ -983,7 +983,7 @@ Tanaris,Sandsorrow Watch,1,official,Retail,,0,Zone-TanarisTrollB,5,0,,,0,area,
 Tanaris,South Seas,1,inherits,,,0,,0,0,,,0,,
 Tanaris,Southbreak Shore,1,inherits,,,0,,0,0,,,0,,
 Tanaris,Southmoon Ruins,1,inherits,,,0,,0,0,,,0,,
-Tanaris,Steamwheedle Port,1,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
+Tanaris,Steamwheedle Port,1,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,3,battleforazeroth; cataclysm,Jungle,0,area,
 Tanaris,The Gaping Chasm,1,official,Retail,,0,Zone-TanarisBugs,3,0,,,0,area,
 Tanaris,The Noxious Lair,1,official,Retail,,0,Zone-TanarisBugs,3,0,,,0,area,
 Tanaris,The Rumble Cage,1,inherits,,,0,,0,0,,,0,,
@@ -994,7 +994,7 @@ Tanaris,Waterspring Field,1,inherits,,,0,,0,0,,,0,,
 Tanaris,Wavestrider Beach,1,inherits,,,0,,0,0,,,0,,
 Tanaris,Zalashji's Den,1,inherits,,,0,,0,0,,,0,,
 Tanaris,Zul'Farrak,1,official,Retail; AI,Zone-Desert,6,Zone-TanarisTrollA,6,0,,Desert,0,area,
-Teldrassil,,1,suggested,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,7,ZONE_90_AW_Serene; warcraft3,,0,area,
+Teldrassil,,1,suggested,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,9,ZONE_90_AW_Serene; battleforazeroth; warcraft3,,0,area,
 Teldrassil,Aldrassil,1,suggested,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,1,warcraft3,Enchanted Forest,0,area,
 Teldrassil,Ban'ethil Barrow Den,1,official,Retail; AI,Zone-EnchantedForest,5,Zone-BanethilBarrowDen,5,0,,Enchanted Forest,0,area,
 Teldrassil,Ban'ethil Hollow,1,same as Forever,AI,Zone-Mystery,10,Zone-Mystery,0,0,,Mystery,0,interior,
@@ -1003,7 +1003,7 @@ Teldrassil,Fel Rock,1,same as Forever,AI,Zone-EnchantedForest,5,Zone-EnchantedFo
 Teldrassil,Gnarlpine Hold,1,inherits,,,0,,0,0,,,0,,
 Teldrassil,Lake Al'Ameth,1,same as Forever,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,0,,Enchanted Forest,0,area,
 Teldrassil,Pools of Arlithrien,1,same as Forever,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,0,,Enchanted Forest,0,area,
-Teldrassil,Rut'theran Village,1,suggested,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,8,ZONE_90_AW_Serene; warcraft3,,0,,adds to its zone's music
+Teldrassil,Rut'theran Village,1,suggested,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,10,ZONE_90_AW_Serene; battleforazeroth; warcraft3,,0,,adds to its zone's music
 Teldrassil,Shadowglen,1,suggested,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,1,warcraft3,Enchanted Forest,0,area,
 Teldrassil,Shadowthread Cave,1,same as Forever,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,0,,Enchanted Forest,0,area,
 Teldrassil,Starbreeze Village,1,suggested,AI,Zone-EnchantedForest,5,Zone-EnchantedForest,0,1,warcraft3,Enchanted Forest,0,area,
@@ -1014,7 +1014,7 @@ Teldrassil,Wellspring Lake,1,inherits,,,0,,0,0,,,0,,
 Teldrassil,Wellspring River,1,inherits,,,0,,0,0,,,0,,
 Temple of Ahn'Qiraj,,531,inherits,,,0,,0,0,,,0,,no retail area
 Test Dungeon,,13,inherits,,,0,,0,0,,,0,,no retail area
-Thandol Span,,0,same as Forever,,Zone-Jungle,6,Zone-Jungle,0,0,,,0,area,
+Thandol Span,,0,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,2,battleforazeroth,,0,area,
 The Barrens,,1,official+suggested,Retail; AI,Zone-BarrenDry,6,Zone-NorthBarrens,8,6,Zone 100 Ohnahran Plains - Plains - Plains; warcraft3,,0,area,
 The Barrens,Agama'gor,1,inherits,,,0,,0,0,,,0,,
 The Barrens,Bael Modan,1,same as Forever,AI,Zone-BarrenDry,6,Zone-BarrenDry,0,0,,Barren,0,area,
@@ -1035,7 +1035,7 @@ The Barrens,Lushwater Oasis,1,official,Retail; AI,Zone-Jungle,6,Zone-NorthBarren
 The Barrens,Mor'shan Base Camp,1,official+suggested,Retail; AI,,0,Zone-NorthBarrensOrcs,3,1,warcraft3,,0,area,
 The Barrens,Northwatch Hold,1,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,1,warcraft3,Jungle,0,area,
 The Barrens,Raptor Grounds,1,inherits,,,0,,0,0,,,0,,
-The Barrens,Ratchet,1,official,Retail; AI,Zone-Jungle,6,Zone-NorthBarrensGreen,4,0,,Jungle,0,area,
+The Barrens,Ratchet,1,official+suggested,Retail; AI,Zone-Jungle,6,Zone-NorthBarrensGreen,4,4,battleforazeroth; cataclysm,Jungle,0,area,
 The Barrens,Razorfen Downs,1,same as Forever,AI,Zone-Desert,6,Zone-Desert,0,0,,Desert,0,area,
 The Barrens,Razorfen Kraul,1,inherits,,,0,,0,0,,,0,,
 The Barrens,Shrine of the Fallen Warrior,1,inherits,,,0,,0,0,,,0,,
@@ -1076,7 +1076,7 @@ The Hinterlands,Lake Mereldar,2832,inherits,,,0,,0,0,,,0,,no retail area
 The Hinterlands,Martsirt,0,inherits,,,0,,0,0,,,0,,no retail area
 The Hinterlands,Plaguemist Ravine,0,inherits,,,0,,0,0,,,0,,
 The Hinterlands,Quel'Danil Lodge,0,official,Retail; AI,Zone-Forest,3,Zone-HinterlandsNightElf,4,0,,Forest,0,area,
-The Hinterlands,Revantusk Village,0,official,Retail,,0,Zone-HinterlandsTrollA,6,0,,,0,area,
+The Hinterlands,Revantusk Village,0,official+suggested,Retail; AI,,0,Zone-HinterlandsTrollA,6,2,battleforazeroth,,0,area,
 The Hinterlands,Scarlet Base Camp,2832,inherits,,,0,,0,0,,,0,,no retail area
 The Hinterlands,Seradane,0,official,Retail; AI,Zone-Darnassus,3,Zone-HinterlandsMystical,4,0,,Night Elf,0,area,no retail area
 The Hinterlands,Shadra'Alor,0,official,Retail; AI,Zone-Jungle,6,Zone-HinterlandsTrollA,6,0,,Jungle,0,area,
@@ -1094,7 +1094,7 @@ The Hinterlands,Zun'watha,0,official,Retail; AI,Zone-Forest,3,Zone-HinterlandsTr
 The Scarab Dais,,2902,inherits,,,0,,0,0,,,0,,no retail area
 The Stockade,,34,inherits,,,0,,0,0,,,0,,
 The Tainted Scar,,2789,Forever only,,Moment-Orc Barren,1,,0,0,,,0,area,no retail area
-The Temple of Atal'Hakkar,,0,official,Retail,Zone-Jungle,6,Zone-TempleofAtalHakkar,6,0,,,0,area,
+The Temple of Atal'Hakkar,,0,official+suggested,Retail; AI,Zone-Jungle,6,Zone-TempleofAtalHakkar,6,3,battleforazeroth,,0,area,
 The Temple of Atal'Hakkar,Chamber of the Dreamer,0,same as Forever,,Moment-Battle05,1,Moment-Battle05,0,0,,,0,interior,
 The Temple of Atal'Hakkar,Lair of the Chosen,0,same as Forever,,Moment-Battle02,1,Moment-Battle02,0,0,,,0,interior,
 The Temple of Atal'Hakkar,The Pit of Sacrifice,0,same as Forever,,Moment-Battle06,1,Moment-Battle06,0,0,,,0,interior,
@@ -1187,21 +1187,21 @@ Undercity,Sewers,0,same as Forever,AI,Zone-Undercity,3,Zone-Undercity,0,0,,Under
 Undercity,The Apothecarium,0,official,Retail; AI,Zone-Undercity,3,Zone-UndercityAlt,3,0,,Undercity,0,interior,
 Undercity,Trade Quarter,0,official,Retail; AI,Zone-Undercity,3,Zone-UndercityAlt,3,0,,Undercity,0,interior,
 Undercity,War Quarter,0,same as Forever,AI,Zone-Undercity,3,Zone-Undercity,0,0,,Undercity,0,interior,
-Wailing Caverns,,43,official,Retail,,0,Zone-TheWailingCaverns,4,0,,,0,area,
+Wailing Caverns,,43,official+suggested,Retail; AI,,0,Zone-TheWailingCaverns,4,4,draenor,,0,area,
 Wailing Caverns,Cavern of Mists,43,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,interior,
 Wailing Caverns,The Wailing Caverns,43,same as Forever,AI,Zone-Plaguelands,3,Zone-Plaguelands,0,0,,Plaguelands,0,interior,
-Warsong Gulch,,489,official,Retail,PVP_BAttleGrounds,5,PVP_BattleGrounds,5,0,,,0,area,no retail area
-Warsong Gulch,Silverwing Hold,489,official,Retail,,0,PVP_BattleGrounds,10,0,,,0,interior,no retail area
-Warsong Gulch,Warsong Lumber Mill,489,official,Retail,,0,PVP_BattleGrounds,10,0,,,0,interior,no retail area
+Warsong Gulch,,489,official+suggested,Retail; AI,PVP_BAttleGrounds,5,PVP_BattleGrounds,5,42,battleforazeroth; draenor; zonemusic/lakewintergrasp,,0,area,no retail area
+Warsong Gulch,Silverwing Hold,489,official+suggested,Retail; AI,,0,PVP_BattleGrounds,10,10,draenor,,0,interior,no retail area
+Warsong Gulch,Warsong Lumber Mill,489,official+suggested,Retail; AI,,0,PVP_BattleGrounds,10,11,draenor,,0,interior,no retail area
 Western Plaguelands,,0,official+suggested,Retail; AI,Zone-Plaguelands,3,Zone-Wplaguelands,10,14,ZONE_90_MX_Maldraxxus_GeneralWalk; warcraft3,,0,area,
 Western Plaguelands,Caer Darrow,0,official,Retail,,0,Zone-WestPlaguelandsCursed,4,0,,,0,area,
-Western Plaguelands,Chillwind Camp,0,official+suggested,Retail; AI,Zone-Plaguelands,3,Zone-Wplaguelands,10,15,ZONE_90_MX_Maldraxxus_GeneralWalk; warcraft3,,0,,adds to its zone's music
+Western Plaguelands,Chillwind Camp,0,official+suggested,Retail; AI,Zone-Plaguelands,3,Zone-Wplaguelands,10,17,ZONE_90_MX_Maldraxxus_GeneralWalk; draenor; warcraft3,,0,,adds to its zone's music
 Western Plaguelands,Crypt,0,same as Forever,AI,Zone-Haunted,1,Zone-Haunted,0,0,,Haunted,0,interior,
 Western Plaguelands,Dalson's Tears,0,same as Forever,AI,Zone-Volcanic,4,Zone-Volcanic,0,0,,Volcanic,0,area,
 Western Plaguelands,Darrowmere Lake,0,official,Retail,,0,Zone-WestPlaguelandsCursed,4,0,,,0,area,
 Western Plaguelands,Felstone Field,0,same as Forever,AI,Zone-Volcanic,4,Zone-Volcanic,0,0,,Volcanic,0,area,
 Western Plaguelands,Gahrron's Withering,0,same as Forever,AI,Zone-Volcanic,4,Zone-Volcanic,0,0,,Volcanic,0,area,
-Western Plaguelands,Hearthglen,0,suggested,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,1,warcraft3,Cursed Land,0,interior,
+Western Plaguelands,Hearthglen,0,suggested,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,3,battleforazeroth; warcraft3,Cursed Land,0,interior,
 Western Plaguelands,Mardenholde Keep,0,same as Forever,AI,Zone-CursedLand Felwood,2,Zone-CursedLand Felwood,0,0,,Cursed Land,0,area,
 Western Plaguelands,Northridge Lumber Camp,0,inherits,,,0,,0,0,,,0,,
 Western Plaguelands,Ruins of Andorhal,0,same as Forever,AI,Zone-Haunted,1,Zone-Haunted,0,0,,Haunted,0,area,
@@ -1220,7 +1220,7 @@ Westfall,Dragonflayer Pens,0,official,Retail,,0,Zone-UtgardeGeneralWalkA,5,0,,,0
 Westfall,Furlbrow's Pumpkin Farm,0,official,Retail; AI,Zone-Plains,4,Zone-WestfallB,2,0,,Plains,0,area,
 Westfall,Furnace of Hate,0,official,Retail,,0,Zone-UtgardeGeneralWalkF,4,0,,,0,interior,
 Westfall,Gold Coast Quarry,0,same as Forever,AI,Zone-Plains,4,Zone-Plains,0,0,,Plains,0,area,
-Westfall,Jangolode Mine,0,same as Forever,AI,Zone-Plains,4,Zone-Plains,0,0,,Plains,0,area,
+Westfall,Jangolode Mine,0,suggested,AI,Zone-Plains,4,Zone-Plains,0,2,draenor,Plains,0,area,
 Westfall,Lighthouse,0,same as Forever,AI,Zone-BarrenDry,6,Zone-BarrenDry,0,0,,Barren,0,area,
 Westfall,Longshore,0,same as Forever,AI,Zone-Plains,4,Zone-Plains,0,0,,Plains,0,area,
 Westfall,Moonbrook,0,same as Forever,AI,Zone-Plains,4,Zone-Plains,0,0,,Plains,0,area,
@@ -1239,7 +1239,7 @@ Westfall,The Jansen Stead,0,official,Retail,,0,Zone-WestfallB,2,0,,,0,area,
 Westfall,The Molsen Farm,0,inherits,,,0,,0,0,,,0,,
 Westfall,Tyr's Terrace,0,official,Retail,,0,Zone-UtgardeGeneralWalkA,5,0,,,0,interior,
 Westfall,Westfall Lighthouse,0,same as Forever,AI,Zone-Plains,4,Zone-Plains,0,0,,Plains,0,area,
-Wetlands,,0,official,Retail,Zone-Soggy,5,Zone-Wetlands,8,0,,,0,area,
+Wetlands,,0,official+suggested,Retail; AI,Zone-Soggy,5,Zone-Wetlands,8,4,battleforazeroth,,0,area,
 Wetlands,Angerfang Encampment,0,official,Retail,,0,Zone-WetlandsOrcs,6,0,,,0,area,
 Wetlands,Baradin Bay,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,area,
 Wetlands,Black Channel Marsh,0,inherits,,,0,,0,0,,,0,,
@@ -1255,7 +1255,7 @@ Wetlands,Grim Batol,0,excluded,,,0,Zone-GrimBatol,0,0,,,0,area,
 Wetlands,Ironbeard's Tomb,0,same as Forever,AI,Zone-Haunted,1,Zone-Haunted,0,0,,Haunted,0,interior,
 Wetlands,Lion's Pride Inn,0,Forever only,,Zone-TavernAlliance,2,,0,0,,,0,interior,
 Wetlands,Menethil Bay,0,inherits,,,0,,0,0,,,0,,
-Wetlands,Menethil Harbor,0,official+suggested,Retail; AI,Zone-DarkForest,4,Zone-WetlandsHuman,4,7,ZONE_80_TiragardeSound_Harbormaster; warcraft3,Dark Forest,0,area,
+Wetlands,Menethil Harbor,0,official+suggested,Retail; AI,Zone-DarkForest,4,Zone-WetlandsHuman,4,12,ZONE_80_TiragardeSound_Harbormaster; Zone-62-Alliance-Shipyard-Walk; warcraft3,Dark Forest,0,area,
 Wetlands,Menethil Keep,0,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,interior,
 Wetlands,Mosshide Fen,0,inherits,,,0,,0,0,,,0,,
 Wetlands,Raptor Ridge,0,same as Forever,AI,Zone-Soggy,5,Zone-Soggy,0,0,,Swamp,0,interior,
@@ -1272,9 +1272,9 @@ Wetlands,Whelgar's Excavation Site,0,same as Forever,AI,Zone-DarkForest,4,Zone-D
 Whelgar's Excavation Site,,0,official,Retail,,0,Zone-DarkForest,4,0,,,0,area,
 Winterspring,,1,official+suggested,Retail; AI,Zone-Mountain,7,Zone-Winterspring,5,13,Zone 100 AzureSpan - Frost; Zone 100 AzureSpan - Tundra; warcraft3,,0,area,
 Winterspring,Ban'Thallow Barrow Den,1,same as Forever,AI,Zone-EvilForest,6,Zone-EvilForest,0,0,,Evil Forest,0,interior,
-Winterspring,Darkwhisper Gorge,1,official,Retail; AI,Zone-Plaguelands,3,Zone-HyjalTwilight,13,0,,Plaguelands,0,area,
+Winterspring,Darkwhisper Gorge,1,official+suggested,Retail; AI,Zone-Plaguelands,3,Zone-HyjalTwilight,13,6,Zone-62-HFC-Archimonde-Walk,Plaguelands,0,area,
 Winterspring,Dun Mandarr,1,inherits,,,0,,0,0,,,0,,
-Winterspring,Everlook,1,official,Retail,Zone-Gnomeragon,2,Zone-WinterspringGoblin,2,0,,,0,area,
+Winterspring,Everlook,1,official+suggested,Retail; AI,Zone-Gnomeragon,2,Zone-WinterspringGoblin,2,2,cataclysm,,0,area,
 Winterspring,Frostfire Hot Springs,1,inherits,,,0,,0,0,,,0,,
 Winterspring,Frostsaber Rock,1,inherits,,,0,,0,0,,,0,,
 Winterspring,Frostwhisper Gorge,1,official,Retail,,0,Zone-WinterspringHaunted,2,0,,,0,area,
@@ -1318,15 +1318,15 @@ Zephras Isle,Windfield Orchard,2991,Forever only,,MUS_C60_Zephras_GustberryLowla
 Zephras Isle,Windsong Lake,2991,Forever only,,MUS_C60_Zephras_Shendar,4,,0,0,,,0,area,no retail area
 Zephras Isle,Windsong Standing Stones,2991,Forever only,,MUS_C60_Zephras_Shendar,4,,0,0,,,0,area,no retail area
 Zul'Farrak,,209,official,Retail,Zone-Desert,6,Zone-TanarisTrollA,6,0,,,0,area,
-Zul'Gurub,,309,official,Retail,Zone-Jungle,6,Zone-ZandalariTroll,10,0,,,0,area,
+Zul'Gurub,,309,official+suggested,Retail; AI,Zone-Jungle,6,Zone-ZandalariTroll,10,26,battleforazeroth,,0,area,
 Zul'Gurub,Altar of Hir'eek,309,inherits,,,0,,0,0,,,0,,area ID now means Mandokir's Domain in retail: not used
-Zul'Gurub,Altar of the Blood God,309,same as Forever,AI,Zone-Jungle,6,Zone-Jungle,0,0,,Jungle,0,interior,area ID now means The Devil's Terrace in retail: not used
+Zul'Gurub,Altar of the Blood God,309,suggested,AI,Zone-Jungle,6,Zone-Jungle,0,26,battleforazeroth,Jungle,0,interior,area ID now means The Devil's Terrace in retail: not used
 Zul'Gurub,Edge of Madness,309,official,Retail,,0,zone-thecacheofmadness,10,0,,,0,area,
 Zul'Gurub,Hakkari Grounds,309,inherits,,,0,,0,0,,,0,,area ID now means Altar of the Blood God in retail: not used
 Zul'Gurub,Naze of Shirvallah,309,inherits,,,0,,0,0,,,0,,no retail area
 Zul'Gurub,Pagle's Pointe,309,inherits,,,0,,0,0,,,0,,no retail area
 Zul'Gurub,Shadra'zaar,309,inherits,,,0,,0,0,,,0,,no retail area
 Zul'Gurub,Temple of Bethekk,309,official,Retail,,0,zone-templeofbethekk,10,0,,,0,area,
-Zul'Gurub,The Bloodfire Pit,309,Forever only,,Moment - ZulGurub,1,,0,0,,,0,area,no retail area
+Zul'Gurub,The Bloodfire Pit,309,suggested,AI,Moment - ZulGurub,1,,0,26,battleforazeroth,,0,area,no retail area
 Zul'Gurub,The Coil,309,official,Retail,,0,zone-thecoil,10,0,,,0,area,
 Zul'Gurub,Zanza's Rise,309,inherits,,,0,,0,0,,,0,,no retail area
