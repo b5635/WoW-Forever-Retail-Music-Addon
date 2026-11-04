@@ -14,6 +14,7 @@ Source of truth is `mapping/*.csv`. `Data/Data.lua` is generated, so never edit 
 | A retail set in a place | `suggestions.csv` | `Ashenvale,,Val.?sharah.*(Walk\|General),1,Val'sharah's forests` |
 | Specific files from `music/` | `suggestions.csv` | `Stormwind City,,file:^warcraft3/wc3_frostmourne\.,1,Warcraft 3 human music` |
 | Retail music for a shared-track group | `categories.csv` | `Mystery,retail_set,^Zone-50-Cave-GenericWalk$,1,generic caves` |
+| Specific files for a shared-track group | `categories.csv` | `Dark Forest,file,^battleforazeroth/mus_81_islands_darkforest_a\.mp3$,1,Havenswood's dark woods` |
 | A track to stop playing in one place or category | `unchecked.csv` | `category,Jungle,citymusic/stormwind/stormwind01-moment.mp3,"reason"` |
 | A set, track or place left out everywhere | `overrides.csv` | `exclude_set`, `exclude_track`, `exclude_place`, `no_category` |
 
@@ -41,6 +42,10 @@ kept and visible, so don't delete rows that carry a track they might want back.
 - Zones never belong to a category, and subzones need their own Forever set to join one.
 - Interiors come from `WMOAreaTable`. A new interior name can be mapped, but whether the game reports that
   name there can only be confirmed in game with `/rm`.
+- **Sprinkle for variety.** When a set fits several places, don't give every place the whole set. Split its
+  tracks across them with one fixed `file:` row per track or small group: 4 tracks and 4 places means 1 track
+  each. With fewer places than tracks, each place gets more, so as many tracks as make sense get used. Use a
+  whole-set row only when the set fits just one place.
 - Respect faction and race fit. Undead places get undead music, not human. Use the album's own labels where
   it has them (Lordaeron Fall and Frostmourne are labeled Alliance).
 - "Random" picks are written out as fixed rows so they don't reshuffle on every rebuild.

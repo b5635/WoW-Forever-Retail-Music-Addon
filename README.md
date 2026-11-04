@@ -6,12 +6,29 @@ there's nothing to add, the game plays its music as usual.
 Type `/rm` in game for what's playing, `/rm help` for the commands. The settings are under
 Options > AddOns > Retail Music, or `/rm options`.
 
-A subzone with music of its own plays only that, as in the game; one with none plays its
-zone's. "Subzones also play zone music" in the settings mixes the zone's in as well.
+A subzone with no music of its own plays its zone's. One with music of its own depends on two
+settings, both also in the tester:
+
+- "Subzones without a category play zone music" (`/rm uncategorized`, on by default): a subzone
+  outside any category keeps its own lists and takes the zone's for the kinds it lacks (retail or
+  Forever).
+- "Subzones also play zone music" (`/rm zonemusic`, off by default): the same for every subzone,
+  including those in a category.
+
+With both off, it plays only its own, as in the game. A subzone's own list of a kind still replaces
+the zone's list of that kind.
 
 Retail's tracks play from the game's `_forever_\sound\music` folder, not from the addon's, so
 the addon needs that folder in place. Restart the game after adding files to it: `/reload`
 doesn't find new files.
+
+## Reporting music that doesn't play
+
+The addon quietly records each zone or subzone name it has no entry for, once per combination, with
+its map ID and instance ID. `/rm unknown` lists them; `/rm unknown clear` empties the list. After
+`/reload` or logout the full list is in `WTF\Account\<account>\SavedVariables\RetailMusic.lua`,
+under `unknown`. Send that file for diagnosis. A listed subzone isn't necessarily wrong: one with
+no music of its own has no entry and plays its zone's.
 
 ## Setup and install
 
@@ -67,10 +84,16 @@ Edit these, run `tools\mapping.bat`, then `/reload`:
 - `mapping\suggestions.csv`: theme picks for music retail doesn't place in vanilla zones. A
   `file:` pattern picks files in `sound\music` directly, such as the Warcraft 3 tracks in `sound\music\warcraft3`.
   On a subzone with no music of its own, those tracks add to its zone's music instead of replacing it.
-- `mapping\categories.csv`: groups of subzones with the same Forever tracks, and retail music for each.
+- `mapping\categories.csv`: groups of subzones with the same Forever tracks, and retail music for each, as whole retail sets (`retail_set`) or specific tracks (`file`).
 - `mapping\overrides.csv`: music to leave out, such as sets that sound post-Cataclysm, and
   subzones to keep out of a category.
 - `mapping\unchecked.csv`: tracks unticked in the tester, for one place or category.
+
+To go through a whole expansion, ask Claude to walk it (the `walk-expansion` skill), or run
+`python tools\walkthrough.py next legion`. Each stop is a zone or instance, and it writes
+`.walkthrough\legion.html`, a page you open in your browser to play that stop's tracks. Decisions are kept in
+`mapping\walkthrough.csv`, so you can stop and resume. Stops are grouped from retail's set names, so some
+groupings are rough.
 
 ## Where the mapping comes from
 

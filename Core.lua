@@ -30,6 +30,7 @@ local DEFAULTS = {
     switchDelay = 4,     -- seconds in a new place before the music changes
     announce = false,    -- print each new track in chat
     zoneMusic = false,   -- subzones with music of their own also play their zone's
+    uncategorized = true,  -- the same, for subzones outside any category
 }
 local AUTO_GAP_MIN, AUTO_GAP_MAX = 180, 300  -- retail's silence, when the game asks for one
 local MANUAL_GAP = 60                        -- the gap set when it stops being automatic
@@ -188,7 +189,7 @@ local function Resolve()
     local o, s, n, c = z.o or 0, z.s or 0, z.n or 0, 0
     local here = z.subs and (z.subs[sub] or z.subs[minimap])
     if here then
-        if db.zoneMusic then
+        if db.zoneMusic or (db.uncategorized and not here.c) then
             -- It replaces only the lists it has, and official music of its own still
             -- doesn't take its zone's suggestions.
             if here.o ~= nil then o, s = here.o, 0 end
@@ -204,6 +205,51 @@ local function Resolve()
     if not db.suggestions then s = 0 end
     if not db.categories then c = 0 end
     return o, s, n, c
+end
+
+-------------------------------------------------------------------------------
+-- Names Data.lua doesn't know, kept once each in the saved settings to report back.
+-- A name must hold for two ticks, as text can be stale across a loading screen.
+-- A subzone can be absent simply because it has no music of its own.
+-------------------------------------------------------------------------------
+local lastUnknown
+
+local function Number(fn, ...)
+    if not fn then return nil end
+    local ok, value = pcall(fn, ...)
+    if ok and not issecret(value) and type(value) == "number" then return value end
+    return nil
+end
+
+local function NoteUnknown()
+    local z = ns.Zones[zone]
+    local subKnown = z and z.subs and (z.subs[sub] or z.subs[minimap])
+    local subNamed = (sub ~= "" and sub ~= zone) or (minimap ~= "" and minimap ~= zone)
+    if z and (subKnown or not subNamed) then
+        lastUnknown = nil
+        return
+    end
+    local key = zone .. " | " .. sub .. " | " .. minimap
+    if key ~= lastUnknown then
+        lastUnknown = key
+        return
+    end
+    if db.unknown[key] then return end
+    local entry = {
+        zone = zone, sub = sub, minimap = minimap,
+        zoneKnown = z and true or false,
+        zoneText = Text(GetZoneText), realZoneText = Text(GetRealZoneText),
+        mapID = C_Map and Number(C_Map.GetBestMapForUnit, "player"),
+        date = date("%Y-%m-%d %H:%M"),
+    }
+    if GetInstanceInfo then
+        local ok, _, instanceType, _, _, _, _, _, instanceID = pcall(GetInstanceInfo)
+        if ok then
+            entry.instanceType = not issecret(instanceType) and instanceType or nil
+            entry.instanceID = not issecret(instanceID) and instanceID or nil
+        end
+    end
+    db.unknown[key] = entry
 end
 
 local function RetailEntry(index, kind)
@@ -370,6 +416,7 @@ local function Tick()
     end
     ReadPlace()
     if zone == "" then return end
+    NoteUnknown()
     local o, s, n, c = Resolve()
     -- A ghost hears the game's own ghost music.
     if Truthy(UnitIsGhost("player")) then o, s, n, c = 0, 0, 0, 0 end
@@ -483,7 +530,9 @@ local function BuildPanel()
 
     AddCheck("Enabled", "Off: the game's own music plays everywhere.", Field("enabled"))
     AddCheck("Subzones also play zone music",
-        "Off: a subzone with its own music plays only that, like a cave in the game.", Field("zoneMusic"))
+        "Every subzone, even one in a category. Off: the next setting decides.", Field("zoneMusic"))
+    AddCheck("Subzones without a category play zone music",
+        "Off: a subzone with its own music plays only that, like a cave in the game.", Field("uncategorized"))
     AddCheck("Suggestions", "The theme picks, on top of Blizzard's mapping.", Field("suggestions"))
     AddCheck("Categories", "Music shared by places with the same Forever tracks.", Field("categories"))
     AddCheck("Announce tracks", "Print each new track in chat.", Field("announce"))
@@ -526,9 +575,9 @@ local function Status()
     else
         print("  Playing: the game's own music")
     end
-    print(("  Mix %d%% retail, suggestions %s, categories %s, zone music in subzones %s, gap %s, fade %.1fs"):format(
+    print(("  Mix %d%% retail, suggestions %s, categories %s, zone music in subzones %s, in those without a category %s, gap %s, fade %.1fs"):format(
         db.mix, db.suggestions and "on" or "off", db.categories and "on" or "off",
-        db.zoneMusic and "on" or "off", tostring(db.gap), db.fade))
+        db.zoneMusic and "on" or "off", db.uncategorized and "on" or "off", tostring(db.gap), db.fade))
     if C_CVar.GetCVar("Sound_EnableMusic") == "0" then print("  Music is off in the game's sound settings.") end
 end
 
@@ -542,10 +591,12 @@ local function Help()
     print("  /rm mix 0-100 - how often retail's tracks play instead of Forever's")
     print("  /rm suggestions on | off - the theme picks, or Blizzard's mapping only")
     print("  /rm categories on | off - music shared by places with the same Forever tracks")
-    print("  /rm zonemusic on | off - whether subzones with their own music also play their zone's")
+    print("  /rm zonemusic on | off - whether every subzone with its own music also plays its zone's")
+    print("  /rm uncategorized on | off - the same, only for subzones without a category")
     print("  /rm gap auto | seconds - silence between tracks")
     print("  /rm fade seconds - fade length, 0 to cut")
     print("  /rm announce - print each new track in chat")
+    print("  /rm unknown - places the addon has no entry for; /rm unknown clear empties the list")
 end
 
 local COMMANDS = {
@@ -609,6 +660,15 @@ local COMMANDS = {
         switchNow = true
         Print("zone music in subzones " .. arg .. ".")
     end,
+    uncategorized = function(arg)
+        if arg ~= "on" and arg ~= "off" then
+            Print("/rm uncategorized on or off.")
+            return
+        end
+        db.uncategorized = arg == "on"
+        switchNow = true
+        Print("zone music in subzones without a category " .. arg .. ".")
+    end,
     options = function()
         if not category then
             Print("the game's AddOns options aren't available here.")
@@ -642,6 +702,22 @@ local COMMANDS = {
     announce = function()
         db.announce = not db.announce
         Print("announce " .. (db.announce and "on." or "off."))
+    end,
+    unknown = function(arg)
+        if arg == "clear" then
+            wipe(db.unknown)
+            lastUnknown = nil
+            Print("unknown places cleared.")
+            return
+        end
+        local keys = {}
+        for key in pairs(db.unknown) do keys[#keys + 1] = key end
+        table.sort(keys)
+        Print(("%d unknown places. The full list is saved at /reload or logout."):format(#keys))
+        for _, key in ipairs(keys) do
+            local entry = db.unknown[key]
+            print(("  %s (map %s, instance %s)"):format(key, tostring(entry.mapID), tostring(entry.instanceID)))
+        end
     end,
     help = Help,
 }
@@ -681,6 +757,7 @@ events:SetScript("OnEvent", function(_, event, name)
             if db[key] == nil then db[key] = value end
         end
         db.banned = db.banned or {}
+        db.unknown = db.unknown or {}
         RestoreVolume()  -- the last session ended mid-fade
         events:UnregisterEvent("ADDON_LOADED")
     elseif not db then

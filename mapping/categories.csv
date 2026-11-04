@@ -6,6 +6,7 @@
 # forever_set  a Forever music set; subzones using it are in this category (reports\areas.csv, forever_set)
 # retail_set   a pattern matched against retail's music set names (reports\retail_sets.csv).
 #              Battle, boss and PvP sets are skipped. These picks are mine, not Blizzard's.
+# file         a pattern matched against the paths of files in music\, for specific tracks.
 #
 # Set enabled to 0 to drop a row. To keep a subzone out, use no_category in overrides.csv.
 # After changing this file, run tools\mapping.bat and /reload in game.
@@ -146,3 +147,6 @@ Orc Barren,forever_set,Moment-Orc Barren,1,
 Orc Barren,retail_set,^Zone-DesolaceBurningBlade$,1,retail uses it where Forever has this set
 Orc Barren,retail_set,^Zone-BurningBladeCoven$,1,Burning Blade orcs
 Orc Barren,retail_set,^Zone-60-NGD-BurningBlade-Walk$,1,Burning Blade orcs
+Night Elf,file,^(battleforazeroth/mus_81_nightwarrior_a\.mp3|battleforazeroth/mus_81_nightwarrior_b\.mp3)$,1,Tyrande's Darkshore warfront theme (BfA sprinkle)
+Horde Outpost,file,^(battleforazeroth/mus_80_maghar_b\.mp3|battleforazeroth/mus_80_warfrontsbattle_i\.mp3)$,1,Mag'har and Horde warfront music for orc war camps (BfA sprinkle)
+Dark Forest,file,^(battleforazeroth/mus_81_islands_darkforest_a\.mp3|battleforazeroth/mus_81_islands_darkforest_b\.mp3|battleforazeroth/mus_81_islands_darkforest_c\.mp3)$,1,Havenswood island's dark woods (BfA sprinkle)

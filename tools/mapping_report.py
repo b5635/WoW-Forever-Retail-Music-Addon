@@ -6,6 +6,7 @@
   tracks.csv       every file in music/: where it plays, or that it's unused
   retail_sets.csv  every retail music set: how much of it is used, to find more to suggest
   categories.csv   every group of subzones with the same Forever music: how many, and its tracks
+  retail_set_files.csv  every file in each retail set, for tools/walkthrough.py
 """
 import collections
 import csv
@@ -100,6 +101,18 @@ def main():
         set_rows.append([name, len(files), len(files & used), rm.NOT_AMBIENT.search(name) is not None,
                          name.lower() in m.excl_sets, "; ".join(sorted(f.rsplit('/', 1)[-1] for f in files)[:3])])
     write_csv("retail_sets.csv", ["retail_set", "tracks_in_music", "tracks_used", "battle_or_pvp", "excluded", "examples"], set_rows)
+
+    retail_places = collections.defaultdict(set)
+    for a in m.R.areas.values():
+        name = m.R.setname(a["ZoneMusic"])
+        if name:
+            retail_places[name].add(a["AreaName_lang"])
+    status_of = {row[0]: row[3] for row in rows}
+    seconds_of = {row[0]: row[2] for row in rows}
+    places_of = {row[0]: row[6] for row in rows}
+    write_csv("retail_set_files.csv", ["retail_set", "file", "seconds", "status", "first_places", "retail_places"],
+              [[name, rel, seconds_of[rel], status_of[rel], places_of[rel], "; ".join(sorted(retail_places[name])[:8])]
+               for name, files in sorted(all_sets.items()) for rel in sorted(files)])
 
     status = collections.Counter(m.status(p) for p in places)
     total = collections.Counter()
