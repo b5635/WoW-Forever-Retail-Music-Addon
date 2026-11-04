@@ -103,3 +103,22 @@ shadowlands,ZONE_92_ZM_Lush_Garden,map,Un'Goro Crater: Marshal's Refuge: Lush cr
 shadowlands,ZONE_92_ZM_SepulcherExterior,map,Ruins of Ahn'Qiraj: Imposing sealed tomb in the desert
 shadowlands,Zone_925_Tirisfal_LordaeronExterior_Walk,map,Tirisfal Glades: Lordaeron itself; direct match
 shadowlands,Zone_925_Tirisfal_LordaeronInterior_Walk,map,Undercity: Already mapped. Keep. Direct match
+warwithin,Dungeon 11.0 - Darkflame Cleft - Dark - Walk,map,user picked after listening
+warwithin,Dungeon 11.0 - Rookery - Roost - Walk,skip,rejected for Onyxia's Lair
+warwithin,Raid 11.0 - Nerub-ar Palace - Gatehouse - Walk,map,user picked after listening
+warwithin,Zone 11.0 - Azj-Kahet - City of Threads - Pit - Walk,map,user picked after listening
+warwithin,Zone 11.0 - Azj-Kahet - Nerubian - Nest - Walk,map,user picked after listening
+warwithin,Zone 11.0 - Hall of Awakening - Earthen - Starting Zone - Walk,map,user picked after listening
+warwithin,Zone 11.0 - Hallowfall - Base - Fungarian - Walk,map,user picked after listening
+warwithin,Zone 11.0 - Hallowfall - Hub - Light's Redoubt - Walk,skip,rejected for Champions' Hall
+warwithin,Zone 11.0 - Hallowfall - Incursion - Dark - Walk,map,user picked after listening
+warwithin,Zone 11.0 - Isle Of Dorn - Country - Memorial - Walk,map,user picked after listening
+warwithin,Zone 11.0 - Isle Of Dorn - Storm Rider - General - Walk,skip,rejected for Thunder Bluff
+warwithin,Zone 11.0 - Ringing Deeps - Kobold - Medium - Walk,map,user picked after listening
+warwithin,Zone 11.0.7 - Siren Isle - General - Island - Walk,map,user picked after listening
+warwithin,Zone 11.1 - Undermine - Bilgewater - General - Walk,map,user picked after listening
+warwithin,Zone 11.1 - Undermine - Blackwater - General - Walk,map,user picked after listening
+warwithin,Zone 11.1 - Undermine - Demolition - General - Walk,map,"drive_c only, on Mirage Raceway and The Shimmering Flats"
+warwithin,Zone 11.1 - Undermine - Sewers - General - Walk,map,user picked after listening
+warwithin,Zone 11.1 - Undermine - Venture Co - General - Walk,map,user picked after listening
+warwithin,Zone 11.2 - K'aresh - Eco-Dome - General - Walk,map,user picked after listening
