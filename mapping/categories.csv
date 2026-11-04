@@ -1,0 +1,148 @@
+# Groups of subzones that play exactly the same Forever tracks, and retail music for each group.
+# Every subzone using a group's forever_set joins the category. Zones don't, nor do subzones
+# without music of their own. A category's tracks shuffle in with the subzone's other music.
+#
+# type         value
+# forever_set  a Forever music set; subzones using it are in this category (reports\areas.csv, forever_set)
+# retail_set   a pattern matched against retail's music set names (reports\retail_sets.csv).
+#              Battle, boss and PvP sets are skipped. These picks are mine, not Blizzard's.
+#
+# Set enabled to 0 to drop a row. To keep a subzone out, use no_category in overrides.csv.
+# After changing this file, run tools\mapping.bat and /reload in game.
+category,type,value,enabled,note
+Mystery,forever_set,Zone-Mystery,1,
+Mystery,retail_set,^zone-deadmines$,1,retail uses it where Forever has Zone-Mystery
+Mystery,retail_set,^Zone-50-Cave-GenericWalk$,1,generic caves
+Mystery,retail_set,^Zone 100 Thaldraszus - Ruins$,1,quiet ruins
+Mystery,retail_set,^Zone 101 - Zaralek - Crystal - Mysterious - Walk$,1,mysterious underground
+Mystery,retail_set,^Zone-50-VeiledStair-AncientPassageWalk$,1,ancient passages
+Plaguelands,forever_set,Zone-Plaguelands,1,
+Plaguelands,retail_set,^Zone-Wplaguelands$,1,retail uses it where Forever has Zone-Plaguelands
+Plaguelands,retail_set,^Zone-EasternPlaguelands$,1,retail uses it where Forever has Zone-Plaguelands
+Plaguelands,retail_set,^ZONE_90_MX_Maldraxxus_GeneralWalk$,1,Maldraxxus's undeath
+Jungle,forever_set,Zone-Jungle,1,
+Jungle,retail_set,^Zone-Nstranglethorn$,1,Stranglethorn after Cataclysm
+Jungle,retail_set,^Zone-CapeOfStranglethorn$,1,Stranglethorn after Cataclysm
+Jungle,retail_set,^Zone-Feralas$,1,retail uses it where Forever has Zone-Jungle
+Jungle,retail_set,^Zone-SholazarBasin$,1,Sholazar's jungle
+Jungle,retail_set,^Zone-50-KW-Jungle-GeneralWalk$,1,Krasarang's jungle
+Jungle,retail_set,^Zone-60-Gorgrond-Jungle$,1,Gorgrond's jungle
+Haunted,forever_set,Zone-Haunted,1,
+Haunted,retail_set,^Zone-TirisfalHaunted$,1,retail uses it where Forever has Zone-Haunted
+Haunted,retail_set,^Zone-SilverpineHaunted$,1,retail uses it where Forever has Zone-Haunted
+Haunted,retail_set,^Zone-DuskwoodUndead$,1,retail uses it where Forever has Zone-Haunted
+Haunted,retail_set,^Zone-Ghostlands$,1,the Ghostlands
+Haunted,retail_set,^ZONE_80_Drustvar_BarrowknollCemetery$,1,a Drustvar cemetery
+Desert,forever_set,Zone-Desert,1,
+Desert,retail_set,^Zone-Tanaris$,1,retail uses it where Forever has Zone-Desert
+Desert,retail_set,^Zone-Silithus$,1,retail uses it where Forever has Zone-Desert
+Desert,retail_set,^Zone-UldumAlt$,1,Uldum's sands
+Desert,retail_set,^ZONE_80_Vol'dun_GeneralWalk$,1,Vol'dun's desert
+Desert,retail_set,^Zone 11.2 - K'aresh - Sand - General - Walk$,1,K'aresh's sands
+Swamp,forever_set,Zone-Soggy,1,
+Swamp,forever_set,1.60 Dungeon - General - Soggy,1,the same tracks as Zone-Soggy
+Swamp,retail_set,^Zone-Wetlands$,1,retail uses it where Forever has Zone-Soggy
+Swamp,retail_set,^Zone-Dustwallow$,1,retail uses it where Forever has Zone-Soggy
+Swamp,retail_set,^Zone-SwampOfSorrows$,1,Swamp of Sorrows
+Swamp,retail_set,^ZangarMarsh$,1,Zangarmarsh
+Swamp,retail_set,^ZONE_80_Nazmir_GeneralWalk$,1,Nazmir's swamp
+Volcanic,forever_set,Zone-Volcanic,1,
+Volcanic,forever_set,Zone-VolcanicCave,1,the same tracks as Zone-Volcanic
+Volcanic,retail_set,^Zone-BurningSteppes$,1,retail uses it where Forever has Zone-Volcanic
+Volcanic,retail_set,^Zone-SearingGorgeA$,1,Searing Gorge
+Volcanic,retail_set,^Zone-FL-MagmaSprings$,1,the Firelands
+Volcanic,retail_set,^Zone 100 Waking Shore - Volcanic$,1,volcanic shore
+Volcanic,retail_set,^Zone 101 - Zaralek - Volcanic - Sulfur - Walk$,1,Zaralek's sulfur fields
+Cursed Land,forever_set,Zone-CursedLand Felwood,1,
+Cursed Land,retail_set,^Zone-Felwood$,1,retail uses it where Forever has this set
+Cursed Land,retail_set,^Zone-AshenvaleDemon$,1,retail uses it where Forever has this set
+Cursed Land,retail_set,^Zone-EPlaguelandsCursed$,1,retail uses it where Forever has this set
+Cursed Land,retail_set,^Zone-WestPlaguelandsCursed$,1,cursed land
+Cursed Land,retail_set,^Zone-70-Suramar-Corrupted-Walk$,1,corrupted night elf land
+Cursed Land,retail_set,^Zone-70-Val'sharah-Dark-Walk$,1,Val'sharah corrupted
+Evil Forest,forever_set,Zone-EvilForest,1,
+Evil Forest,retail_set,^Zone-DuskwoodHuman$,1,retail uses it where Forever has Zone-EvilForest
+Evil Forest,retail_set,^Zone-DuskwoodWorgen$,1,retail uses it where Forever has Zone-EvilForest
+Evil Forest,retail_set,^Zone-DuskwoodHaunted$,1,retail uses it where Forever has Zone-EvilForest
+Evil Forest,retail_set,^Zone-SilverpineHuman$,1,retail uses it where Forever has Zone-EvilForest
+Evil Forest,retail_set,^ZONE_80_Drustvar_Walk$,1,Drustvar's dark woods
+Evil Forest,retail_set,^ZONE_90_RD_Forest_GeneralWalk$,1,Revendreth's forest
+Forest,forever_set,Zone-Forest,1,
+Forest,retail_set,^Zone-LochModanAlt$,1,retail uses it where Forever has Zone-Forest
+Forest,retail_set,^Zone-RedridgeMountains$,1,retail uses it where Forever has Zone-Forest
+Forest,retail_set,^Zone-AlteracMountains$,1,retail uses it where Forever has Zone-Forest
+Forest,retail_set,^ZONE_80_StormsongValley_Walk$,1,Stormsong's farmland
+Forest,retail_set,^Zone 11.0 - Isle Of Dorn - Forest - General,1,Isle of Dorn's forest
+Forest,retail_set,^Zone 11.0 - Hallowfall - Base - Light - Walk$,1,Hallowfall's farmland
+Barren,forever_set,Zone-BarrenDry,1,
+Barren,retail_set,^Zone-Badlands$,1,retail uses it where Forever has Zone-BarrenDry
+Barren,retail_set,^Zone-NorthBarrens$,1,retail uses it where Forever has Zone-BarrenDry
+Barren,retail_set,^Zone-Stonetalon$,1,retail uses it where Forever has Zone-BarrenDry
+Barren,retail_set,^Zone-SouthBarrens$,1,the Southern Barrens
+Barren,retail_set,^Zone-60-Gorgrond-Wasteland-General-Walk$,1,Gorgrond's wasteland
+Barren,retail_set,^Zone 11.2 - K'aresh - Wastelanders - General - Walk$,1,K'aresh's wastes
+Night Elf,forever_set,Zone-Darnassus,1,
+Night Elf,retail_set,^Zone-WinterspringNightElf$,1,retail uses it where Forever has Zone-Darnassus
+Night Elf,retail_set,^Zone-HinterlandsNightElf$,1,night elf outposts
+Night Elf,retail_set,^Zone-FeralasNightElf$,1,night elf outposts
+Night Elf,retail_set,^Zone-51-Darnassus-Alliance-Walk$,1,Darnassus's later music
+Night Elf,retail_set,^Zone 102 - Emerald Dream - Hub - Amirdrassil - Walk$,1,Amirdrassil's night elf hub
+Tauren,forever_set,Zone-Thunderbluff,1,
+Tauren,retail_set,^Zone-MulgoreTauren$,1,retail uses it where Forever has Zone-Thunderbluff
+Tauren,retail_set,^Zone-GhostwalkerPost$,1,retail uses it where Forever has Zone-Thunderbluff
+Tauren,retail_set,^Zone-FeralasTauren$,1,retail uses it where Forever has Zone-Thunderbluff
+Tauren,retail_set,^Zone-StonetalonTauren$,1,tauren outposts
+Tauren,retail_set,^Zone-70-Highmountain-ThunderTotem-Walk$,1,Thunder Totem
+Tauren,retail_set,^Zone-70-Highmountain-River-Walk$,1,Highmountain tauren
+Night Forest,forever_set,Zone_Evil Forest Night,1,
+Night Forest,retail_set,^ZONE_92_ZM_Caves_Base$,1,dark caves
+Night Forest,retail_set,^Zone-AshenvaleBarrowDen$,1,barrow dens
+Night Forest,retail_set,^Zone-70-Val'sharah-NElf-BarrowDens$,1,barrow dens
+Night Forest,retail_set,^Zone 102 - Emerald Dream - Forest - Gloomy - Walk$,1,a gloomy forest
+Plains,forever_set,Zone-Plains,1,
+Plains,retail_set,^Zone-Mulgore$,1,retail uses it where Forever has Zone-Plains
+Plains,retail_set,^Zone-Durotar$,1,retail uses it where Forever has Zone-Plains
+Plains,retail_set,^Zone-WestfallA$,1,retail uses it where Forever has Zone-Plains
+Plains,retail_set,^Zone-WestfallB$,1,retail uses it where Forever has Zone-Plains
+Plains,retail_set,^Zone-Nagrand$,1,Nagrand's grassland
+Plains,retail_set,^Zone 100 Ohnahran Plains - Plains - Plains$,1,open grassland
+Enchanted Forest,forever_set,Zone-EnchantedForest,1,
+Enchanted Forest,retail_set,^Zone-StonetalonNightElf$,1,retail uses it where Forever has Zone-EnchantedForest
+Enchanted Forest,retail_set,^ZONE_90_AW_Serene$,1,Ardenweald at peace
+Enchanted Forest,retail_set,^Zone-70-Val'sharah-GeneralWalk$,1,Val'sharah's forests
+Enchanted Forest,retail_set,^Zone 102 - Emerald Dream - Forest - General - Walk$,1,the Emerald Dream
+Enchanted Forest,retail_set,^Zone-AzureMystWalkingUni$,1,Azuremyst
+Mountain,forever_set,Zone-Mountain,1,
+Mountain,retail_set,^Zone-DunMorogh$,1,retail uses it where Forever has Zone-Mountain
+Mountain,retail_set,^Zone-ArathiHighlands$,1,retail uses it where Forever has Zone-Mountain
+Mountain,retail_set,^Zone-StormpeaksGeneralWalk$,1,Storm Peaks
+Mountain,retail_set,^Zone-70-Stormheim-Mountain-Walk$,1,Stormheim
+Mountain,retail_set,^Zone-50-KLS-Mountains-GeneralWalk$,1,Kun-Lai's mountains
+Mountain,retail_set,^Zone 11.0 - Isle Of Dorn - Country - Mountains - Walk$,1,Isle of Dorn's mountains
+Dark Forest,forever_set,Zone-DarkForest,1,
+Dark Forest,retail_set,^Zone-Darkshore$,1,retail uses it where Forever has Zone-DarkForest
+Dark Forest,retail_set,^Zone-Moonglade$,1,retail uses it where Forever has Zone-DarkForest
+Dark Forest,retail_set,^Zone-DustwallowHuman$,1,retail uses it where Forever has Zone-DarkForest
+Dark Forest,retail_set,^Zone-WetlandsHuman$,1,retail uses it where Forever has Zone-DarkForest
+Dark Forest,retail_set,^Zone-70-Suramar-Sombre-Walk$,1,Suramar at night
+Undercity,forever_set,Zone-Undercity,1,
+Undercity,retail_set,^Zone-UndercityAlt$,1,retail uses it where Forever has Zone-Undercity
+Undercity,retail_set,^Zone-TarrenMill$,1,retail uses it where Forever has Zone-Undercity
+Undercity,retail_set,^Zone-SilverpineForsaken$,1,Forsaken land
+Undercity,retail_set,^Zone_925_Tirisfal_LordaeronInterior_Walk$,1,Lordaeron's interior
+Undercity,retail_set,^ZONE 1017 - Heritage Forsaken - Walk 0[12]$,1,Forsaken heritage
+Horde Outpost,forever_set,Zone-Crossroads,1,
+Horde Outpost,retail_set,^Zone-NorthBarrensTauren$,1,retail uses it where Forever has Zone-Crossroads
+Horde Outpost,retail_set,^Zone-NorthBarrensOrcs$,1,Horde in the Barrens
+Horde Outpost,retail_set,^Zone-StonetalonOrcs$,1,Horde outposts
+Horde Outpost,retail_set,^Zone-FeralasHorde$,1,Horde outposts
+Horde Outpost,retail_set,^Zone-60-FFR-Frostwolf-Walk$,1,Frostwolf orcs
+Desert Night,forever_set,Zone-Desert Cave,1,
+Desert Night,retail_set,^Zone 11.2 - K'aresh - Sand - Cave - Walk$,1,sand caves
+Desert Night,retail_set,^ZONE_92_ZM_Interiors_Desert$,1,desert interiors
+Desert Night,retail_set,^Zone-50-Cave-GenericWalk$,1,generic caves
+Desert Night,retail_set,^Zone-LifeBloodCave$,1,a quiet cave
+Orc Barren,forever_set,Moment-Orc Barren,1,
+Orc Barren,retail_set,^Zone-DesolaceBurningBlade$,1,retail uses it where Forever has this set
+Orc Barren,retail_set,^Zone-BurningBladeCoven$,1,Burning Blade orcs
+Orc Barren,retail_set,^Zone-60-NGD-BurningBlade-Walk$,1,Burning Blade orcs
