@@ -429,3 +429,9 @@ Mulgore,Bloodhoof Village,file:^(legion/mus_70_highmountain8_a\.mp3|legion/mus_7
 Stormwind City,Stormwind Harbor,file:^(legion/mus_70_anduinpt1_b\.mp3|legion/mus_70_anduinpt2_b\.mp3|legion/mus_70_anduinpt2_c\.mp3)$,1,Retail's Stormwind Harbor before the Broken Shore
 Stormwind City,Valley of Heroes,file:^(legion/mus_70_canticleofsacrifice_a\.mp3|legion/mus_70_canticleofsacrifice_b\.mp3|legion/mus_70_canticleofsacrifice_c\.mp3|legion/mus_70_canticleofsacrifice_d\.mp3|legion/mus_70_anduinpt1_a1\.mp3|legion/mus_70_anduinpt1_a2\.mp3|legion/mus_70_anduinpt1_d\.mp3|legion/mus_70_anduinpt1_h1\.mp3|legion/mus_70_anduinpt1_h2\.mp3)$,1,Lion's Rest memorial music and Anduin's theme for the valley of statues
 Stormwind City,,file:^(legion/mus_70_anduinpt1_c\.mp3|legion/mus_70_anduinpt1_e\.mp3|legion/mus_70_anduinpt2_h\.mp3)$,1,Legion's general Alliance theme
+Blackrock Mountain,,file:^draenor/mus_60_blackrock_(a|b|c|e|h)\.mp3$,1,WoD Blackrock clan theme for the Blackrock orcs' mountain
+Burning Steppes,Blackrock Mountain,file:^draenor/mus_60_blackrock_(a|b|c|e|h)\.mp3$,1,WoD Blackrock clan theme for the Blackrock orcs' mountain
+Searing Gorge,Blackrock Mountain,file:^draenor/mus_60_blackrock_(a|b|c|e|h)\.mp3$,1,WoD Blackrock clan theme for the Blackrock orcs' mountain
+Blackrock Mountain,,file:^draenor/mus_60_(grinspiration_a|grinspiration_h1|irondawn_v3a|irondawn_v4)\.mp3$,1,"Grimrail Depot, the Blackrock clan's rail hub, without its ogre track"
+Burning Steppes,Blackrock Mountain,file:^draenor/mus_60_(grinspiration_a|grinspiration_h1|irondawn_v3a|irondawn_v4)\.mp3$,1,"Grimrail Depot, the Blackrock clan's rail hub, without its ogre track"
+Searing Gorge,Blackrock Mountain,file:^draenor/mus_60_(grinspiration_a|grinspiration_h1|irondawn_v3a|irondawn_v4)\.mp3$,1,"Grimrail Depot, the Blackrock clan's rail hub, without its ogre track"

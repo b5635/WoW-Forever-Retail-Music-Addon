@@ -556,6 +556,74 @@ end
 BuildPanel()
 
 -------------------------------------------------------------------------------
+-- The Places list: Options > AddOns > Retail Music > Places. Read-only.
+-------------------------------------------------------------------------------
+local PLACE_TABS = {
+    { "dungeon", "Dungeons" }, { "raid", "Raids" }, { "capital", "Capitals" }, { "zone", "Zones" },
+}
+
+local function BuildPlaces()
+    if not (category and Settings.RegisterCanvasLayoutSubcategory) then return end
+    local places = CreateFrame("Frame")
+    places:Hide()
+
+    local title = places:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
+    title:SetPoint("TOPLEFT", 16, -16)
+    title:SetText("Places")
+    local note = places:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall")
+    note:SetPoint("LEFT", title, "RIGHT", 12, 0)
+    note:SetText("Tracks: retail, suggested, Forever. Green is where you are.")
+
+    local scroll = CreateFrame("ScrollFrame", nil, places, "UIPanelScrollFrameTemplate")
+    scroll:SetPoint("TOPLEFT", 16, -80)
+    scroll:SetPoint("BOTTOMRIGHT", -36, 16)
+    local content = CreateFrame("Frame", nil, scroll)
+    content:SetSize(560, 1)
+    scroll:SetScrollChild(content)
+    local text = content:CreateFontString(nil, "ARTWORK", "GameFontHighlight")
+    text:SetPoint("TOPLEFT")
+    text:SetWidth(560)
+    text:SetJustifyH("LEFT")
+
+    local shown = "zone"
+    local count = function(lists, i) return i and lists[i] and #lists[i] or 0 end
+    local function Fill()
+        ReadPlace()
+        local names = {}
+        for name, entry in pairs(ns.Zones) do
+            if (entry.type or "zone") == shown then names[#names + 1] = name end
+        end
+        table.sort(names, function(a, b) return a:lower() < b:lower() end)
+        local lines = {}
+        for _, name in ipairs(names) do
+            local entry, subs = ns.Zones[name], 0
+            for _ in pairs(entry.subs or {}) do subs = subs + 1 end
+            local line = ("%s: %d, %d, %d; %d subzones"):format(name, count(ns.Lists, entry.o),
+                count(ns.Lists, entry.s), count(ns.NativeLists, entry.n), subs)
+            lines[#lines + 1] = name == zone and ("|cff40ff40%s|r"):format(line) or line
+        end
+        text:SetText(table.concat(lines, "\n"))
+        content:SetHeight(math.max(text:GetStringHeight(), 1))
+        scroll:SetVerticalScroll(0)
+    end
+
+    for at, tab in ipairs(PLACE_TABS) do
+        local button = CreateFrame("Button", nil, places, "UIPanelButtonTemplate")
+        button:SetSize(100, 24)
+        button:SetPoint("TOPLEFT", 16 + (at - 1) * 104, -46)
+        button:SetText(tab[2])
+        button:SetScript("OnClick", function()
+            shown = tab[1]
+            Fill()
+        end)
+    end
+    places:SetScript("OnShow", Fill)
+    Settings.RegisterAddOnCategory(Settings.RegisterCanvasLayoutSubcategory(category, places, "Places"))
+end
+
+BuildPlaces()
+
+-------------------------------------------------------------------------------
 -- Commands
 -------------------------------------------------------------------------------
 local function Status()

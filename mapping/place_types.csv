@@ -1,0 +1,38 @@
+# Which tab a zone is listed under, in the tester and the in-game Places list. Display only: it doesn't change what plays.
+# Any zone not listed here is a plain zone. Hand-written from knowledge of the game: the cached tables have no instance type.
+# type: dungeon, raid or capital. zone: its name in Forever's AreaTable.
+type,zone
+capital,Darnassus
+capital,Ironforge
+capital,Orgrimmar
+capital,Stormwind City
+capital,Thunder Bluff
+capital,Undercity
+raid,Ahn'Qiraj
+raid,Blackwing Lair
+raid,Molten Core
+raid,Naxxramas
+raid,Ruins of Ahn'Qiraj
+raid,Temple of Ahn'Qiraj
+raid,Zul'Gurub
+dungeon,Blackfathom Deeps
+dungeon,Blackrock Depths
+dungeon,Blackrock Spire
+dungeon,Demon Fall Canyon
+dungeon,Dire Maul
+dungeon,Gnomeregan
+dungeon,Karazhan Crypts
+dungeon,Maraudon
+dungeon,Old Hillsbrad Foothills
+dungeon,Razorfen Downs
+dungeon,Razorfen Kraul
+dungeon,Scarlet Monastery
+dungeon,Scholomance
+dungeon,Shadowfang Keep
+dungeon,Stratholme
+dungeon,The Black Morass
+dungeon,The Deadmines
+dungeon,The Temple of Atal'Hakkar
+dungeon,Uldaman
+dungeon,Wailing Caverns
+dungeon,Zul'Farrak
