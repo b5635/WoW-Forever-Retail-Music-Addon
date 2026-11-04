@@ -26,8 +26,13 @@ Add `--tracks` only when you need filenames, such as when only part of a set fit
    `walkthrough-music` (serves `RM_MUSIC_DIR` on port 8744) and `walkthrough-page` (serves `.walkthrough/`
    on port 8743). Then `navigate` the pane to `http://localhost:8743/<expansion>.html`. Give the user the
    sets to decide. Don't repeat the whole list if the page shows it.
-2. For each undecided set, check names against `reports/areas.csv` with a targeted search and come up with
-   2-4 candidate Forever places (plus "skip"). Forever is the reference, and `retail:` in the output is only
+2. For each undecided set, start from the places, not the set name. Set names are arbitrary labels, so never
+   judge a fit from a mood word in one. Read the set's `retail:` list (zone and every subzone or interior that
+   plays it, from retail's `AreaTable`/`WMOAreaTable`) and work out what those places are in the lore: who lives
+   there, what happened there, what it looks like. Say whether the lore comes from your own knowledge or a source
+   you checked. A set with `no retail place` has only its name to go on, so say the pick is weak. Then check
+   names against `reports/areas.csv` with a targeted search and come up with 2-4 candidate Forever places (plus
+   "skip") that match those places. Forever is the reference, and `retail:` in the output is only
    context. Present them with `AskUserQuestion` as a pick list (radio-button style) — the tool already adds
    an "Other" option for a free-text place, so the user can type their own instead of picking yours. Label
    what comes from Forever's tables and what is your theme pick.
@@ -49,8 +54,10 @@ claim a track is "now used" before running it.
 
 ## Saying what's true
 
-- The expansion and stop groupings are parsed from set names and music folders, so they can be wrong. Sets
-  it can't place are listed by `expansions`.
+- Zone stops come from the retail places that play each set, so they follow real zones. Retail reuses sets,
+  so a list can include another expansion's or a dev map's places: ignore those. The expansion, dungeon and raid
+  groupings are still parsed from set names and music folders, so they can be wrong. Sets it can't place are
+  listed by `expansions`.
 - Whether a dungeon interior name fires in game can only be confirmed in game with `/rm`.
 - End with what the player must do: `/reload`, or a **full restart** if any audio file is new since the game
   started.

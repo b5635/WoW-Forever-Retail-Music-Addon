@@ -2,12 +2,16 @@
 """Steps through a retail expansion's music, one zone or instance at a time. Offline.
 
   walkthrough.py expansions                     counts per expansion, and sets it can't place
-  walkthrough.py list <exp>                     numbered stops
+  walkthrough.py list <exp>                     numbered stops, grouped by retail zone
   walkthrough.py next <exp> [--tracks]          the first stop with undecided sets
   walkthrough.py stop <exp> <n> [--tracks]      one stop; also writes .walkthrough/<exp>.html to listen with
   walkthrough.py decide <exp> <set> <map|skip|later> [note]
 
-Reads reports/retail_set_files.csv, so run tools/mapping.bat first. Progress is in mapping/walkthrough.csv.
+A zone set's stop is the retail zone that plays it in AreaTable/WMOAreaTable, preferring the zone most
+sets with its name prefix agree on, since retail reuses sets elsewhere. A set no place uses falls back to that
+same zone. Dungeons and raids stay grouped by instance name. Set names alone are unreliable.
+
+Reads reports/retail_set_files.csv and retail_set_places.csv, so run tools/mapping.bat first. Progress is in mapping/walkthrough.csv.
 """
 import collections
 import csv
@@ -31,6 +35,7 @@ BY_FOLDER = {"cataclysm": "cataclysm", "pandaria": "pandaria", "draenor": "draen
              "battleforazeroth": "bfa", "shadowlands": "shadowlands", "dragonflight": "dragonflight",
              "warwithin": "warwithin", "midnight": "midnight", "zonemusic": "older", "citymusic": "older",
              "musical moments": "older", "event": "older", "worldevents": "older"}
+PLACES = {}
 KIND_ORDER = ("zone", "dungeon", "delve", "raid", "other")
 KINDS = {"zone": "zone", "dgn": "dungeon", "dungeon": "dungeon", "delve": "delve", "raid": "raid"}
 NAME = re.compile(r"^([A-Za-z]+)(?:[ _-]+(\d{2,4}(?:\.\d+)?)(?![A-Za-z0-9]))?[ _-]*(.*)$")
@@ -66,6 +71,34 @@ def parse(name, files):
     return expansion, kind, stop or name
 
 
+def squash(text):
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
+def read_places():
+    """{set: {zone: [place names]}} from retail's tables."""
+    path = rm.REPORTS / "retail_set_places.csv"
+    if not path.exists():
+        raise SystemExit("reports/retail_set_places.csv is missing. Run tools\\mapping.bat first.")
+    places = collections.defaultdict(lambda: collections.defaultdict(list))
+    with open(path, encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            places[row["retail_set"]][row["zone"]].append(row["place"])
+    return places
+
+
+def main_zone(zones):
+    """The zone holding most of a set's places; ties go alphabetically."""
+    return min(zones, key=lambda z: (-len(zones[z]), z))
+
+
+def places_text(name):
+    zones = PLACES.get(name)
+    if not zones:
+        return "no retail place"
+    return " | ".join(f"{z}: {'; '.join(sorted(set(zones[z])))}" for z in sorted(zones, key=lambda z: (z != main_zone(zones), z)))
+
+
 def load():
     """{expansion: {(kind, stop): {set: [rows]}}}, sets with no expansion, excluded sets."""
     path = rm.REPORTS / "retail_set_files.csv"
@@ -77,11 +110,30 @@ def load():
             sets[row["retail_set"]].append(row)
     with open(rm.REPORTS / "retail_sets.csv", encoding="utf-8-sig", newline="") as f:
         excluded = {r["retail_set"] for r in csv.DictReader(f) if r["excluded"] == "True"}
+    global PLACES
+    PLACES = read_places()
+    parsed, votes = {}, collections.defaultdict(collections.Counter)
+    for name, rows in sets.items():
+        if name.strip():
+            expansion, kind, stop = parse(name, [r["file"] for r in rows])
+            parsed[name] = expansion, kind, stop
+            if name in PLACES:
+                votes[expansion, squash(stop)][main_zone(PLACES[name])] += 1
     out, unplaced = collections.defaultdict(lambda: collections.defaultdict(dict)), []
     for name, rows in sets.items():
         if not name.strip():
             continue
-        expansion, kind, stop = parse(name, [r["file"] for r in rows])
+        expansion, kind, stop = parsed[name]
+        vote = votes[expansion, squash(stop)]
+        if kind in ("dungeon", "raid", "delve"):
+            pass
+        elif name in PLACES:
+            zones = PLACES[name]
+            stop = min(zones, key=lambda z: (-vote[z], -len(zones[z]), z))
+            kind = "zone"
+        elif vote:
+            stop = vote.most_common(1)[0][0]
+            kind = "zone"
         if expansion:
             out[expansion][(kind, stop)][name] = rows
         else:
@@ -142,7 +194,7 @@ def write_page(expansion, number, total, kind, stop, sets, earlier, shared, excl
         decision = progress.get((expansion, name), {}).get("decision", "undecided")
         note = flag(name, excluded)
         parts.append(f"<h2>{e(name)}</h2><p class=m>{e(decision)}{' | ' + e(note) if note else ''}"
-                     f" | retail: {e(rows[0]['retail_places'] or 'no area')}</p>")
+                     f" | retail: {e(places_text(name))}</p>")
         for row in rows:
             marks = [row["status"]]
             if row["first_places"]:
@@ -183,7 +235,7 @@ def cmd_stop(data, excluded, progress, expansion, number, tracks):
         used = sum(r["status"] != "unused" for r in rows)
         decision = progress.get((expansion, name), {}).get("decision", "undecided")
         note = flag(name, excluded)
-        print(f"- {name} | {decision} | {len(rows)} tracks, {used} used{' | ' + note if note else ''} | retail: {rows[0]['retail_places'] or 'no area'}")
+        print(f"- {name} | {decision} | {len(rows)} tracks, {used} used{' | ' + note if note else ''} | retail: {places_text(name)}")
         if tracks:
             for row in rows:
                 print(f"    {row['file']} {row['seconds']}s {row['status']} {row['first_places']}")

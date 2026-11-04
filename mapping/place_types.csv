@@ -1,7 +1,10 @@
 # Which tab a zone is listed under, in the tester and the in-game Places list. Display only: it doesn't change what plays.
 # Any zone not listed here is a plain zone. Hand-written from knowledge of the game: the cached tables have no instance type.
-# type: dungeon, raid or capital. zone: its name in Forever's AreaTable.
+# type: dungeon, raid, capital or battleground. zone: its name in Forever's AreaTable.
 type,zone
+battleground,Alterac Valley
+battleground,Arathi Basin
+battleground,Warsong Gulch
 capital,Darnassus
 capital,Ironforge
 capital,Orgrimmar

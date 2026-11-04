@@ -102,7 +102,7 @@ def write(m, out):
         f.write("}\n\n-- Groups of places that play the same Forever tracks. list: an ns.Lists index.\nns.Categories = {\n")
         f.write("\n".join(category_lines))
         f.write("\n}\n\n-- o: official retail list, s: suggested list, n: Forever's list (0: none).\n")
-        f.write("-- A subzone with any of those plays only its own, unless zone music is on in the settings; without, its zone's. c: a subzone's category, added to either; zones have none. type: dungeon, raid or capital, for the lists only.\nns.Zones = {\n")
+        f.write("-- A subzone with any of those plays only its own, unless zone music is on in the settings; without, its zone's. c: a subzone's category, added to either; zones have none. type: dungeon, raid, capital or battleground, for the lists only.\nns.Zones = {\n")
         f.write("\n".join(lines))
         f.write("\n}\n")
     return len(tracks), len(lines)

@@ -29,3 +29,77 @@ draenor,Zone-62-HFC-Archimonde-Walk,map,Winterspring > Darkwhisper Gorge - Archi
 draenor,Zone-62-HFC-Fel-Walk,map,Desolace > Mannoroc Coven; Felwood > Jaedenar; Felwood > Shadow Hold - Hellfire Citadel's fel for a demon or Shadow Council site
 draenor,Zone-62-HFC-Grommash-Walk,map,Ashenvale > Demon Fall Canyon - Grommash in Hellfire Citadel; Grom killed Mannoroth at Demon Fall Canyon
 draenor,Zone-62-Horde-Shipyard-Walk,map,Stranglethorn Vale > Grom'gol Base Camp; Ashenvale > Zoram'gar Outpost - Horde shipyard for an orc coastal camp
+dragonflight,Zone 100 AzureSpan - Blue Dragon,map,Mazthoril
+dragonflight,Zone 100 Ohnahran Plains - CentaurVilliage,map,"Kolkar, Gelkis and Magram Villages, one track each"
+dragonflight,Zone 100 Ohnahran Plains - Groves,map,"Dream Bough and Twilight Grove, split"
+dragonflight,Zone 100 Ohnahran Plains - Groves - Emerald,map,"Dream Bough and Twilight Grove, split"
+dragonflight,Zone 100 Waking Shore - Wilds,map,Un'Goro Crater
+dragonflight,Zone 101 - Zaralek - Hub -Dragon - Walk,skip,User declined it for Onyxia's Lair and Wyrmbog
+dragonflight,Zone 102 - Emerald Dream - Forest - Flame - Walk,map,Felwood
+dragonflight,Zone 102 - Emerald Dream - Tunnels - Peaceful - Walk,map,Stormrage Barrow Dens
+shadowlands,DGN_90_AW_MistsofTirnaScithe_Oaken,map,Ashenvale: Forest court
+shadowlands,DGN_90_AW_MistsofTirnaScithe_Tirna,skip,User declined the guess
+shadowlands,DGN_90_BA_NecroticWake_GeneralWalk,map,Stratholme: Undead forces in a holy city
+shadowlands,DGN_90_MX_Plaguefall_GeneralWalk,map,Western Plaguelands: The Writhing Haunt: Slime and plague
+shadowlands,DGN_90_MX_Plaguefall_InteriorWalk,map,Western Plaguelands: The Writhing Haunt: Plague interior
+shadowlands,DGN_90_RD_SanguineDepths_Walk1,map,Shadowfang Keep: Vampire dungeons under a castle
+shadowlands,DGN_90_RD_SanguineDepths_Walk2,map,Shadowfang Keep: Vampire dungeons under a castle
+shadowlands,EVENT_90_Prologue_Icecrown_ArgentTourneymentWalk,map,Eastern Plaguelands: Light's Hope Chapel: Argent theme at the Argent Dawn's home
+shadowlands,EVENT_90_Prologue_Icecrown_GeneralWalk,map,Winterspring: Frozen Scourge war theme; no Northrend in Forever
+shadowlands,RAID_90_RD_Ballroom_Intermission,map,Deadwind Pass: Karazhan: Ballroom; same idea
+shadowlands,RAID_90_RD_Ballroom_PreFight,map,Deadwind Pass: Karazhan: Ballroom; Karazhan is famous for its opera and ballroom
+shadowlands,RAID_90_RD_Chamber_General_Walk,map,Scarlet Monastery: Gothic castle halls
+shadowlands,RAID_90_RD_Sewer_Walk,map,Undercity: Sewers
+shadowlands,RAID_91_Torghast_Sanctum_Floor1_GeneralWalk,map,Naxxramas: Jailer's raid; a death fortress
+shadowlands,RAID_91_Torghast_Sanctum_Floor3_KelThuzad_Phylactery,map,Naxxramas: Kel'Thuzad's phylactery
+shadowlands,RAID_92_Sepulcher_Terrestrial_Walk_Creation,map,"Uldaman: Genesis cradle, titan making"
+shadowlands,RAID_92_Sepulcher_Terrestrial_Walk_Foyer,map,Ahn'Qiraj: Grand sealed entrance
+shadowlands,ZONE_901_NPE_HarpyWalk,skip,User declined the guess
+shadowlands,ZONE_90_AW_Amphitheater,map,Moonglade: Shrine of Remulos: Fae performance stage by a lake; a druid gathering place by the water
+shadowlands,ZONE_90_AW_Devious,map,"Feralas: Tricksy, overgrown fae woods; Feralas is the wildest forest"
+shadowlands,ZONE_90_AW_GroveofAwakening,map,Moonglade: Wildseeds regrown into spirits; a tended druid haven
+shadowlands,ZONE_90_AW_Hollow_Drust,map,Duskwood: Drust are dark forest witches; Duskwood already has Drustvar music
+shadowlands,ZONE_90_AW_Hunger,map,"Felwood: Jadefire Run: Gorm-eaten, drained land; a sick forest"
+shadowlands,ZONE_90_AW_MelancholyDream_GeneralWalk,map,Darkshore: Ardenweald's base mood is dusky and mournful; matches Darkshore's dim coast forest
+shadowlands,ZONE_90_AW_Mischief,map,Teldrassil: Starbreeze Village: Playful fae glades; light night elf village
+shadowlands,ZONE_90_AW_QueensConservatory_Walk,map,Moonglade: Tended garden of wildseeds; a tended druid haven
+shadowlands,ZONE_90_AW_Tree_InDanger,map,Felwood: Emerald Sanctuary: Tree under threat; druid refuge in a dying forest
+shadowlands,ZONE_90_AW_Tree_Withered,map,"Felwood: Irontree Woods: No retail place, but withered tree fits well"
+shadowlands,ZONE_90_BA_Forsworn_LIGHT_Walk,map,Scarlet Monastery: Zealots turned on their order; the Scarlet Crusade is the same story
+shadowlands,ZONE_90_BA_Garden_Walk,map,Elwynn Forest: Northshire Valley: Calm gardens and pools; peaceful abbey valley
+shadowlands,ZONE_90_BA_General_Walk,map,"Elwynn Forest: Bright, noble, serene; the brightest open zone"
+shadowlands,ZONE_90_BA_Kyrian_Training_Walk,map,Elwynn Forest: Northshire Valley: Aspirants beginning their path; new paladins and priests start here
+shadowlands,ZONE_90_BA_Maldraxxus_Walk,map,Western Plaguelands: Sorrow Hill: Undead invading holy ground
+shadowlands,ZONE_90_MAW_Fortress_Walk,map,Naxxramas: Jailer's fortress; a death fortress
+shadowlands,ZONE_90_MAW_Prologue_General_Walk,map,Eastern Plaguelands: Plaguewood: Death realm dread; nearest Scourge heart
+shadowlands,ZONE_90_MAW_Wilds_GeneralWalk,map,"Blasted Lands: Barren, broken wastes"
+shadowlands,ZONE_90_MX_HouseofEyes_Walk,map,Eastern Plaguelands: Terrordale: Spies and spiders in a blighted land
+shadowlands,ZONE_90_MX_HouseofRituals_Domination,map,Eastern Plaguelands: Plaguewood: Dark ritual vault; the Scourge heart of the plaguelands
+shadowlands,ZONE_90_MX_HouseoftheChosen_Walk,map,Stratholme: Undead war host and forges
+shadowlands,ZONE_90_MX_Necropolis_Walk,map,Naxxramas: Floating necropolises; Naxxramas is one
+shadowlands,ZONE_90_MX_TheaterofPain_Walk,map,Stranglethorn Vale: Gurubashi Arena: A bloodsport arena
+shadowlands,ZONE_90_OR_Broker_Walk,map,Tanaris: Gadgetzan: Exotic traders' market
+shadowlands,ZONE_90_RD_Courtyard,map,Duskwood: Darkshire: Gothic town under watch; Darkshire is the same image
+shadowlands,ZONE_90_RD_EmberCourt_GeneralWalk,map,Tirisfal Glades: Already at Tirisfal via the same picks. Keep
+shadowlands,ZONE_90_RD_Interior_Chapel,map,Scarlet Monastery: Gothic manor chapel; already has Halls of Atonement
+shadowlands,ZONE_90_RD_Interior_Dark_Verb,map,Duskwood: Raven Hill Cemetery: Catacombs and crypts
+shadowlands,ZONE_90_RD_Interior_Verb,map,Scholomance: Forbidden Library; a dark school
+shadowlands,ZONE_90_RD_Ruins,map,Duskwood: Raven Hill: Abandoned hamlets and crypts
+shadowlands,ZONE_90_RD_Scorched,map,"Burning Steppes: Burned, ashen land"
+shadowlands,ZONE_90_RD_Swamp,map,"Swamp of Sorrows: Dark mire, direct match"
+shadowlands,ZONE_91_Ch7_BA_UtherDoubt_Memory3,map,"Western Plaguelands: Ruins of Andorhal: Retail plays this at Andorhal; same place, Forever's name for it"
+shadowlands,ZONE_91_MAW_Korthia_GeneralWalk,map,Azshara: Shattered ancient city of knowledge; Azshara is ruined ancient grandeur
+shadowlands,ZONE_91_MAW_Korthia_KeepersRespite,map,Azshara: Ruins of Eldarath: Ancient ruins with lore keepers
+shadowlands,ZONE_91_MAW_Korthia_Vault,map,Uldaman: Titan-like vault of secrets
+shadowlands,ZONE_91_MAW_Korthia_Vault_Interior_Walk,map,Uldaman: Inner vault chambers
+shadowlands,ZONE_92_ZM_Caves_Automa,map,Uldaman: Automa caves; Uldaman's stone keepers
+shadowlands,ZONE_92_ZM_Caves_Base,map,Uldaman: Precursor caves
+shadowlands,ZONE_92_ZM_Interiors_Base,map,Uldaman: First-Ones interior
+shadowlands,ZONE_92_ZM_Interiors_Desert,map,Ahn'Qiraj: Desert crypts
+shadowlands,ZONE_92_ZM_Interiors_Large,map,Uldaman: Large First-Ones interior
+shadowlands,ZONE_92_ZM_Interiors_Tension,map,Uldaman: Tense First-Ones interior
+shadowlands,ZONE_92_ZM_Lush_Forge_Provis,map,Un'Goro Crater: Fire Plume Ridge: Forge of creation
+shadowlands,ZONE_92_ZM_Lush_Garden,map,Un'Goro Crater: Marshal's Refuge: Lush creation garden
+shadowlands,ZONE_92_ZM_SepulcherExterior,map,Ruins of Ahn'Qiraj: Imposing sealed tomb in the desert
+shadowlands,Zone_925_Tirisfal_LordaeronExterior_Walk,map,Tirisfal Glades: Lordaeron itself; direct match
+shadowlands,Zone_925_Tirisfal_LordaeronInterior_Walk,map,Undercity: Already mapped. Keep. Direct match
