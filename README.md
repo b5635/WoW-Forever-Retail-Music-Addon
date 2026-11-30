@@ -46,6 +46,10 @@ Copy `.env.example` to `.env` (it's not committed) and set the paths for your ma
 - `tools\package.bat` builds `dist\RetailMusic-<version>.zip` for CurseForge, with the version from
   `RetailMusic.toc`. The zip holds only the addon, not the music, so players need the music in
   their own `sound\music` folder.
+- Every push to `master` on GitHub builds that zip and publishes it on the repository's Releases
+  page (`.github\workflows\release.yml`). The release's version is the build time in UTC, such as
+  `2026.11.29.153045`, so there's no version to bump. It ships the committed `Data\Data.lua` without rebuilding it, so
+  run `tools\mapping.bat` before committing a mapping change. Upload the zip to CurseForge by hand.
 
 ## What's mapped
 
