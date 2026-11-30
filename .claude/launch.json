@@ -4,13 +4,13 @@
     {
       "name": "walkthrough-page",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8743", "--directory", "E:\\GitHub\\RetailMusic\\.walkthrough"],
+      "runtimeArgs": ["tools/serve_walkthrough.py", "page", "8743"],
       "port": 8743
     },
     {
       "name": "walkthrough-music",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8744", "--directory", "C:\\Program Files (x86)\\World of Warcraft\\_forever_\\sound\\music"],
+      "runtimeArgs": ["tools/serve_walkthrough.py", "music", "8744"],
       "port": 8744
     }
   ]

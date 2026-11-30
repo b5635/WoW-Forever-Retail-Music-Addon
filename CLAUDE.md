@@ -14,6 +14,7 @@ music rather than replacing it. See `README.md` for the player-facing guide.
 | `tools/rm_mapping.py` | Mapping logic, used by `build_data.py` and `mapping_report.py`. Offline only |
 | `tools/music_tester.py` | Tkinter GUI to preview music outside the game. It also writes `unchecked.csv` |
 | `tools/walkthrough.py`, `mapping/walkthrough.csv` | Steps through an expansion's music and records decisions. Writes listening pages to `.walkthrough/`, gitignored. Reads `reports/retail_set_files.csv` and `retail_set_places.csv`, and groups zone stops by the retail places that play each set |
+| `tools/serve_walkthrough.py` | Local HTTP server for `.walkthrough/` (`page`) or `RM_MUSIC_DIR` (`music`), started from `.claude/launch.json`, which holds no machine paths |
 | `tools/fetch_*.py` | The only tools that touch the network |
 | `mappings/` | Cached Blizzard tables and track lengths (not `mapping/`, the hand-edited CSVs). Don't re-download them |
 | `reports/` | Generated and gitignored. Use these to answer questions: `areas.csv`, `tracks.csv`, `retail_sets.csv`, `retail_set_files.csv`, `retail_set_places.csv`, `categories.csv`, `summary.txt`. If they're missing or stale, regenerate them with `tools\mapping.bat` without asking |

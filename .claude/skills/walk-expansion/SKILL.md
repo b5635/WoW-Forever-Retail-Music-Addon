@@ -23,7 +23,7 @@ Add `--tracks` only when you need filenames, such as when only part of a set fit
 1. Run `next` with `RM_WALKTHROUGH_HTTP_PORT=8744` set, so the page's audio tags point at
    `http://localhost:8744/...` instead of `file://` (the built-in browser pane only snapshots `file://`
    pages — it can't play those). Start two local servers with `preview_start` from `.claude/launch.json`:
-   `walkthrough-music` (serves `RM_MUSIC_DIR` on port 8744) and `walkthrough-page` (serves `.walkthrough/`
+   `walkthrough-music` (serves `RM_MUSIC_DIR` from `.env` on port 8744, via `tools/serve_walkthrough.py`) and `walkthrough-page` (serves `.walkthrough/`
    on port 8743). Then `navigate` the pane to `http://localhost:8743/<expansion>.html`. Give the user the
    sets to decide. Don't repeat the whole list if the page shows it.
 2. For each undecided set, start from the places, not the set name. Set names are arbitrary labels, so never
