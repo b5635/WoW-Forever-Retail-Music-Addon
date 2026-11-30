@@ -32,14 +32,19 @@ jobs:
         shell: cmd
         run: call tools\package.bat nopause
 
+      # The setup wizard, with the committed setup\manifest.tsv inside it.
+      - name: Build the setup wizard
+        shell: cmd
+        run: call tools\build_setup.bat nopause
+
       - name: Publish the release
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ steps.version.outputs.version }}
         run: >
-          gh release create "v$env:VERSION" "dist/RetailMusic-$env:VERSION.zip"
+          gh release create "v$env:VERSION" "dist/RetailMusic-$env:VERSION.zip" "dist/RetailMusicSetup.exe"
           --target $env:GITHUB_SHA
           --title "RetailMusic $env:VERSION"
-          --notes "Unzip into Interface\AddOns. Music isn't included."
+          --notes "Easiest: download RetailMusicSetup.exe and run it. It finds WoW Forever, downloads the music and installs the addon. Or unzip the zip into Interface\AddOns and get the music yourself."
           --generate-notes

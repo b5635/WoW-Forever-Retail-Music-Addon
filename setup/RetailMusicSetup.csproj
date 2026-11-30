@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The RetailMusic setup wizard. .NET Framework 4.8 is part of Windows 10 (1903 and later)
+       and Windows 11, so players run the exe without installing anything. Build with
+       tools\build_setup.bat. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>RetailMusicSetup</AssemblyName>
+    <RootNamespace>RetailMusicSetup</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>setup.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <Product>RetailMusic Setup</Product>
+    <Description>Downloads RetailMusic's music and installs the addon for WoW Forever</Description>
+    <Copyright>RetailMusic</Copyright>
+    <!-- No RetailMusicSetup.exe.config next to the exe: it runs on its own. -->
+    <GenerateSupportedRuntime>false</GenerateSupportedRuntime>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="manifest.tsv" LogicalName="manifest.tsv" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="System.Web.Extensions" />
+  </ItemGroup>
+</Project>
