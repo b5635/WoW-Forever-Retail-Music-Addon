@@ -7,7 +7,7 @@ Warcraft III songs show up where they make sense. Where the addon has nothing to
 plays its own music like normal.
 
 Want to see what plays where before installing? The [zone map](https://b5635.github.io/WoW-Forever-Retail-Music-Addon/)
-lists every zone and subzone and its tracks.
+lists every zone and subzone with its tracks, and you can play them right there.
 
 > [!WARNING]
 > **The addon does NOT include any music.** The zip is only the list of what plays where. **You have to run `RetailMusicSetup.exe` from the
