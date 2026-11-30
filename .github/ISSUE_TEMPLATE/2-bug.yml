@@ -1,0 +1,40 @@
+name: Addon bug
+description: Lua errors, commands or settings that don't work, the addon not loading
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen
+      description: Steps someone else could follow. "Type /rm next in Orgrimmar" is plenty.
+      placeholder: |
+        1. Go to ...
+        2. Type ...
+        3. See ...
+  - type: textarea
+    id: error
+    attributes:
+      label: Lua error (if any)
+      description: |
+        Paste the whole error. If you don't see errors, type `/console scriptErrors 1`, `/reload`, and try again.
+        BugSack output works too.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Addon version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: addons
+    attributes:
+      label: Other music or sound addons
+      description: Anything else that touches music can get in the way. Did it still happen with only Retail Music enabled?

@@ -1,0 +1,54 @@
+name: Wrong or missing music
+description: A place plays the wrong music, no music, or a track that doesn't fit
+labels: ["music"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting this. Where you were is the most useful part, so the more exact the better.
+  - type: input
+    id: place
+    attributes:
+      label: Where were you?
+      description: Zone and subzone, exactly as the game shows them. Indoors? Say which building or cave.
+      placeholder: Elwynn Forest, Goldshire, inside the inn
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's wrong?
+      options:
+        - No music at all
+        - Only Forever's music, nothing from retail
+        - A track that doesn't fit the place
+        - Music from the wrong zone or subzone
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: rm
+    attributes:
+      label: What /rm says
+      description: Stand in the spot, type `/rm`, and paste what it printed. A screenshot of chat works too.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: If a track felt wrong, what would fit better? Name a track or zone if you have one in mind.
+  - type: textarea
+    id: unknown
+    attributes:
+      label: /rm unknown (optional)
+      description: |
+        If the place seems unrecognized, type `/rm unknown` and paste the list. Or `/reload`, then attach
+        `_forever_\WTF\Account\<your account>\SavedVariables\RetailMusic.lua`.
+  - type: input
+    id: version
+    attributes:
+      label: Addon version
+      description: The release you downloaded, or the Version line in RetailMusic.toc.
+      placeholder: 0.1.0

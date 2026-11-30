@@ -1,0 +1,37 @@
+name: Setup program problem
+description: RetailMusicSetup.exe can't find the game, downloads fail, or the install goes wrong
+labels: ["setup"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Which step it was on, and the exact message it showed. A screenshot helps a lot.
+    validations:
+      required: true
+  - type: input
+    id: gamepath
+    attributes:
+      label: Where is the game installed?
+      placeholder: D:\Games\World of Warcraft
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11
+        - Windows 10
+        - Other
+  - type: textarea
+    id: log
+    attributes:
+      label: Setup log
+      description: |
+        Open `%LOCALAPPDATA%\RetailMusicSetup` (paste that into the Explorer address bar) and attach `setup.log`,
+        or paste the last part of it here.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Setup version
+      description: The release you downloaded it from.
