@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RetailMusic Zone Map</title>
+<meta name="description" content="Every zone and subzone RetailMusic maps in WoW Forever, and the music that plays there.">
+<style>
+:root {
+  --bg: #f6f4ef; --panel: #fffdf8; --text: #23201b; --muted: #6f685d; --line: #e2ddd2;
+  --accent: #8a5a12; --hover: #f0ebe0; --sel: #efe3cc;
+  --k-retail: #2f6db5; --k-ai: #8b4fb3; --k-forever: #4d7a32; --k-cat: #b5662f; --k-wc3: #a83a3a; --k-hand: #a0157a;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15140f; --panel: #1e1c17; --text: #ebe6da; --muted: #a39b8c; --line: #34302a;
+    --accent: #e0b15c; --hover: #29261f; --sel: #3a3123;
+    --k-retail: #77a8e8; --k-ai: #c493e3; --k-forever: #93c46e; --k-cat: #e59a64; --k-wc3: #e57b7b; --k-hand: #f07cc8;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15140f; --panel: #1e1c17; --text: #ebe6da; --muted: #a39b8c; --line: #34302a;
+  --accent: #e0b15c; --hover: #29261f; --sel: #3a3123;
+  --k-retail: #77a8e8; --k-ai: #c493e3; --k-forever: #93c46e; --k-cat: #e59a64; --k-wc3: #e57b7b; --k-hand: #f07cc8;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--text); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+a { color: var(--accent); }
+header { padding: 20px 16px 12px; max-width: 1280px; margin: 0 auto; }
+header h1 { margin: 0 0 4px; font-size: 1.6rem; }
+header p { margin: 0 0 10px; color: var(--muted); max-width: 70ch; }
+nav.links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+nav.links a { text-decoration: none; font-weight: 600; }
+nav.links a:hover { text-decoration: underline; }
+main { display: grid; grid-template-columns: 340px 1fr; gap: 16px; max-width: 1280px; margin: 0 auto; padding: 0 16px 24px; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+#side { display: flex; flex-direction: column; height: calc(100vh - 150px); min-height: 420px; position: sticky; top: 12px; }
+#search { margin: 10px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); color: var(--text); font: inherit; }
+#count { padding: 0 12px 6px; color: var(--muted); font-size: 0.85rem; }
+#list { overflow-y: auto; flex: 1; padding-bottom: 8px; }
+.zone > button, .sub { display: block; width: 100%; text-align: left; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; padding: 5px 12px; }
+.zone > button { font-weight: 600; display: flex; gap: 6px; align-items: baseline; }
+.zone > button .tw { color: var(--muted); width: 1em; flex: none; }
+.zone > button .tag { margin-left: auto; font-weight: 400; font-size: 0.75rem; color: var(--muted); }
+.sub { padding-left: 32px; font-size: 0.93rem; }
+.sub.inh { color: var(--muted); }
+.zone > button:hover, .sub:hover { background: var(--hover); }
+.sel { background: var(--sel) !important; }
+.subs { display: none; }
+.zone.open .subs { display: block; }
+#detail { padding: 18px 20px; min-width: 0; }
+#detail h2 { margin: 0; font-size: 1.35rem; }
+#detail .crumb { color: var(--muted); margin: 0 0 2px; }
+#detail .crumb a { cursor: pointer; }
+.facts { color: var(--muted); margin: 6px 0 14px; }
+.facts b { color: var(--text); font-weight: 600; }
+.summary { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.chip { white-space: nowrap; font-size: 0.8rem; padding: 2px 9px; border-radius: 999px; border: 1px solid currentColor; }
+.k-Retail { color: var(--k-retail); } .k-AI { color: var(--k-ai); } .k-Forever { color: var(--k-forever); }
+.k-Category { color: var(--k-cat); } .k-Hand-picked { color: var(--k-hand); } .k-Warcraft3 { color: var(--k-wc3); }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.03em; }
+td.len { font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--muted); }
+td.name { min-width: 18ch; width: 34%; overflow-wrap: anywhere; }
+td.name small { display: block; color: var(--muted); }
+td.why { color: var(--muted); min-width: 16ch; }
+td.why .inh { font-style: italic; }
+td.why .walk { display: block; margin-top: 2px; font-size: 0.8rem; color: var(--accent); }
+.empty { color: var(--muted); padding: 30px 0; }
+.legend { color: var(--muted); font-size: 0.85rem; margin-top: 16px; }
+.legend p { margin: 4px 0; }
+footer { max-width: 1280px; margin: 0 auto; padding: 0 16px 24px; color: var(--muted); font-size: 0.85rem; }
+body:has(#player:not([hidden])) footer { padding-bottom: 90px; }
+@media (min-width: 801px) {
+  /* The list fills the window once the header scrolls away, above the player bar if it's showing. */
+  #side { height: calc(100vh - 24px); }
+  body:has(#player:not([hidden])) #side { height: calc(100vh - 84px); }
+}
+td.play { width: 1%; padding-right: 0; }
+.pb { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); color: var(--accent); cursor: pointer; font-size: 0.75rem; line-height: 1; }
+.pb:hover, .pb.on { border-color: var(--accent); }
+.pb.on { background: var(--accent); color: var(--panel); }
+#player { position: fixed; left: 0; right: 0; bottom: 0; display: flex; gap: 12px; align-items: center; padding: 10px 16px; background: var(--panel); border-top: 1px solid var(--line); z-index: 5; }
+#player[hidden] { display: none; }
+#now { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+#player audio { width: min(420px, 60vw); height: 36px; }
+.tolist { display: none; }
+#detail { container-type: inline-size; }
+/* A narrow detail panel (phones, small windows) shows each track as a card instead of a table row. */
+@container (max-width: 640px) {
+  .tablewrap { overflow: visible; }
+  table, tbody { display: block; }
+  thead { display: none; }
+  tr { display: grid; grid-template-columns: 40px 1fr auto; grid-template-areas: "play name len" "play kind kind" "play why why"; column-gap: 8px; row-gap: 3px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  td { display: block; padding: 0; border: 0; min-width: 0 !important; }
+  td.play { grid-area: play; width: auto; }
+  td.name { grid-area: name; }
+  td.len { grid-area: len; }
+  td.kind { grid-area: kind; }
+  td.why { grid-area: why; font-size: 0.88rem; }
+}
+@media (max-width: 800px) {
+  header { padding-top: 14px; }
+  header h1 { font-size: 1.35rem; }
+  main { grid-template-columns: 1fr; gap: 12px; }
+  #side { position: static; height: 42vh; min-height: 260px; }
+  #detail { padding: 14px; scroll-margin-top: 8px; }
+  .tolist { display: inline-block; font-size: 0.85rem; margin-bottom: 8px; }
+  #player { padding: 8px 12px; gap: 10px; }
+  #now { font-size: 0.85rem; }
+  #player audio { width: 55%; height: 32px; }
+  body:has(#player:not([hidden])) footer { padding-bottom: 70px; }
+}
+@media (max-width: 420px) {
+  #player { flex-direction: column; align-items: stretch; gap: 4px; }
+  #player audio { width: 100%; }
+  body:has(#player:not([hidden])) footer { padding-bottom: 96px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>RetailMusic zone map</h1>
+  <p>Every zone and subzone RetailMusic adds music to in WoW Forever, and what plays there with the default settings. Pick a place from the list or search for a zone, subzone or track.</p>
+  <nav class="links">
+    <a href="https://github.com/b5635/WoW-Forever-Retail-Music-Addon#readme">README</a>
+    <a href="https://github.com/b5635/WoW-Forever-Retail-Music-Addon/releases">Download</a>
+    <a href="https://github.com/b5635/WoW-Forever-Retail-Music-Addon/issues">Report a problem</a>
+    <a href="https://github.com/b5635/WoW-Forever-Retail-Music-Addon/blob/master/DEVELOPING.md">Developing</a>
+    <a href="https://github.com/b5635/WoW-Forever-Retail-Music-Addon">GitHub</a>
+  </nav>
+</header>
+<main>
+  <aside id="side" class="panel">
+    <input id="search" type="search" placeholder="Search zones, subzones or tracks" aria-label="Search" autocomplete="off">
+    <div id="count"></div>
+    <div id="list" role="list"></div>
+  </aside>
+  <section id="detail" class="panel"><p class="empty">Loading…</p></section>
+</main>
+<footer>Built from the addon's Data.lua each time it changes on GitHub. ▶ streams the track from wago.tools, and a track's name opens its page there.</footer>
+<div id="player" hidden><span id="now"></span><audio controls preload="none"></audio></div>
+<script src="data.js"></script>
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  const list = $("#list"), detail = $("#detail"), search = $("#search"), count = $("#count");
+  let D, byZone = new Map(), selected = null;
+
+  const KIND_TEXT = {
+    Retail: "Played in this place on retail WoW",
+    AI: "A theme pick for this place, suggested by the AI. The Why column says why",
+    "Hand-picked": "A track the addon's author picked by hand",
+    Forever: "WoW Forever's own music for this place",
+    Category: "Shared by every subzone in this category",
+    "Warcraft 3": "A Warcraft 3 track picked for this place",
+  };
+  const kcls = k => "k-" + k.replace(/\s+/g, "");
+  const brk = s => esc(s).replace(/_/g, "_<wbr>");
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const len = s => s ? `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}` : "";
+  const keyOf = p => p.sub ? `${p.zone}/${p.sub}` : p.zone;
+
+  function trackName(t) {
+    const i = t.name.lastIndexOf("/");
+    return { base: t.name.slice(i + 1).replace(/\.mp3$|\.ogg$/i, ""), folder: i > 0 ? t.name.slice(0, i) : "" };
+  }
+  function trackLink(t) {
+    return t.id ? `https://wago.tools/files?search=${t.id}` : "";
+  }
+
+  // --- Playing tracks ------------------------------------------------------------------
+  // WoW files come from wago.tools, trying the newest retail builds, then Forever's, the same
+  // order as the setup wizard. A build without the file answers with an empty body.
+  // Warcraft 3 tracks play straight from where setup downloads them.
+  const player = $("#player audio"), nowName = $("#now"), bar = $("#player");
+  let playing = null, buildsP = null, objectUrl = null, loadId = 0;
+  const FALLBACK_BUILDS = ["12.1.5.70961", "1.60.1.71139"];
+
+  function builds() {
+    buildsP = buildsP || fetch("https://wago.tools/api/builds").then(r => r.json()).then(d => {
+      const pick = (p, n) => (d[p] || []).slice(0, n).map(b => b.version);
+      const list = [...pick("wow", 2), ...pick("wowf", 1), ...pick("wowt", 1), ...pick("wow_beta", 1)];
+      return list.length ? list : FALLBACK_BUILDS;
+    }).catch(() => FALLBACK_BUILDS);
+    return buildsP;
+  }
+
+  async function sourceFor(t) {
+    if (!t.id) return t.url;
+    for (const v of await builds()) {
+      const r = await fetch(`https://wago.tools/api/casc/${t.id}?version=${encodeURIComponent(v)}`);
+      if (!r.ok) continue;
+      const blob = await r.blob();
+      if (blob.size) return URL.createObjectURL(new Blob([blob], { type: /\.ogg$/i.test(t.name) ? "audio/ogg" : "audio/mpeg" }));
+    }
+    throw new Error("not found");
+  }
+
+  function syncButtons() {
+    document.querySelectorAll(".pb").forEach(b => {
+      const on = +b.dataset.t === playing && !player.paused;
+      b.classList.toggle("on", on);
+      b.textContent = on ? "❚❚" : "▶";
+    });
+  }
+
+  async function play(ti) {
+    if (ti === playing) { player.paused ? player.play() : player.pause(); return; }
+    const t = D.tracks[ti], id = ++loadId;
+    playing = ti;
+    player.pause();
+    bar.hidden = false;
+    nowName.textContent = `Loading ${trackName(t).base}…`;
+    syncButtons();
+    try {
+      const src = await sourceFor(t);
+      if (id !== loadId) return;
+      if (objectUrl) URL.revokeObjectURL(objectUrl);
+      objectUrl = src.startsWith("blob:") ? src : null;
+      player.src = src;
+      nowName.textContent = trackName(t).base;
+      await player.play();
+    } catch (e) {
+      if (id !== loadId) return;
+      nowName.textContent = `Couldn't load ${trackName(t).base} from wago.tools`;
+      playing = null;
+    }
+    syncButtons();
+  }
+
+  player.addEventListener("play", syncButtons);
+  player.addEventListener("pause", syncButtons);
+  player.addEventListener("ended", syncButtons);
+  detail.addEventListener("click", e => {
+    const b = e.target.closest(".pb");
+    if (b) play(+b.dataset.t);
+  });
+
+  new Promise((ok, fail) => window.RM_DATA ? ok(window.RM_DATA) : fail()).then(data => {
+    D = data;
+    for (const p of D.places) {
+      if (!byZone.has(p.zone)) byZone.set(p.zone, { zone: null, subs: [] });
+      const z = byZone.get(p.zone);
+      if (p.sub) z.subs.push(p); else z.zone = p;
+      p.hay = (p.zone + " " + (p.sub || "") + " " + (p.category || "")).toLowerCase();
+      p.trackHay = p.tracks.map(r => D.tracks[r[0]].name.toLowerCase()).join(" ");
+    }
+    renderList("");
+    route();
+  }).catch(() => { detail.innerHTML = '<p class="empty">The data didn\'t load. Try reloading the page.</p>'; });
+
+  function renderList(q) {
+    q = q.trim().toLowerCase();
+    let shown = 0, html = "";
+    for (const [name, z] of byZone) {
+      const zp = z.zone || { zone: name, tracks: [], hay: name.toLowerCase(), trackHay: "" };
+      const match = p => !q || p.hay.includes(q) || p.trackHay.includes(q);
+      const zoneHit = match(zp);
+      const subs = z.subs.filter(s => !q || match(s));
+      if (q && !zoneHit && !subs.length) continue;
+      shown += (zoneHit ? 1 : 0) + subs.length;
+      const open = q && subs.length ? " open" : (selected && selected.zone === name ? " open" : "");
+      html += `<div class="zone${open}" role="listitem"><button data-k="${esc(name)}"><span class="tw">${z.subs.length ? (open ? "▾" : "▸") : ""}</span>${esc(name)}${zp.type ? `<span class="tag">${esc(zp.type)}</span>` : ""}</button>`;
+      if (z.subs.length) {
+        html += '<div class="subs">';
+        for (const s of (q ? subs : z.subs))
+          html += `<button class="sub${s.zoneMusic && !s.category ? " inh" : ""}" data-k="${esc(keyOf(s))}">${esc(s.sub)}</button>`;
+        html += "</div>";
+      }
+      html += "</div>";
+    }
+    list.innerHTML = html || '<p class="empty" style="padding:12px">Nothing matches.</p>';
+    count.textContent = q ? `${shown} places match` : `${byZone.size} zones, ${D.places.length - byZone.size} subzones`;
+    markSelected();
+  }
+
+  function markSelected() {
+    list.querySelectorAll(".sel").forEach(e => e.classList.remove("sel"));
+    if (!selected) return;
+    const b = list.querySelector(`[data-k="${CSS.escape(keyOf(selected))}"]`);
+    if (b) b.classList.add("sel");
+  }
+
+  list.addEventListener("click", e => {
+    const b = e.target.closest("button[data-k]");
+    if (!b) return;
+    const k = b.dataset.k;
+    if (!b.classList.contains("sub")) {
+      const zoneEl = b.parentElement;
+      const wasSel = selected && keyOf(selected) === k;
+      if (wasSel || !zoneEl.classList.contains("open")) {
+        zoneEl.classList.toggle("open");
+        const tw = b.querySelector(".tw");
+        if (tw.textContent) tw.textContent = zoneEl.classList.contains("open") ? "▾" : "▸";
+      }
+    }
+    location.hash = encodeURIComponent(k);
+    // On a phone the place shows below the list, so jump to it. Not for a zone with
+    // subzones, which opens its list to pick from.
+    const stacked = matchMedia("(max-width: 800px)").matches;
+    if (stacked && (b.classList.contains("sub") || !b.querySelector(".tw").textContent))
+      requestAnimationFrame(() => detail.scrollIntoView({ block: "start" }));
+  });
+  detail.addEventListener("click", e => {
+    if (e.target.closest(".tolist")) { e.preventDefault(); $("#side").scrollIntoView({ block: "start" }); }
+  });
+
+  let t;
+  search.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => renderList(search.value), 120); });
+  window.addEventListener("hashchange", route);
+
+  function route() {
+    const k = decodeURIComponent(location.hash.slice(1));
+    const [zone, ...rest] = k.split("/");
+    const sub = rest.join("/");
+    const z = byZone.get(zone);
+    let p = z && (sub ? z.subs.find(s => s.sub === sub) : z.zone);
+    if (z && !p && !sub) p = { zone, tracks: [], missing: true };
+    if (!p) { selected = null; showIntro(); markSelected(); return; }
+    selected = p;
+    showPlace(p, z);
+    markSelected();
+    const zEl = list.querySelector(`[data-k="${CSS.escape(zone)}"]`);
+    if (zEl && !zEl.parentElement.classList.contains("open") && z.subs.length) {
+      zEl.parentElement.classList.add("open");
+      zEl.querySelector(".tw").textContent = "▾";
+    }
+    const b = list.querySelector(".sel");
+    if (b) b.scrollIntoView({ block: "nearest" });
+  }
+
+  function showIntro() {
+    const n = D.places.length, zones = byZone.size;
+    detail.innerHTML = `<h2>Pick a place</h2>
+      <p class="facts">${zones} zones and ${n - zones} subzones have music from RetailMusic, using ${D.tracks.length} different tracks.</p>
+      ${legend()}`;
+  }
+
+  function legend() {
+    return `<div class="legend">${Object.entries(KIND_TEXT).map(([k, v]) => `<p><span class="chip ${kcls(k)}">${k}</span> ${v}.</p>`).join("")}
+      <p>Gray subzones in the list have no music of their own and play their zone's. The settings in game (<code>/rm</code>) can change some of this, see the README.</p></div>`;
+  }
+
+  function showPlace(p, z) {
+    const crumb = p.sub ? `<p class="crumb"><a href="#${encodeURIComponent(p.zone)}">${esc(p.zone)}</a></p>` : "";
+    const facts = [];
+    if (p.type) facts.push(`<b>${esc(p.type[0].toUpperCase() + p.type.slice(1))}</b>`);
+    if (!p.sub && z && z.subs.length) facts.push(`${z.subs.length} subzones`);
+    if (p.category) facts.push(`Category: <b>${esc(p.category)}</b>`);
+    if (p.sub && p.zoneMusic) facts.push(p.category ? "Plays its zone's music plus its category's" : "No music of its own, so it plays its zone's");
+    if (p.sameAsZone) facts.push("Same Forever music as its zone");
+    const kinds = {};
+    for (const r of p.tracks) kinds[r[1]] = (kinds[r[1]] || 0) + 1;
+    const chips = Object.entries(kinds).map(([k, n]) => `<span class="chip ${kcls(k)}" title="${esc(KIND_TEXT[k] || "")}">${k} ${n}</span>`).join("");
+    let rows = "";
+    for (const [ti, kind, ni, inh, walk] of p.tracks) {
+      const tr = D.tracks[ti], nm = trackName(tr), href = trackLink(tr);
+      const name = href ? `<a href="${esc(href)}" target="_blank" rel="noopener" title="Open on wago.tools">${brk(nm.base)}</a>` : brk(nm.base);
+      const why = D.notes[ni] || "N/A";
+      const state = ti === playing ? (player.paused ? "" : " on") : "";
+      rows += `<tr><td class="play"><button class="pb${state}" data-t="${ti}" aria-label="Play ${esc(nm.base)}">${state ? "❚❚" : "▶"}</button></td>
+        <td class="name">${name}${nm.folder ? `<small>${esc(nm.folder)}</small>` : ""}</td>
+        <td class="kind"><span class="chip ${kcls(kind)}">${esc(kind)}</span></td><td class="len">${len(tr.sec)}</td>
+        <td class="why">${esc(why)}${inh ? ' <span class="inh">(from the zone)</span>' : ""}${walk ? `<span class="walk" title="Picked while listening through ${esc(walk)}'s music set by set">From the ${esc(walk)} walkthrough</span>` : ""}</td></tr>`;
+    }
+    detail.innerHTML = `<a class="tolist" href="#">↑ Back to the list</a>${crumb}<h2>${esc(p.sub || p.zone)}</h2>
+      ${facts.length ? `<p class="facts">${facts.join(" · ")}</p>` : ""}
+      ${p.tracks.length ? `<div class="summary">${p.tracks.length} tracks ${chips}</div>
+      <div class="tablewrap"><table><thead><tr><th></th><th>Track</th><th>Mapped</th><th>Length</th><th>Why</th></tr></thead><tbody>${rows}</tbody></table></div>`
+        : `<p class="empty">${p.missing ? "RetailMusic adds nothing to the zone itself, only to some of its subzones." : "Nothing extra plays here, so you hear the game's own music."}</p>`}
+      ${legend()}`;
+    window.scrollTo({ top: Math.min(window.scrollY, detail.offsetTop - 12) });
+  }
+})();
+</script>
+</body>
+</html>

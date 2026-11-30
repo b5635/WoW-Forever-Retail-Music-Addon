@@ -1,6 +1,6 @@
 # A push to master publishes a GitHub release holding the addon's zip, but only when it changes
 # something players get: the addon, its data, the music the wizard downloads, or the wizard itself.
-# Changes to the workflows or the release notes release too. README or tooling edits alone don't. Run it by hand from the Actions tab if you need one.
+# Changes to this workflow or the release notes release too. README or tooling edits alone don't. Run it by hand from the Actions tab if you need one.
 # The version is the build time in UTC, e.g. 2026.11.29.153045. It replaces the one in
 # RetailMusic.toc for the release only, so there's nothing to bump by hand.
 name: Release
@@ -17,7 +17,7 @@ on:
       - tools/copy_addon.bat
       - tools/package.bat
       - tools/build_setup.bat
-      - .github/workflows/**
+      - .github/workflows/release.yml
       - .github/release_notes.md
   workflow_dispatch:
 
