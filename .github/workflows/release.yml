@@ -57,5 +57,5 @@ jobs:
           gh release create "v$env:VERSION" "dist/RetailMusic-$env:VERSION.zip" "dist/RetailMusicSetup.exe"
           --target $env:GITHUB_SHA
           --title "RetailMusic $env:VERSION"
-          --notes "Easiest: download RetailMusicSetup.exe and run it. It finds WoW Forever, downloads the music and installs the addon. Or unzip the zip into Interface\AddOns and get the music yourself."
+          --notes "The zip has NO music in it. You have to run RetailMusicSetup.exe to download the music, or the addon won't work. Setup finds WoW Forever, downloads the music and installs the addon too. Got the addon from WowUp or the zip? Still run setup once for the music."
           --generate-notes

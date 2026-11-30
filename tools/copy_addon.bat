@@ -17,6 +17,8 @@ if not exist "media\silence.mp3" (
 mkdir "%~1\Data" 2>nul
 mkdir "%~1\media" 2>nul
 copy /y "RetailMusic.toc" "%~1\" >nul || exit /b 1
+rem Same TOC under WowUp Hub's WoW Forever name, so the Hub lists the release for Forever.
+copy /y "RetailMusic.toc" "%~1\RetailMusic_Forever.toc" >nul || exit /b 1
 copy /y "Core.lua" "%~1\" >nul || exit /b 1
 copy /y "README.md" "%~1\" >nul || exit /b 1
 copy /y "Data\Data.lua" "%~1\Data\" >nul || exit /b 1
