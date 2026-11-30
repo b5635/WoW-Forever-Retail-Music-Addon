@@ -1,0 +1,45 @@
+# Every push to master publishes a GitHub release holding the addon's zip.
+# The version is the build time in UTC, e.g. 2026.11.29.153045. It replaces the one in
+# RetailMusic.toc for the release only, so there's nothing to bump by hand.
+name: Release
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    # Windows, because tools\package.bat does the packaging.
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Set the version
+        id: version
+        shell: pwsh
+        run: |
+          $toc = Get-Content RetailMusic.toc
+          if (-not ($toc -match '^## Version:')) { throw 'No "## Version:" line in RetailMusic.toc.' }
+          $version = (Get-Date).ToUniversalTime().ToString('yyyy.MM.dd.HHmmss')
+          $toc -replace '^## Version:.*', "## Version: $version" | Set-Content RetailMusic.toc
+          "version=$version" >> $env:GITHUB_OUTPUT
+
+      - name: Package
+        shell: cmd
+        run: call tools\package.bat nopause
+
+      - name: Publish the release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: >
+          gh release create "v$env:VERSION" "dist/RetailMusic-$env:VERSION.zip"
+          --target $env:GITHUB_SHA
+          --title "RetailMusic $env:VERSION"
+          --notes "Unzip into Interface\AddOns. Music isn't included."
+          --generate-notes
