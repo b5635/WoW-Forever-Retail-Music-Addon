@@ -1,0 +1,18 @@
+name: Idea or music suggestion
+description: A track that would fit somewhere, a new setting, or anything else you'd like
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's the idea?
+      description: |
+        For music, say which track (name, expansion, or a link) and where it should play.
+        For a feature, say what you'd use it for.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it fit?
+      description: Optional, but it helps. Hand-picked tracks get a short note saying why they're there.
