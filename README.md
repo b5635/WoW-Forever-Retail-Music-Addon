@@ -37,7 +37,7 @@ Copy `.env.example` to `.env` (it's not committed) and set the paths for your ma
 
 | Setting | What it is |
 |---|---|
-| `RM_MUSIC_DIR` | The game's `sound\music` folder, which the Python tools read |
+| `RM_MUSIC_DIR` | The game's `sound\music` folder, which the Python tools and `tools\serve_walkthrough.py` read |
 | `RM_ADDON_DIR` | Where `tools\deploy.bat` installs the addon |
 
 - `tools\deploy.bat` copies the addon's files to `RM_ADDON_DIR`, overwriting them and deleting
