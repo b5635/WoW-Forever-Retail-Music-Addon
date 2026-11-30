@@ -68,6 +68,26 @@ Run `tools\mapping.bat`, then open `reports\`:
 | `retail_sets.csv` | Every retail music set: how much is used, to find more to suggest |
 | `categories.csv` | Every group of subzones with the same Forever music: how many, and its tracks |
 
+### The zone map site
+
+`site/` is the [zone map](https://b5635.github.io/WoW-Forever-Retail-Music-Addon/) on GitHub Pages:
+every zone and subzone in `Data\Data.lua`, what plays there with the default settings, and the Why
+note for each track. `tools\build_site.py` writes `site\data.js` from `Data.lua`, `TesterInfo.json`,
+`setup\manifest.tsv` and `mappings\listfile_music.csv`. It runs at the end of `mapping.bat`, and
+`.github/workflows/pages.yml` runs it again and publishes the site whenever one of those changes on
+master, so `data.js` isn't committed. Its `resolve` copies `Resolve` in `Core.lua` with the
+default settings, so change it along with the other two.
+
+To look at it locally, run `tools\site.bat`: it rebuilds `data.js` and opens the page. `mapping.bat`
+rebuilds it too, so after a mapping change just refresh the page.
+
+A suggestion whose note says it was the user's pick ("User's pick after listening" and the like)
+shows as Hand-picked instead of AI, with "user" written as "author". One whose set was marked `map`
+in `mapping\walkthrough.csv` says which expansion's walkthrough it came from. `build_data.py` puts
+those sets and their files in `TesterInfo.json` under `walkthrough`.
+
+The first time, set Settings > Pages > Source to "GitHub Actions" on GitHub.
+
 ## Hearing it without the game
 
 Run `tools\music_tester.bat` to play each zone and subzone's music from `Data\Data.lua`,

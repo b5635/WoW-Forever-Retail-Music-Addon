@@ -2,6 +2,7 @@
 
     python tools/serve_walkthrough.py page 8743    serves .walkthrough/
     python tools/serve_walkthrough.py music 8744   serves RM_MUSIC_DIR from .env
+    python tools/serve_walkthrough.py site 8745    serves site/, the GitHub Pages zone map
 
 Paths come from the project and .env, so .claude/launch.json holds no machine paths.
 Listens on 127.0.0.1 only.
@@ -15,12 +16,14 @@ from rm_mapping import ROOT, music_folder  # noqa: E402
 
 
 def main():
-    if len(sys.argv) != 3 or sys.argv[1] not in ("page", "music") or not sys.argv[2].isdigit():
-        raise SystemExit("usage: serve_walkthrough.py page|music PORT")
+    if len(sys.argv) != 3 or sys.argv[1] not in ("page", "music", "site") or not sys.argv[2].isdigit():
+        raise SystemExit("usage: serve_walkthrough.py page|music|site PORT")
     which, port = sys.argv[1], int(sys.argv[2])
     if which == "page":
         folder = ROOT / ".walkthrough"
         folder.mkdir(exist_ok=True)
+    elif which == "site":
+        folder = ROOT / "site"
     else:
         folder = music_folder()
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(folder))

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Writes Data/Data.lua, the mapping the addon reads. Run tools/mapping.bat after edits."""
+import csv
 import json
 import pathlib
 import subprocess
@@ -142,8 +143,24 @@ def write_tester_info(m, out):
     categories = {
         c["name"]: {"why": c["why"], "unchecked": timed(c["unchecked"])} for c in m.categories.values()
     }
+    # Files in sets marked "map" in mapping/walkthrough.csv, with the expansion, for the zone map
+    # site. Sorted, so the file only changes when the walkthrough does.
+    sets, files = {}, {}
+    wt_path = rm.ROOT / "mapping" / "walkthrough.csv"
+    if wt_path.exists():
+        files_of = m._retail_sets()
+        with open(wt_path, encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                if row["decision"] == "map":
+                    sets[row["retail_set"]] = row["expansion"]
+                    for fdid in files_of.get(row["retail_set"], ()):
+                        rel = m.usable(fdid)
+                        if rel:
+                            files.setdefault(rel, row["expansion"])
+    walkthrough = {"sets": dict(sorted(sets.items())), "files": dict(sorted(files.items()))}
     with open(out, "w", encoding="utf-8", newline="\n") as f:
-        json.dump({"places": places, "categories": categories}, f, ensure_ascii=False, indent=0)
+        json.dump({"places": places, "categories": categories, "walkthrough": walkthrough},
+                  f, ensure_ascii=False, indent=0)
 
 
 def silence():

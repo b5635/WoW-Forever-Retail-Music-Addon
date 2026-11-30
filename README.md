@@ -6,6 +6,9 @@ place get shuffled in with it. Some places also get hand-picked tracks that fit 
 Warcraft III songs show up where they make sense. Where the addon has nothing to add, the game
 plays its own music like normal.
 
+Want to see what plays where before installing? The [zone map](https://b5635.github.io/WoW-Forever-Retail-Music-Addon/)
+lists every zone and subzone and its tracks.
+
 > [!WARNING]
 > **The addon does NOT include any music.** The zip is only the list of what plays where. **You have to run `RetailMusicSetup.exe` from the
 > [Releases page](https://github.com/b5635/WoW-Forever-Retail-Music-Addon/releases) to download the

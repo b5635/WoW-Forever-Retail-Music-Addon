@@ -4,14 +4,32 @@
     {
       "name": "walkthrough-page",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["tools/serve_walkthrough.py", "page", "8743"],
+      "runtimeArgs": [
+        "tools/serve_walkthrough.py",
+        "page",
+        "8743"
+      ],
       "port": 8743
     },
     {
       "name": "walkthrough-music",
       "runtimeExecutable": "python",
-      "runtimeArgs": ["tools/serve_walkthrough.py", "music", "8744"],
+      "runtimeArgs": [
+        "tools/serve_walkthrough.py",
+        "music",
+        "8744"
+      ],
       "port": 8744
+    },
+    {
+      "name": "site",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "tools/serve_walkthrough.py",
+        "site",
+        "8745"
+      ],
+      "port": 8745
     }
   ]
 }

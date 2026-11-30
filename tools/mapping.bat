@@ -11,6 +11,7 @@ if not defined PY (
 "%PY%" tools\build_data.py || goto :failed
 "%PY%" tools\mapping_report.py || goto :failed
 "%PY%" tools\build_manifest.py || goto :failed
+"%PY%" tools\build_site.py || goto :failed
 echo.
 echo Done. Open reports\summary.txt, then /reload in game.
 if "%~1"=="" pause
