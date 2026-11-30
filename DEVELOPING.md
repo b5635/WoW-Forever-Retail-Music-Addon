@@ -70,13 +70,13 @@ Run `tools\mapping.bat`, then open `reports\`:
 
 ### The zone map site
 
-`site/` is the [zone map](https://b5635.github.io/WoW-Forever-Retail-Music-Addon/) on GitHub Pages:
+`docs/` is the [zone map](https://b5635.github.io/WoW-Forever-Retail-Music-Addon/) on GitHub Pages:
 every zone and subzone in `Data\Data.lua`, what plays there with the default settings, and the Why
-note for each track. `tools\build_site.py` writes `site\data.js` from `Data.lua`, `TesterInfo.json`,
-`setup\manifest.tsv` and `mappings\listfile_music.csv`. It runs at the end of `mapping.bat`, and
-`.github/workflows/pages.yml` runs it again and publishes the site whenever one of those changes on
-master, so `data.js` isn't committed. Its `resolve` copies `Resolve` in `Core.lua` with the
-default settings, so change it along with the other two.
+note for each track. `tools\build_site.py` writes `docs\data.js` from `Data.lua`, `TesterInfo.json`,
+`setup\manifest.tsv` and `mappings\listfile_music.csv`. It runs at the end of `mapping.bat`.
+**Commit `docs\data.js` along with `Data.lua`**: GitHub serves `docs/` on master as it is, with
+no build step. Its `resolve` copies `Resolve` in `Core.lua` with the default settings, so change it
+along with the other two.
 
 To look at it locally, run `tools\site.bat`: it rebuilds `data.js` and opens the page. `mapping.bat`
 rebuilds it too, so after a mapping change just refresh the page.
@@ -86,7 +86,8 @@ shows as Hand-picked instead of AI, with "user" written as "author". One whose s
 in `mapping\walkthrough.csv` says which expansion's walkthrough it came from. `build_data.py` puts
 those sets and their files in `TesterInfo.json` under `walkthrough`.
 
-The first time, set Settings > Pages > Source to "GitHub Actions" on GitHub.
+Pages is set to "Deploy from a branch", `master`, `/docs` under Settings > Pages. `docs/.nojekyll`
+stops GitHub from running Jekyll on it.
 
 ## Hearing it without the game
 

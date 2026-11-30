@@ -1,5 +1,5 @@
 @echo off
-rem Rebuilds site\data.js from the committed data and opens the zone map in your browser.
+rem Rebuilds docs\data.js from the committed data and opens the zone map in your browser.
 rem Run tools\mapping.bat first if you changed mapping\*.csv. Works offline.
 cd /d "%~dp0.."
 set "PY="
@@ -14,4 +14,4 @@ if not defined PY (
     if "%~1"=="" pause
     exit /b 1
 )
-if not "%~1"=="nopen" start "" "site\index.html"
+if not "%~1"=="nopen" start "" "docs\index.html"

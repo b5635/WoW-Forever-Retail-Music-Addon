@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes site/data.js, the data the GitHub Pages site shows: every zone and subzone in
+"""Writes docs/data.js, the data the GitHub Pages site shows: every zone and subzone in
 Data/Data.lua and what plays there with the addon's default settings.
 
 Reads only committed files (Data/Data.lua, Data/TesterInfo.json, setup/manifest.tsv,
@@ -11,7 +11,7 @@ import pathlib
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-OUT = ROOT / "site" / "data.js"
+OUT = ROOT / "docs" / "data.js"
 
 # Defaults from Core.lua. Resolve below must follow Core.lua's Resolve with these settings.
 DEFAULTS = {"zoneMusic": False, "uncategorized": True, "suggestions": True, "categories": True}
@@ -275,7 +275,7 @@ def main():
     payload = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     OUT.write_text(f"window.RM_DATA={payload};\n", encoding="utf-8")
     zones = sum(1 for p in places if "sub" not in p)
-    print(f"site/data.js: {zones} zones, {len(places) - zones} subzones, {len(tracks)} tracks")
+    print(f"docs/data.js: {zones} zones, {len(places) - zones} subzones, {len(tracks)} tracks")
 
 
 if __name__ == "__main__":
