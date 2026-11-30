@@ -5,3 +5,5 @@
 __pycache__/
 /.walkthrough/
 /reports/
+/setup/bin/
+/setup/obj/

@@ -23,6 +23,33 @@ Retail's tracks play from the game's `_forever_\sound\music` folder, not from th
 the addon needs that folder in place. Restart the game after adding files to it: `/reload`
 doesn't find new files.
 
+## Getting the music (for players)
+
+Download `RetailMusicSetup.exe` from the [Releases page](https://github.com/b5635/WoW-Forever-Retail-Music-Addon/releases)
+and run it. There's nothing to install. It needs Windows 10 (May 2019 update or later) or Windows 11.
+
+1. **Find WoW Forever.** It looks in the registry, Battle.net's settings, the running game and the
+   usual folders. Browse accepts the World of Warcraft folder, `_forever_`, or any folder inside it.
+2. **Choose your music.** World of Warcraft and Warcraft III music are both ticked. Each shows how much
+   is already downloaded and how much is left, with the free space on the drive.
+3. **Download.** Three files at a time, with progress, speed, time left, and Pause. Failed files can be
+   tried again. If many fail in a row it stops and suggests checking the connection.
+4. **Install the addon.** If it's missing or older than the newest release, setup downloads and installs
+   it. A copy in a wrongly named folder, like `AddOns\RetailMusic-master`, can be moved aside.
+5. **Done.** Fully restart the game: `/reload` doesn't find new music files.
+
+Things worth knowing:
+
+- Only the music the addon plays is downloaded (about 4 GB), not all of retail's music.
+- **"Windows protected your PC"**: the exe isn't signed. Click **More info**, then **Run anyway**.
+- **Program Files**: if Windows won't let setup save files there, it says so and offers
+  **Restart as administrator**.
+- Running it again skips files already downloaded with the right size, and fetches only what's new
+  or broken. Closing it mid-download loses nothing.
+- WoW music comes from wago.tools, Warcraft III music from KHInsider. Setup writes only to the game's
+  `sound\music` and `Interface\AddOns` folders. Its log and remembered folder are in
+  `%LOCALAPPDATA%\RetailMusicSetup`.
+
 ## Reporting music that doesn't play
 
 The addon quietly records each zone or subzone name it has no entry for, once per combination, with
@@ -50,6 +77,30 @@ Copy `.env.example` to `.env` (it's not committed) and set the paths for your ma
   page (`.github\workflows\release.yml`). The release's version is the build time in UTC, such as
   `2026.11.29.153045`, so there's no version to bump. It ships the committed `Data\Data.lua` without rebuilding it, so
   run `tools\mapping.bat` before committing a mapping change. Upload the zip to CurseForge by hand.
+  The release also carries `RetailMusicSetup.exe`.
+
+### The setup wizard
+
+The wizard's source is in `setup\`, in C# for .NET Framework 4.8, so the exe runs without installing
+anything. `tools\build_setup.bat` builds `dist\RetailMusicSetup.exe` and needs the .NET SDK.
+
+- **Its music list** is `setup\manifest.tsv`: each file in `Data\Data.lua`'s track list, with its size
+  and source (`wago:<file ID>` or a URL). `tools\mapping.bat` writes it with `tools\build_manifest.py`,
+  taking the sizes from your `music\` folder, so commit it with `Data\Data.lua`.
+- **Sources:** Warcraft III links are in `mapping\wc3_sources.csv`. A new non-WoW track needs a row there,
+  or the build warns that it has no source.
+- **Updates without a new exe:** at startup the wizard reads the newest `setup/manifest.tsv` from `master`
+  on GitHub. If that fails, it uses the copy built into the exe.
+- **Downloads:** WoW files come from wago.tools, trying the newest retail builds and then Forever's.
+  wago.tools answers a file missing from a build with an empty reply, so the wizard moves on to the next
+  build. A file counts as done when its size matches the list. A valid file of a different size is
+  kept and remembered.
+- **Test switches**, for checking a change without clicking through:
+  - `--test report.txt [--test-dir <empty folder> --test-count 5] [--test-addon-zip <url>]` runs without a
+    window. It reports detection, the list, missing files and the addon, and can do a real sample
+    download and addon install.
+  - `--screenshots <folder>` saves a picture of each page. Add `--test-dir` to include a real download.
+- `tools\make_setup_icon.py` draws `setup\setup.ico`.
 
 ## What's mapped
 

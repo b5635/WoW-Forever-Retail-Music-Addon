@@ -20,13 +20,12 @@ local VOLUME = "Sound_MusicVolume"
 
 local DEFAULTS = {
     enabled = true,
-    mix = 50,            -- percent chance the next track is retail's, not Forever's
+    mix = 75,            -- percent chance the next track is retail's, not Forever's
     suggestions = true,  -- use the theme picks from mapping/suggestions.csv
     suggestShare = 35,   -- of retail's turns, percent that go to a suggestion when both exist
     categories = true,   -- use the groups from mapping/categories.csv
     categoryShare = 30,  -- of retail's turns, percent that go to the category when others exist
     gap = "auto",        -- seconds of silence between tracks; auto follows the game's setting
-    fade = 1.5,          -- seconds to fade out and in again; 0 = cut
     switchDelay = 4,     -- seconds in a new place before the music changes
     announce = false,    -- print each new track in chat
     zoneMusic = false,   -- subzones with music of their own also play their zone's
@@ -61,114 +60,24 @@ local function Truthy(value)
 end
 
 -------------------------------------------------------------------------------
--- Fading. PlayMusic and StopMusic cut at once, so a change turns the music volume
--- down, swaps at silence and turns it back up. The player's volume is kept in the
--- saved settings during a fade, so a crash midway can't leave it low; if they move
--- the slider during one, the fade gives way.
+-- Switching. PlayMusic and StopMusic cut at once.
 -------------------------------------------------------------------------------
-local fader = CreateFrame("Frame")
-fader:Hide()
 local heard            -- what PlayMusic last started; nil while the game's music plays
-local nextPlay         -- what to swap to at silence
-local swapping = false
-local level = 1
-local direction        -- -1 out, 1 in
-local userText, userLevel, lastSet
 
-local function Apply(play)
+-- Changes to play (nil: the game's own music). restart: start it over even if it's
+-- what plays now, as a loading screen can end the music.
+local function SwitchTo(play, restart)
+    if not restart and play == heard then return end
     if play then PlayMusic(play) else StopMusic() end
     heard = play
 end
 
-local function SetVolume(text)
-    local ok, result = pcall(C_CVar.SetCVar, VOLUME, text)
-    return ok and result ~= false
+-- Older versions faded by lowering the music volume and kept the player's level in
+-- fadeVolume; put it back if a session ended mid-fade, and drop the old settings.
+local function DropOldFade()
+    if db.fadeVolume then pcall(C_CVar.SetCVar, VOLUME, db.fadeVolume) end
+    db.fadeVolume, db.fade = nil, nil
 end
-
-local function RestoreVolume()
-    if db and db.fadeVolume and not userText and SetVolume(db.fadeVolume) then db.fadeVolume = nil end
-end
-
-local function EndFade()
-    if swapping then
-        Apply(nextPlay)
-        swapping = false
-    end
-    if userText and SetVolume(userText) then db.fadeVolume = nil end
-    userText, userLevel, lastSet = nil, nil, nil
-    level, direction = 1, nil
-    fader:Hide()
-end
-
-local function SetLevel(value)
-    level = value
-    lastSet = userLevel * value
-    if not SetVolume(("%.3f"):format(lastSet)) then EndFade() end
-end
-
-local function BeginFade()
-    if userText then return true end
-    RestoreVolume()
-    if db.fadeVolume then return false end
-    local text = C_CVar.GetCVar(VOLUME)
-    local value = tonumber(text)
-    if not value then return false end
-    userText, userLevel = text, value
-    db.fadeVolume = text
-    level = 1
-    fader:Show()
-    return true
-end
-
--- Changes to play (nil: the game's own music). restart: start it over even if it's
--- what plays now, as a loading screen can end the music.
-local function FadeTo(play, restart)
-    if (db.fade or 0) <= 0 or not BeginFade() then
-        nextPlay, swapping = play, restart or play ~= heard
-        EndFade()
-        return
-    end
-    if restart then
-        swapping = false
-        SetLevel(0)
-        Apply(play)
-        if fader:IsShown() then direction = 1 end
-    elseif play == heard then
-        swapping, direction = false, 1
-    else
-        nextPlay, swapping, direction = play, true, -1
-    end
-end
-
-fader:SetScript("OnUpdate", function(_, elapsed)
-    local now = tonumber(C_CVar.GetCVar(VOLUME))
-    if lastSet and now and math.abs(now - lastSet) > 0.015 then
-        -- The player moved the slider, so the slider's value is theirs now.
-        userText, userLevel = nil, nil
-        db.fadeVolume = nil
-        EndFade()
-        return
-    end
-    local step = elapsed / db.fade
-    if direction == -1 then
-        if level - step > 0 then
-            SetLevel(level - step)
-        else
-            SetLevel(0)
-            if fader:IsShown() then
-                if swapping then
-                    Apply(nextPlay)
-                    swapping = false
-                end
-                direction = 1
-            end
-        end
-    elseif level + step < 1 then
-        SetLevel(level + step)
-    else
-        EndFade()
-    end
-end)
 
 -------------------------------------------------------------------------------
 -- Where the player is, and what that place's pool holds
@@ -346,7 +255,7 @@ end
 
 local function HandBack()
     pool, current, phase = nil, nil, nil
-    if heard then FadeTo(nil) end
+    if heard then SwitchTo(nil) end
 end
 
 local function Next()
@@ -358,7 +267,7 @@ local function Next()
             current, phase = entry, "track"
             endsAt = GetTime() + math.max(entry.length, 10)
             Remember(entry.id)
-            FadeTo(entry.play)
+            SwitchTo(entry.play)
             if db.announce then Print(("%s (%s)"):format(entry.label, entry.kind)) end
             return
         end
@@ -382,7 +291,7 @@ local function Advance()
     if gap > 0 then
         current, phase = nil, "gap"
         endsAt = GetTime() + gap
-        FadeTo(SILENCE)
+        SwitchTo(SILENCE)
     else
         Next()
     end
@@ -543,7 +452,6 @@ local function BuildPanel()
     AddSlider("Retail mix", 0, 100, 5, Percent, Field("mix"))
     AddSlider("Suggestion share", 0, 100, 5, Percent, Field("suggestShare"))
     AddSlider("Category share", 0, 100, 5, Percent, Field("categoryShare"))
-    AddSlider("Fade", 0, 10, 0.5, function(value) return ("%.1fs"):format(value) end, Field("fade"))
     AddSlider("Gap", 0, 300, 5, function(value) return type(value) == "number" and ("%ds"):format(value) or "automatic" end,
         Field("gap"))
 
@@ -643,9 +551,9 @@ local function Status()
     else
         print("  Playing: the game's own music")
     end
-    print(("  Mix %d%% retail, suggestions %s, categories %s, zone music in subzones %s, in those without a category %s, gap %s, fade %.1fs"):format(
+    print(("  Mix %d%% retail, suggestions %s, categories %s, zone music in subzones %s, in those without a category %s, gap %s"):format(
         db.mix, db.suggestions and "on" or "off", db.categories and "on" or "off",
-        db.zoneMusic and "on" or "off", db.uncategorized and "on" or "off", tostring(db.gap), db.fade))
+        db.zoneMusic and "on" or "off", db.uncategorized and "on" or "off", tostring(db.gap)))
     if C_CVar.GetCVar("Sound_EnableMusic") == "0" then print("  Music is off in the game's sound settings.") end
 end
 
@@ -662,7 +570,6 @@ local function Help()
     print("  /rm zonemusic on | off - whether every subzone with its own music also plays its zone's")
     print("  /rm uncategorized on | off - the same, only for subzones without a category")
     print("  /rm gap auto | seconds - silence between tracks")
-    print("  /rm fade seconds - fade length, 0 to cut")
     print("  /rm announce - print each new track in chat")
     print("  /rm unknown - places the addon has no entry for; /rm unknown clear empties the list")
 end
@@ -758,15 +665,6 @@ local COMMANDS = {
         end
         Print("gap: " .. tostring(db.gap) .. ".")
     end,
-    fade = function(arg)
-        local value = tonumber(arg)
-        if not value or value < 0 then
-            Print("/rm fade takes a number of seconds.")
-            return
-        end
-        db.fade = value
-        Print(("fade: %.1f seconds."):format(value))
-    end,
     announce = function()
         db.announce = not db.announce
         Print("announce " .. (db.announce and "on." or "off."))
@@ -809,9 +707,7 @@ end
 local events = CreateFrame("Frame")
 events:RegisterEvent("ADDON_LOADED")
 events:RegisterEvent("PLAYER_LOGIN")
-events:RegisterEvent("PLAYER_LOGOUT")
 events:RegisterEvent("PLAYER_ENTERING_WORLD")
-events:RegisterEvent("PLAYER_REGEN_ENABLED")
 events:RegisterEvent("ZONE_CHANGED")
 events:RegisterEvent("ZONE_CHANGED_INDOORS")
 events:RegisterEvent("ZONE_CHANGED_NEW_AREA")
@@ -826,24 +722,20 @@ events:SetScript("OnEvent", function(_, event, name)
         end
         db.banned = db.banned or {}
         db.unknown = db.unknown or {}
-        RestoreVolume()  -- the last session ended mid-fade
+        DropOldFade()
         events:UnregisterEvent("ADDON_LOADED")
     elseif not db then
         return
     elseif event == "PLAYER_LOGIN" then
         C_Timer.NewTicker(0.5, Tick)
-    elseif event == "PLAYER_LOGOUT" then
-        if userText then EndFade() end
     elseif event == "PLAYER_ENTERING_WORLD" then
         -- A loading screen can end the music: what was playing starts over.
         switchNow = true
         if current then
             endsAt = GetTime() + math.max(current.length, 10)
-            FadeTo(current.play, true)
+            SwitchTo(current.play, true)
         elseif phase == "gap" then
-            FadeTo(SILENCE, true)
+            SwitchTo(SILENCE, true)
         end
-    elseif event == "PLAYER_REGEN_ENABLED" then
-        RestoreVolume()  -- in case the game refused the volume in combat
     end
 end)
