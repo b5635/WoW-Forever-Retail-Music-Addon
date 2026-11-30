@@ -609,3 +609,12 @@ Desolace,Thunder Axe Fortress,file:^zonemusic/blacktemple/bt_sanctuarywalkuni04\
 Desolace,Thunder Axe Fortress,file:^zonemusic/shadowmoonvalley/sv_generalwalkuni06\.mp3$,1,Shadowmoon's dark draenei music for the Burning Blade's demon cult
 Ashenvale,Felfire Hill,file:^zonemusic/outlandgeneral/ol_burninglegionintrouni01\.mp3$,1,Outland's Burning Legion music for a Legion site
 Ashenvale,Felfire Hill,file:^zonemusic/outlandgeneral/ol_burninglegionintrouni02\.mp3$,1,Outland's Burning Legion music for a Legion site
+The Hall of Thanes,,Ringing Deeps - Hub - Gundargaz - Walk$,1,"Forever dungeon beneath Ironforge: The War Within's earthen dwarf hall of Gundargaz, for an ancient dwarven hall"
+Excavation Site: Wetlands,,file:^zonemusic/ulduarraidext/ur_ulduarraidextwalk0[3-5]\.mp3$,1,"Forever dungeon dig site: Ulduar's exterior walk music, where the Explorers' League dig into titan ruins"
+Stranglethorn Vale,Sunken Hollow,^Zone_82_Nazjatar_SeaweedWalk_01$,1,"Forever's Drowned City dungeon (AreaTable Sunken Hollow, ZoneName TheDrownedCity): Nazjatar's sunken naga ruins"
+Stranglethorn Vale,The Drowned City,^Zone_82_Nazjatar_SeaweedWalk_01$,1,"Interior name of Forever's Drowned City dungeon (WMOAreaTable only): Nazjatar's sunken naga ruins"
+Riverglades,Krol'dok Stronghold,^BladesEdge OgreWalking$,1,"Forever dungeon Krol'dok Stronghold: Blade's Edge ogre music for an ogre stronghold"
+Dustwallow Marsh,Alcaz Prison,^Zone-UlduarRaidPrisonWalk$,1,"Interior name of Forever's Alcaz Prison dungeon (WMOAreaTable only): Ulduar's prison walk, a titan-built prison's brooding music"
+Azshara,Blackmaw Hold,^Zone-CursedLandFelwoodFurbolg$,1,"Forever dungeon Blackmaw Hold, a furbolg den: Felwood's corrupted-furbolg music"
+Un'Goro Crater,The Shaper's Terrace,^Zone-UlduarStoneGeneralWalk$,1,"Forever titan dungeon Shaper's Terrace: Halls of Stone titan music"
+Un'Goro Crater,Pillar of Assimilation,^Zone-UlduarRaidGeneralWalk$,1,"Part of Forever's Shaper's Terrace dungeon: Ulduar's titan halls music"
