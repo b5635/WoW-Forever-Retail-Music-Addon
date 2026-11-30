@@ -6,6 +6,12 @@ place get shuffled in with it. Some places also get hand-picked tracks that fit 
 Warcraft III songs show up where they make sense. Where the addon has nothing to add, the game
 plays its own music like normal.
 
+> [!WARNING]
+> **The addon does NOT include any music.** The zip is only the list of what plays where. **You have to run `RetailMusicSetup.exe` from the
+> [Releases page](https://github.com/b5635/WoW-Forever-Retail-Music-Addon/releases) to download the
+> music, or the addon WON'T work.** Without it you'll just hear Forever's normal music, plus
+> "can't find a music file" warnings. See [Install](#install) below.
+
 ## What you need
 
 - WoW Forever on Windows 10 (May 2019 update or newer) or Windows 11.
@@ -103,6 +109,16 @@ you were. Not everything on that list is a bug: small subzones without their own
 play their zone's music anyway.
 
 You can report problems on the [Issues page](https://github.com/b5635/WoW-Forever-Retail-Music-Addon/issues).
+
+## How it was made
+
+I picked the music by hand. Pretty much every zone, dungeon and subzone got looked at, and I
+listened to what plays there before deciding what to add. Claude (the AI) helped by suggesting
+tracks that might fit a place, and I kept the ones that sounded right and threw out the rest. Every
+hand-picked track has a note on why it's there.
+
+The code was vibe coded too: I described what I wanted and Claude wrote most of it. I tested it
+in game and fixed things as they came up. If something's off, open an issue.
 
 ## Where the music comes from
 

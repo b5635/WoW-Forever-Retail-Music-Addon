@@ -25,6 +25,12 @@ Copy `.env.example` to `.env` (it's not committed) and set the paths for your ma
   `2026.11.29.153045`, so there's no version to bump. It ships the committed `Data\Data.lua` without rebuilding it, so
   run `tools\mapping.bat` before committing a mapping change. Upload the zip to CurseForge by hand.
   The release also carries `RetailMusicSetup.exe`.
+- [WowUp Hub](https://wowup.io/guide/wowup/hub) picks up each new GitHub release by itself. It needs
+  the addon's folder at the top of the zip (it is) and reads the TOCs inside to tell which game a
+  release is for, so `copy_addon.bat` also writes `RetailMusic_Forever.toc`, a copy of
+  `RetailMusic.toc` under the Hub's WoW Forever name. Edit only `RetailMusic.toc`. The Hub's icon is
+  the repo's social preview image, its category comes from the repo's GitHub topics, and
+  screenshots go in a `.previews` folder on the released commit.
 
 ### The setup wizard
 
