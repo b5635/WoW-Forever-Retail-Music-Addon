@@ -2,7 +2,7 @@
 
     python tools/serve_walkthrough.py page 8743    serves .walkthrough/
     python tools/serve_walkthrough.py music 8744   serves RM_MUSIC_DIR from .env
-    python tools/serve_walkthrough.py site 8745    serves site/, the GitHub Pages zone map
+    python tools/serve_walkthrough.py site 8745    serves docs/, the GitHub Pages zone map
 
 Paths come from the project and .env, so .claude/launch.json holds no machine paths.
 Listens on 127.0.0.1 only.
@@ -23,7 +23,7 @@ def main():
         folder = ROOT / ".walkthrough"
         folder.mkdir(exist_ok=True)
     elif which == "site":
-        folder = ROOT / "site"
+        folder = ROOT / "docs"
     else:
         folder = music_folder()
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(folder))
