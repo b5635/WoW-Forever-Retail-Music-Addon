@@ -95,7 +95,8 @@ Set `PYTHONDONTWRITEBYTECODE=1` when importing the tools from a script.
   so. Don't imply a table entry proves what the game does in that spot.
 - **Forever is the reference.** Use its `AreaTable`/`WMOAreaTable` for what exists there. Retail data only
   supplies music. Say when a name is a retail-only subzone, or an interior rather than a subzone.
-- **Keep `README.md` current** when behaviour, the tester or the workflow changes. It's the user's manual.
+- **Keep the docs current.** `README.md` is for players (install, commands, problems); `DEVELOPING.md` covers
+  the tester, mapping, tools and builds. Update whichever one a change affects.
 - **Other sessions may be running in this folder**, including long downloads. If files or folders change
   under you, check before assuming. If a download is running, tell the user to rebuild when it finishes.
 
