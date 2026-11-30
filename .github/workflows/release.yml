@@ -1,6 +1,6 @@
 # A push to master publishes a GitHub release holding the addon's zip, but only when it changes
 # something players get: the addon, its data, the music the wizard downloads, or the wizard itself.
-# README or tooling edits alone don't release. Run it by hand from the Actions tab if you need one.
+# Changes to the workflows or the release notes release too. README or tooling edits alone don't. Run it by hand from the Actions tab if you need one.
 # The version is the build time in UTC, e.g. 2026.11.29.153045. It replaces the one in
 # RetailMusic.toc for the release only, so there's nothing to bump by hand.
 name: Release
@@ -17,6 +17,8 @@ on:
       - tools/copy_addon.bat
       - tools/package.bat
       - tools/build_setup.bat
+      - .github/workflows/**
+      - .github/release_notes.md
   workflow_dispatch:
 
 permissions:
@@ -57,5 +59,5 @@ jobs:
           gh release create "v$env:VERSION" "dist/RetailMusic-$env:VERSION.zip" "dist/RetailMusicSetup.exe"
           --target $env:GITHUB_SHA
           --title "RetailMusic $env:VERSION"
-          --notes "The zip has NO music in it. You have to run RetailMusicSetup.exe to download the music, or the addon won't work. Setup finds WoW Forever, downloads the music and installs the addon too. Got the addon from WowUp or the zip? Still run setup once for the music."
+          --notes-file .github/release_notes.md
           --generate-notes

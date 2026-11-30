@@ -10,7 +10,8 @@ plays its own music like normal.
 > **The addon does NOT include any music.** The zip is only the list of what plays where. **You have to run `RetailMusicSetup.exe` from the
 > [Releases page](https://github.com/b5635/WoW-Forever-Retail-Music-Addon/releases) to download the
 > music, or the addon WON'T work.** Without it you'll just hear Forever's normal music, plus
-> "can't find a music file" warnings. See [Install](#install) below.
+> "can't find a music file" warnings. See [Install](#install) below. If you don't want to run the
+> exe, see [Getting the music without setup](#getting-the-music-without-setup).
 
 ## What you need
 
@@ -51,7 +52,82 @@ the game. If only the addon changed, `/reload` is enough.
 If you'd rather not let setup install the addon, grab the `RetailMusic-<version>.zip` from the
 Releases page and unzip it into `World of Warcraft\_forever_\Interface\AddOns`. You should end up
 with a folder called `RetailMusic` (not `RetailMusic-master` or similar, or the game won't load
-it). You still need the music, so run setup at least once for that.
+it). You still need the music, so run setup at least once for that, or get it yourself as below.
+
+### Getting the music without setup
+
+If you'd rather not run the exe, you can download the music yourself. The files go in
+`World of Warcraft\_forever_\sound\music`, in these folders (make any that don't exist yet):
+
+```
+_forever_\sound\music\
+    battleforazeroth\
+    cataclysm\
+    citymusic\
+    draenor\
+    dragonflight\
+    event\
+    legion\
+    midnight\
+    musical moments\
+    pandaria\
+    shadowlands\
+    warcraft3\
+    warwithin\
+    zonemusic\
+```
+
+The full list of files, where each one goes and where it comes from is
+[setup/manifest.tsv](setup/manifest.tsv). Each line has the file's path (inside `sound\music`),
+its size in bytes, and where to get it.
+
+- **WoW tracks** say `wago:<number>`. That number is the game's file ID. The easiest way to get them
+  is [wow.export](https://github.com/Kruithne/wow.export), a free open-source tool that pulls files
+  straight from Blizzard's servers, so you don't need retail installed:
+  1. Download it from [its site](https://www.kruithne.net/wow.export/) and open it.
+  2. Pick the online (CDN) option and choose retail World of Warcraft. A few older tracks may only be
+     in WoW Forever, which it also supports.
+  3. Go to the audio tab and search for each track by its file ID or name from the list.
+  4. Export them and put each file in `sound\music` under the folder and name the list gives. If
+     wow.export keeps the game's folders, the files will already be in a `sound\music\...` layout
+     you can copy straight over.
+
+  You can also grab single files from the [wago.tools Files page](https://wago.tools/files) by
+  searching for the file ID.
+
+  **If you have retail WoW installed,** there's a shortcut: skip the list and dump all of retail's
+  music at once. Open your retail install in wow.export or
+  [CASCExplorer](https://github.com/WoW-Tools/CASCExplorer), extract the whole `sound\music` folder
+  with its subfolders, and copy what's inside it into `_forever_\sound\music`. Retail's folder names
+  are the same ones the addon uses, so it picks out the tracks it needs and ignores the rest. It's
+  a lot bigger than the 4 GB the addon actually uses, but you don't have to look anything up. If a
+  track still turns up missing (`/rm` warns about it), grab that one from the list.
+- **Warcraft III tracks** go in `warcraft3\`. They come from these two KHInsider albums:
+  [Reign of Chaos](https://downloads.khinsider.com/game-soundtracks/album/warcraft-iii-reign-of-chaos-soundtrack)
+  and [The Frozen Throne](https://downloads.khinsider.com/game-soundtracks/album/warcraft-3-frozen-throne).
+  Get the MP3s (the addon can't play FLAC) and rename them like this:
+
+  | Album | Track | Save as |
+  |---|---|---|
+  | Reign of Chaos | Arcane Echoes | `wc3_arcane_echoes.mp3` |
+  | Reign of Chaos | Arrival at Kalimdor | `wc3_arrival_at_kalimdor.mp3` |
+  | Reign of Chaos | Awakening | `wc3_awakening.mp3` |
+  | Reign of Chaos | Blackrock & Roll | `wc3_blackrock_and_roll.mp3` |
+  | Reign of Chaos | Blight | `wc3_blight.mp3` |
+  | Reign of Chaos | Bloodlust | `wc3_bloodlust.mp3` |
+  | Reign of Chaos | Carrion Waves | `wc3_carrion_waves.mp3` |
+  | Reign of Chaos | Doomhammer's Legacy | `wc3_doomhammers_legacy.mp3` |
+  | Reign of Chaos | Frostmourne | `wc3_frostmourne.mp3` |
+  | Reign of Chaos | Lordaeron Fall | `wc3_lordaeron_fall.mp3` |
+  | Reign of Chaos | Rise of the Ancients | `wc3_rise_of_the_ancients.mp3` |
+  | Reign of Chaos | Temporary Alliances | `wc3_temporary_alliances.mp3` |
+  | The Frozen Throne | Last Days of the Alliance | `wc3_last_days_of_the_alliance.mp3` |
+  | The Frozen Throne | Remnants of the Horde | `wc3_remnants_of_the_horde.mp3` |
+  | The Frozen Throne | The Night Elves' Song | `wc3_the_night_elves_song.mp3` |
+  | The Frozen Throne | The Orcish Hordes | `wc3_the_orcish_hordes.mp3` |
+
+Names must match exactly, all lowercase, or the addon won't find them. Restart the game when you're
+done.
 
 ## In game
 
